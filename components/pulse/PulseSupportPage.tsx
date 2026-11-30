@@ -63,7 +63,7 @@ export function PulseSupportPage({ locale }: PulseSupportPageProps) {
               {section.items.map((item) => (
                 <div key={item.question}>
                   <h3 className='font-mono text-base font-medium text-text-primary mb-2'>{item.question}</h3>
-                  <p>{item.answer}</p>
+                  <p>{renderTextWithLinks(item.answer)}</p>
                 </div>
               ))}
             </div>
@@ -111,4 +111,28 @@ function renderAppNameEmphasis(text: string) {
       {text.slice(index + PULSE_APP_NAME.length)}
     </>
   )
+}
+
+function renderTextWithLinks(text: string) {
+  const parts = text.split(/(https:\/\/[^\s.,;)]+|reportaproblem\.apple\.com)/g)
+  if (parts.length === 1) {
+    return text
+  }
+
+  return parts.map((part, index) => {
+    if (part.startsWith('https://') || part === 'reportaproblem.apple.com') {
+      const href = part.startsWith('https://') ? part : `https://${part}`
+      return (
+        <a
+          key={`${part}-${index}`}
+          href={href}
+          className='text-accent hover:text-accent-hover transition-colors'
+          target='_blank'
+          rel='noopener noreferrer'>
+          {part}
+        </a>
+      )
+    }
+    return <span key={`${part}-${index}`}>{part}</span>
+  })
 }

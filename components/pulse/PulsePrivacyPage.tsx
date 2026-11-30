@@ -30,6 +30,7 @@ export function PulsePrivacyPage({ locale }: PulsePrivacyPageProps) {
   ]
 
   return (
+
     <article
       className='container max-w-2xl py-16 md:py-24'
       lang={localeConfig.languageTag}
@@ -78,6 +79,11 @@ export function PulsePrivacyPage({ locale }: PulsePrivacyPageProps) {
             ))}
           </ul>
           <p>{messages.accountAndSync.closing}</p>
+        </section>
+
+        <section>
+          <h2 className='font-mono text-xl font-medium text-text-primary mb-4'>{messages.onboarding.title}</h2>
+          <p>{messages.onboarding.body}</p>
         </section>
 
         <section>

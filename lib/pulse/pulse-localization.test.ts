@@ -143,6 +143,14 @@ describe('Pulse message catalogs', () => {
       assert.ok(messages.privacy.retention.items.length >= 5)
       assert.ok(messages.privacy.analytics.introBeforeLink.length > 0)
       assert.ok(messages.privacy.analytics.introAfterLink.length > 0)
+      assert.ok(messages.privacy.onboarding.title.length > 0)
+      assert.ok(messages.privacy.onboarding.body.length > 0)
+      assert.ok(messages.privacy.advertising.title.length > 0)
+      assert.ok(messages.privacy.advertising.intro.length > 0)
+      assert.equal(messages.privacy.advertising.items.length, 5)
+      assert.ok(messages.privacy.advertising.googleLinkLabel.length > 0)
+      assert.ok(messages.privacy.advertising.metaLinkLabel.length > 0)
+      assert.ok(messages.privacy.advertising.tiktokLinkLabel.length > 0)
       assert.equal(messages.privacy.whatWeDoNotDo.items.length, 5)
       assert.ok(messages.privacy.processors.bodyBeforeSupabase.length > 0)
       assert.ok(messages.privacy.processors.bodyAfterSupabase.length > 0)
@@ -171,52 +179,82 @@ describe('Pulse message catalogs', () => {
 
       assert.equal(messages.support.gettingStarted.items.length, 6)
       assert.equal(messages.support.notifications.items.length, 3)
-      assert.equal(messages.support.pomodoroPro.items.length, 6)
+      assert.equal(messages.support.pomodoroPro.items.length, 7)
+      assert.equal(messages.support.purchases.items.length, 6)
       assert.ok(messages.support.privacyPolicyLink.length > 0)
     }
   })
 
-  it('keeps account, sync, TelemetryDeck, Pro purchase, Limited Annual, trial, and deletion disclosures', () => {
+  it('keeps account, sync, TelemetryDeck, mandatory Pro, trial, advertising, and deletion disclosures', () => {
     for (const locale of PULSE_LOCALES) {
       const privacy = getPulseMessages(locale).privacy
       const support = getPulseMessages(locale).support
       assert.match(privacy.analytics.identifier, /TelemetryDeck/)
       assert.match(privacy.summary.body, /Apple|Google|Supabase|TelemetryDeck|RevenueCat/i)
       assert.match(privacy.summary.body, /RevenueCat|Focus Protection|Pomodoro Pro/i)
-      assert.match(privacy.summary.body, /Limited Annual|Limited-Annual|期間限定|한정|限时|限時/i)
-      assert.match(privacy.purchases.bodyBeforeRevenueCat, /Limited Annual|Limited-Annual|期間限定|한정|限时|限時|trial|deneme|Testversion|トライアル|체험|试用|試用/i)
+      assert.match(privacy.summary.body, /1\.17/)
+      assert.match(
+        privacy.advertising.intro + privacy.advertising.items.map((item) => item.body).join(' '),
+        /Firebase|Meta|TikTok|Google Analytics|SKAdNetwork|메타|틱톡/i
+      )
+      assert.match(
+        privacy.purchases.bodyBeforeRevenueCat,
+        /Lifetime|Limited Annual|Limited-Annual|期間限定|한정|限时|限時|Sınırlı Yıllık|Lebenszeit|買い切り/i
+      )
       assert.ok(privacy.contact.body.length > 0)
       assert.ok(privacy.children.body.length > 0)
       assert.ok(privacy.export.body.length > 0)
+      assert.ok(privacy.onboarding.body.length > 0)
       assert.match(privacy.privacyRights.title, /GDPR|KVKK|DSGVO|개인정보|隐私|隱私|プライバシー|Gizlilik|Datenschutz/i)
       assert.match(privacy.focusProtection.body, /Screen Time|Bildschirmzeit|スクリーンタイム|스크린 타임|屏幕使用时间|螢幕使用時間|Ekran Süresi/i)
-      assert.ok(support.pomodoroPro.items.length >= 5, `missing Pomodoro Pro FAQ in ${locale}`)
-      assert.ok(support.purchases.items.length >= 3, `missing purchases FAQ in ${locale}`)
+      assert.ok(support.pomodoroPro.items.length >= 7, `missing Pomodoro Pro FAQ in ${locale}`)
+      assert.ok(support.purchases.items.length >= 6, `missing purchases FAQ in ${locale}`)
       assert.ok(support.focusProtection.items.length >= 3, `missing Focus Protection FAQ in ${locale}`)
       assert.ok(
         support.pomodoroPro.items.some((item) =>
-          /Limited Annual|Limited-Annual|期間限定年間|한정 연간|限时年|限時年|Sınırlı Yıllık/i.test(
+          /1\.17|subscription|Abonnement|abonelik|サブスクリプション|구독|订阅|訂閱/i.test(
             `${item.question} ${item.answer}`
           )
         ),
-        `missing Limited Annual guidance in ${locale}`
+        `missing mandatory subscription guidance in ${locale}`
       )
       assert.ok(
         support.pomodoroPro.items.some((item) =>
-          /free trial|ücretsiz deneme|kostenlose Testphase|kostenlose Testversion|無料トライアル|무료 체험|免费试用|免費試用/i.test(
+          /Lifetime|Limited Annual|Limited-Annual|期間限定年間|한정 연간|限时年|限時年|Sınırlı Yıllık|Lebenszeit/i.test(
+            `${item.question} ${item.answer}`
+          )
+        ),
+        `missing Lifetime or Limited Annual retention guidance in ${locale}`
+      )
+      assert.ok(
+        support.pomodoroPro.items.some((item) =>
+          /free trial|ücretsiz deneme|kostenlose Testphase|kostenlose Testversion|無料トライアル|무료 체험|免费试用|免費試用|3-day|3.?g[uü]n|3.?Tage|3.?日|3.?일|3.?天/i.test(
             `${item.question} ${item.answer}`
           )
         ),
         `missing free trial guidance in ${locale}`
       )
       assert.ok(
+        support.purchases.items.some((item) =>
+          /support\.apple\.com\/en-us\/118428|reportaproblem\.apple\.com/i.test(`${item.question} ${item.answer}`)
+        ),
+        `missing Apple subscription or refund link in ${locale}`
+      )
+      assert.ok(
         support.accountPrivacy.items.some((item) => {
           const text = `${item.question} ${item.answer}`
-          return /Delete account|Hesabı sil|Konto löschen|アカウントを削除|계정 삭제|删除账户|删除帐户|刪除帳戶|刪除帳號/i.test(
+          return /Delete account|Hesabı sil|Konto löschen|アカウントを削除|계정 삭제|删除账户|删除帐户|刪除帳戶|刪除帳號|Delete Account/i.test(
             text
           )
         }),
         `missing deletion guidance in ${locale}`
+      )
+      assert.equal(
+        /(?<!not an )optional upgrade|(?<!kein )optionales Upgrade|ücretsiz s[uü]r[uü]m|Free includes the Focus|Keep Tracking|7-day free trial|7.?g[uü]nl[uü]k deneme|dismissible paywall/i.test(
+          JSON.stringify(support)
+        ),
+        false,
+        `obsolete freemium or trial copy remains in ${locale}`
       )
     }
   })
@@ -240,13 +278,13 @@ describe('Pulse message catalogs', () => {
     }
   })
 
-  it('avoids outdated local-only and 48-language claims', () => {
+  it('avoids outdated local-only, freemium, and 48-language claims', () => {
     for (const locale of PULSE_LOCALES) {
       const landing = getPulseMessages(locale).landing
       const privacy = getPulseMessages(locale).privacy
       const support = getPulseMessages(locale).support
       const banned =
-        /No sign-in|No cloud sync|No accounts(?![\s\S]*sync)|Keine Anmeldung|Pas de synchronisation cloud|无云同步|クラウド同期なし|サインイン不要|48 languages|48 dil|48 Sprachen|48言語|48개 언어|48 种语言|48 種語言/i
+        /No sign-in|No cloud sync|No accounts(?![\s\S]*sync)|Keine Anmeldung|Pas de synchronisation cloud|无云同步|クラウド同期なし|サインイン不要|48 languages|48 dil|48 Sprachen|48言語|48개 언어|48 种语言|48 種語言|No advertising networks|Keine Werbenetzwerke|Reklam ağı yok|Keep Tracking/i
 
       for (const item of landing.privacy.items) {
         assert.equal(banned.test(item), false, `outdated landing privacy claim in ${locale}: ${item}`)
@@ -260,7 +298,9 @@ describe('Pulse message catalogs', () => {
         `outdated privacy summary in ${locale}`
       )
       assert.ok(
-        privacy.whatWeDoNotDo.items.every((item) => !/No account or sign-in|Kein Konto oder|Aucun compte/i.test(item))
+        privacy.whatWeDoNotDo.items.every(
+          (item) => !/No account or sign-in|Kein Konto oder|Aucun compte|No advertising networks/i.test(item)
+        )
       )
       assert.equal(
         /Motivation reminders|Motivasyon hatırlat|Motivationserinnerungen|モチベーション通知|동기 부여 알림|激励提醒|激勵提醒/i.test(
@@ -268,6 +308,13 @@ describe('Pulse message catalogs', () => {
         ),
         false,
         `outdated motivation reminder copy in ${locale}`
+      )
+      assert.equal(
+        /What is free versus|ücretsiz ile Pomodoro Pro|Free includes the Focus|dismissible|7-day free trial|7.?Tage.*Test/i.test(
+          JSON.stringify(support.pomodoroPro)
+        ),
+        false,
+        `obsolete optional Pro or 7-day trial copy in ${locale}`
       )
     }
   })

@@ -150,6 +150,10 @@ export interface PulsePrivacyMessages {
     items: string[]
     closing: string
   }
+  onboarding: {
+    title: string
+    body: string
+  }
   processors: {
     title: string
     bodyBeforeSupabase: string

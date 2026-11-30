@@ -121,13 +121,13 @@ export const enMessages: PulseMessages = {
     privacy: {
       eyebrow: 'Private by design',
       title: 'Your focus stays yours.',
-      description: `${PULSE_APP_NAME} uses an account so history can sync between your devices. We store only what sync needs, never sell your data, and keep analytics separate from your focus history.`,
+      description: `${PULSE_APP_NAME} uses an account so history can sync between your devices. We store only what sync needs, never sell your data, and keep product analytics separate from your focus history.`,
       items: [
         'Sign in with Apple or Google',
         'Offline-first focus on each device',
         'Cloud sync for history and synced preferences',
-        'No ads in the app',
-        'Delete your account anytime in Settings',
+        'No ads inside the app',
+        'Delete your account anytime from Settings or the iPhone paywall menu',
       ],
     },
     closing: {
@@ -139,16 +139,16 @@ export const enMessages: PulseMessages = {
   },
   support: {
     metaTitle: `${PULSE_APP_NAME} Support`,
-    metaDescription: `Support, FAQ, and account help for ${PULSE_APP_NAME} on iPhone and Mac — including Pomodoro Pro, free trials, Limited Annual offers, Focus Protection, sign-in, sync, and account deletion.`,
+    metaDescription: `Support and FAQ for ${PULSE_APP_NAME} on iPhone and Mac, including the iOS 1.17 Pomodoro Pro subscription, free trial, restore purchases, Focus Protection, sign-in, sync, and account deletion.`,
     title: `${PULSE_APP_NAME} Support`,
-    intro: `${PULSE_APP_NAME} is a calm Pomodoro timer for iPhone and Mac. Sign in with Apple or Google to sync Focus History across your devices. On iPhone, optional Pomodoro Pro unlocks Focus Protection, custom tags, Tag Insights, Stopwatch Mode, Session Notes, and Custom Breaks.`,
+    intro: `${PULSE_APP_NAME} is a calm Pomodoro timer for iPhone and Mac. Sign in with Apple or Google to sync Focus History across your devices. Starting with iOS 1.17, an active Pomodoro Pro subscription, eligible free trial, or previously purchased Lifetime entitlement is required to use the main iPhone app. The Mac app keeps its existing access model and does not require a subscription.`,
     gettingStarted: {
       title: 'Getting started',
       items: [
         {
           question: 'How do I start, pause, resume, or complete a Focus session?',
           answer:
-            'On Mac, click the app icon in the menu bar, choose Focus, Short Break, or Long Break, then press Start. On iPhone, open the app, choose a session, and press Start. Pause and resume from the running session controls. When the countdown ends, the session completes automatically; you can also stop or skip from the controls. You can leave the app while the timer runs.',
+            'On Mac, click the app icon in the menu bar, choose Focus, Short Break, or Long Break, then press Start. On iPhone, open the app, choose a session, and press Start. Pause and resume from the running session controls. When the countdown ends, the session completes automatically; you can also stop or skip from the controls. You can leave the app while the timer runs. On iOS 1.17 or later, you need an active Pro entitlement before the main timer is available.',
         },
         {
           question: 'How do Focus and Break timers work?',
@@ -158,7 +158,7 @@ export const enMessages: PulseMessages = {
         {
           question: 'How do tags and custom tags work?',
           answer:
-            'You can label sessions with built-in tags for free. Pomodoro Pro on iPhone unlocks custom tags with your own names and colours. The tag you choose is saved with the session and can sync with your account.',
+            'You can label sessions with built-in tags or create custom tags with your own names and colours. The tag you choose is saved with the session and can sync with your account. On iPhone, tags are available with an active Pomodoro Pro entitlement.',
         },
         {
           question: 'How do Daily Focus Goals and streaks work?',
@@ -168,7 +168,7 @@ export const enMessages: PulseMessages = {
         {
           question: 'How do I view productivity statistics and session history?',
           answer:
-            'Open Focus History / Summary to review totals, streaks, weekly progress, and past sessions. Pomodoro Pro unlocks richer Tag Insights and additional history filters on iPhone.',
+            'Open Focus History / Summary to review totals, streaks, weekly progress, past sessions, Tag Insights, and filters. On iPhone, these views require an active Pomodoro Pro entitlement.',
         },
         {
           question: 'How do I change language and appearance?',
@@ -183,7 +183,7 @@ export const enMessages: PulseMessages = {
         {
           question: 'Why is sign-in required?',
           answer:
-            'An account lets Focus History, Daily Focus Goals, and synced preferences stay with you across iPhone and Mac. New installs ask you to sign in before using the timer. Devices upgrading from older versions may keep local history usable until you sign in. Pomodoro Pro purchases also stay with your signed-in account.',
+            'An account lets Focus History, Daily Focus Goals, and synced preferences stay with you across iPhone and Mac. New installs ask you to sign in before using the timer. Devices upgrading from older versions may keep local history usable until you sign in. Pomodoro Pro purchases on iPhone stay with your signed-in account.',
         },
         {
           question: 'How do I sign in with Apple or Google?',
@@ -193,7 +193,7 @@ export const enMessages: PulseMessages = {
         {
           question: 'How do I sign out?',
           answer:
-            'Open Settings → Account → Sign out. If some changes have not synced yet, the app may ask you to sync first or sign out anyway. Signing out does not delete your account.',
+            'Open Settings → Account → Sign out. If some changes have not synced yet, the app may ask you to sync first or sign out anyway. On the iOS 1.17 paywall, open the account menu at the top right and choose Sign Out. Signing out does not delete your account.',
         },
         {
           question: 'How do I sign back in?',
@@ -223,17 +223,17 @@ export const enMessages: PulseMessages = {
         {
           question: 'What happens without internet?',
           answer:
-            'After you are signed in, you can keep using the timer offline. New sessions and changes stay on the device until a connection is available.',
+            'After you are signed in, you can keep using the timer offline. New sessions and changes stay on the device until a connection is available. On iPhone, an already verified Pro entitlement can keep working offline until the cached entitlement period ends.',
         },
         {
           question: 'What happens when I am back online?',
           answer:
-            'The app syncs pending changes with your account. Sync is offline-first and eventually consistent — it is not instantaneous real-time collaboration.',
+            'The app syncs pending changes with your account. Sync is offline-first and eventually consistent. It is not instantaneous real-time collaboration.',
         },
         {
           question: 'How do I use the same account on iPhone and Mac?',
           answer:
-            'Install the app on both devices and sign in with the same Apple or Google account. After restore finishes, Focus History can appear on both.',
+            'Install the app on both devices and sign in with the same Apple or Google account. After restore finishes, Focus History can appear on both. A Pomodoro Pro purchase on iPhone unlocks Pro for that signed-in account on every device that supports Pro features.',
         },
         {
           question: 'What if history is missing?',
@@ -248,7 +248,7 @@ export const enMessages: PulseMessages = {
         {
           question: 'What happens to my existing local history?',
           answer:
-            'Existing local history is not silently deleted. After sign-in, the app asks before adding that history to your account.',
+            'Existing local history is not silently deleted. After sign-in, the app asks before adding that history to your account. When you update to iOS 1.17, your session history, tags, and preferences are preserved even though an active subscription becomes required on iPhone.',
         },
         {
           question: 'How should I claim my history?',
@@ -268,7 +268,7 @@ export const enMessages: PulseMessages = {
         {
           question: 'How do I enable notifications on iPhone?',
           answer:
-            'Open Settings → Notifications and choose Enable, or open system Settings if permission was previously denied. Session-end alerts need notification permission.',
+            'Open Settings → Notifications and choose Enable, or open system Settings if permission was previously denied. Session-end alerts need notification permission. During the iOS 1.17 trial explanation, the app may also ask for notification permission so it can remind you before a free trial ends.',
         },
         {
           question: 'How do Live Activities work?',
@@ -278,67 +278,82 @@ export const enMessages: PulseMessages = {
         {
           question: 'What if notifications are disabled?',
           answer:
-            'Without notification permission, session-end alerts cannot appear. Use Settings → Notifications → Open Settings to turn them on in iOS Settings.',
+            'Without notification permission, session-end alerts and the free-trial reminder cannot appear. Use Settings → Notifications → Open Settings to turn them on in iOS Settings.',
         },
       ],
     },
     pomodoroPro: {
-      title: 'Pomodoro Pro',
+      title: 'Pomodoro Pro and subscriptions',
       items: [
         {
-          question: 'What is free versus Pomodoro Pro?',
+          question: 'Do I need a subscription on iPhone?',
           answer:
-            'Free includes the Focus and Break timers, built-in tags, Focus History basics, Daily Focus Goals, streaks, sign-in, and cloud sync. Pomodoro Pro on iPhone unlocks Focus Protection, custom tags, Tag Insights, Stopwatch Mode, Session Notes, Custom Breaks, editing or deleting past sessions, and richer statistics filters.',
+            'Starting with iOS 1.17, yes. An active Monthly or Annual subscription, an eligible active free trial, or a previously purchased Lifetime entitlement is required to access the main iPhone app. Existing free users need to subscribe to continue on iPhone. Your existing session history, tags, and preferences are preserved. Pomodoro Pro is not an optional upgrade on iOS 1.17.',
         },
         {
-          question: 'What purchase options are available?',
+          question: 'Does the Mac app require a subscription?',
           answer:
-            'Pomodoro Pro is offered as a Monthly subscription, an Annual subscription, a Limited Annual offer when available, or a Lifetime one-time purchase. Subscriptions renew automatically unless you cancel at least 24 hours before the end of the current period. Lifetime is charged once and is not a subscription.',
+            'No. The Mac app keeps its existing access model and does not require Pomodoro Pro. Sign-in and sync still work the same way. Focus Protection and other iPhone-only features remain available only on iPhone with an active Pro entitlement.',
         },
         {
-          question: 'What is the Limited Annual offer?',
+          question: 'What subscription plans are available?',
           answer:
-            'Limited Annual is a discounted annual Pomodoro Pro subscription that may appear for a limited time for eligible users who have not purchased Pro before. It unlocks the same Pro entitlement as the regular Annual plan. Availability is time-limited and not guaranteed for every account.',
+            'On iPhone, Pomodoro Pro is offered as Monthly and Annual auto-renewable subscriptions through the App Store. Monthly has no introductory free trial. Annual may include a 3-day introductory free trial for eligible Apple Accounts. Current prices are shown in the app and depend on your App Store storefront. Lifetime and Limited Annual are no longer available for new purchases.',
         },
         {
-          question: 'Do subscriptions include a free trial?',
+          question: 'Who gets the Annual free trial?',
           answer:
-            'Eligible Monthly or Annual subscriptions may include a free trial. The paywall shows a free trial only when eligibility is confirmed for your Apple Account, and the trial length is shown on the paywall and in the App Store purchase sheet before you confirm. Lifetime does not include a trial. If you are not eligible, standard pricing is shown instead.',
+            'Trial eligibility is determined by Apple’s subscription system for your Apple Account. The paywall shows a free trial only when StoreKit confirms you are eligible, and the trial length is shown on the paywall and in the App Store purchase sheet before you confirm. Not every new Pomodoro account receives a free trial. If you are not eligible, standard Annual pricing is shown instead.',
         },
         {
-          question: 'Where do I buy or see Pomodoro Pro?',
+          question: 'What happens to existing subscribers and Lifetime buyers?',
           answer:
-            'On iPhone, open Settings → Pomodoro Pro. You must be signed in. Pro stays with your account on every device you sign in on.',
+            'Existing subscribers keep valid subscription access. Under the approved pricing transition, existing subscribers keep their current renewal price. Users who previously purchased Lifetime keep permanent access and can restore it. Existing Limited Annual subscribers keep their valid subscription rights. Lifetime and Limited Annual can no longer be bought by new customers.',
+        },
+        {
+          question: 'Where do I start a subscription or see my plan?',
+          answer:
+            'On iPhone, complete sign-in and onboarding if prompted. Eligible accounts see a free-trial explanation, then the paywall where Annual is preselected. After purchase, open Settings → Pomodoro Pro to review your plan. Pro stays with your signed-in account.',
         },
         {
           question: 'How do I restore purchases?',
           answer:
-            'Use Restore Purchases on the paywall or in Settings → Pomodoro Pro. Purchases made with the same Apple Account move to the account you are signed in to. If nothing is found, confirm you are using the Apple Account that bought Pro and try again while online.',
+            'On the iOS 1.17 paywall, tap Restore near the bottom (under Purchase issues?), then confirm. After you have access, you can also restore from Settings → Pomodoro Pro. Use the same Apple Account that made the purchase, stay online, and stay signed into your Pomodoro account. Reinstalling the app does not reset introductory offer eligibility.',
         },
       ],
     },
     purchases: {
-      title: 'Subscriptions and purchases',
+      title: 'Managing subscriptions and purchases',
       items: [
+        {
+          question: 'How do I start an eligible Annual free trial?',
+          answer:
+            'Sign in on iPhone, finish onboarding, review the free-trial explanation if shown, select Annual on the paywall when it offers a free trial, then confirm the App Store purchase sheet. Apple starts the trial only if your Apple Account is eligible. Cancel at least 24 hours before the trial ends if you do not want it to renew into a paid Annual subscription.',
+        },
         {
           question: 'How do I manage or cancel a subscription?',
           answer:
-            'Subscriptions are billed by Apple. On iPhone, open Settings → Pomodoro Pro → Manage Subscription, or go to Settings → [your name] → Subscriptions and select the app. Cancel at least 24 hours before renewal to avoid the next charge. Deleting the app or your Pomodoro account does not cancel a subscription.',
+            'Subscriptions are billed by Apple. On iPhone, open the paywall account menu (top right) → Manage Subscription, or go to Settings → Pomodoro Pro → Manage Subscription, or open iOS Settings → [your name] → Subscriptions and select Pomodoro. Cancel at least 24 hours before renewal or before a free trial ends. Cancelling does not always end access immediately; you keep access until the remaining trial or paid period ends under Apple’s subscription terms. Official Apple guide: https://support.apple.com/en-us/118428',
         },
         {
           question: 'How do I request a refund?',
           answer:
-            'Refunds are handled by Apple. Visit reportaproblem.apple.com, sign in with the Apple Account used for the purchase, find the transaction, and submit a refund request. We cannot process App Store refunds ourselves.',
+            'App Store refund requests are handled by Apple, not by Pomodoro. Visit https://reportaproblem.apple.com/, sign in with the Apple Account used for the purchase, find the transaction, and submit a refund request. Refund approval is decided by Apple and is not guaranteed.',
         },
         {
-          question: 'What if a purchase fails or Pro does not unlock?',
+          question: 'Why am I seeing the paywall even though I already paid?',
           answer:
-            'Stay signed in, check your network connection, and try again. If payment is pending (for example Ask to Buy), Pro unlocks after approval. If you already paid, use Restore Purchases. For payment problems on an active subscription, update your payment method in App Store settings.',
+            'Confirm you are signed into the Pomodoro account that should own Pro, and that your device is using the Apple Account that purchased the subscription or Lifetime unlock. Tap Restore on the paywall, wait for a connection, then try again. If payment is pending (for example Ask to Buy), Pro unlocks after approval. For payment problems on an active subscription, update your payment method in App Store settings.',
         },
         {
-          question: 'What if I buy Lifetime while a subscription is active?',
+          question: 'What if Restore does not find my Lifetime purchase?',
           answer:
-            'Lifetime unlocks Pro permanently, but an existing subscription is not canceled automatically. Turn off auto-renew in App Store subscription settings so you are not charged again.',
+            'Lifetime was a one-time App Store purchase and is no longer sold, but past buyers keep access. Sign in to Pomodoro, use the same Apple Account that bought Lifetime, tap Restore on the paywall while online, and wait for the confirmation. If the wrong Apple Account is signed into the App Store, switch accounts in iOS Settings and restore again.',
+        },
+        {
+          question: 'Does deleting the app or my Pomodoro account cancel my subscription?',
+          answer:
+            'No. Deleting the app or deleting your Pomodoro account does not cancel an App Store subscription. Cancel the subscription in Apple’s subscription settings separately. Likewise, cancelling a subscription does not delete your Pomodoro account or focus history.',
         },
       ],
     },
@@ -348,7 +363,7 @@ export const enMessages: PulseMessages = {
         {
           question: 'What is Focus Protection?',
           answer:
-            'Focus Protection is a Pomodoro Pro feature on iPhone. It uses Apple’s Screen Time APIs to block the apps, categories, or websites you choose while a Focus session runs. Breaks are never blocked. When the session ends, blocked apps unlock automatically. Your block choices stay on that iPhone and are not uploaded or synced.',
+            'Focus Protection is an iPhone feature available with an active Pomodoro Pro entitlement. It uses Apple’s Screen Time APIs to block the apps, categories, or websites you choose while a Focus session runs. Breaks are never blocked. When the session ends, blocked apps unlock automatically. Your block choices stay on that iPhone and are not uploaded or synced.',
         },
         {
           question: 'How do I set it up?',
@@ -371,30 +386,30 @@ export const enMessages: PulseMessages = {
       title: 'Account and privacy',
       items: [
         {
-          question: 'How do I delete my account?',
+          question: 'How do I delete my account if I do not have a subscription?',
           answer:
-            'Sign in, open Settings → Account → Delete account, then confirm. Your account and synced focus history are permanently deleted from our live database. This cannot be undone. Deletion requires a network connection. Deleting your account does not cancel an App Store subscription — manage that in App Store settings.',
+            'On the iOS 1.17 paywall, open the account menu at the top right and choose Delete Account, then confirm. You do not need an active subscription to reach this menu. After you have access to the app, you can also use Settings → Account → Delete account. Deletion requires a network connection and cannot be undone.',
         },
         {
           question: 'What does account deletion affect?',
           answer:
-            'Synced cloud data for that account is removed, Sign in with Apple authorization is revoked when stored, the purchase record linked to your account is asked to be deleted from our purchase provider, and the account’s data is removed from the device where you delete it. Local copies on other devices can no longer sync; remove the app or clear them there if needed. Provider backups may retain deleted data for a limited recovery window. Apple keeps its own App Store transaction records.',
+            'Synced cloud data for that account is removed, Sign in with Apple authorization is revoked when stored, the purchase record linked to your account is asked to be deleted from our purchase provider, and the account’s data is removed from the device where you delete it. Local copies on other devices can no longer sync; remove the app or clear them there if needed. Provider backups may retain deleted data for a limited recovery window. Apple keeps its own App Store transaction records. Deleting your Pomodoro account does not cancel an App Store subscription.',
         },
         {
           question: 'How do I export my data?',
           answer:
-            'Settings → Account → Export my data saves a JSON file with sessions, daily goal targets, synced settings, and account profile. Unclaimed local data can also be exported from the sign-in screen.',
+            'Settings → Account → Export my data saves a JSON file with sessions, daily goal targets, synced settings, and account profile. Unclaimed local data can also be exported from the sign-in screen. The delete-account confirmation can also offer an export before deletion.',
         },
         {
           question: 'Where is the Privacy Policy?',
           answer:
-            'Open the Privacy Policy from the product website, or use the privacy link on this site’s product pages.',
+            'Open the Privacy Policy from the product website, from the paywall Privacy link, or use the privacy link on this site’s product pages.',
         },
       ],
     },
     requirements: {
       title: 'Requirements',
-      body: 'iPhone: iOS 17 or later. Mac: macOS 14.6 or later. Pomodoro Pro purchases, free trials, Limited Annual offers, and Focus Protection are available on iPhone.',
+      body: 'iPhone: iOS 17 or later. Mac: macOS 14.6 or later. Starting with iOS 1.17, Pomodoro Pro (Monthly, Annual, eligible trial, or prior Lifetime) is required to use the main iPhone app. Focus Protection is available on iPhone with Pro. The Mac app does not require a subscription.',
     },
     contact: {
       title: 'Contact',
@@ -404,17 +419,17 @@ export const enMessages: PulseMessages = {
   },
   privacy: {
     metaTitle: `${PULSE_APP_NAME} Privacy Policy`,
-    metaDescription: `Privacy policy for ${PULSE_APP_NAME}, covering Apple and Google sign-in, cloud sync, Pomodoro Pro purchases via RevenueCat, Focus Protection, analytics, advertising measurement, account deletion, and privacy rights on Mac and iPhone.`,
+    metaDescription: `Privacy policy for ${PULSE_APP_NAME}, covering Apple and Google sign-in, cloud sync, the iOS 1.17 Pomodoro Pro subscription via RevenueCat, Focus Protection, TelemetryDeck analytics, iPhone advertising measurement, account deletion, and privacy rights.`,
     title: 'Privacy Policy',
     subtitle: `${PULSE_APP_NAME} — Pomodoro timer for Mac and iPhone`,
-    lastUpdated: 'Last updated: 28 November 2026',
+    lastUpdated: 'Last updated: 30 November 2026',
     summary: {
       title: 'Summary',
-      body: `When you sign in with Apple or Google, your account keeps your focus history, daily goals, and timer settings in sync between your Mac and iPhone. We store only what the app needs for that: your email address, an account identifier, and the focus data you create. We never sell it, never use it for advertising, and never share it with our analytics provider or with advertising platforms. If you buy Pomodoro Pro on iPhone — including Monthly, Annual, Limited Annual, Lifetime, or an eligible free trial — our purchase provider RevenueCat keeps your purchase and entitlement history linked to your account so Pro works on every device you sign in on. Focus Protection’s app choices never leave your iPhone. You can export your data or delete your account at any time from Settings. Separately, the app may send anonymous, privacy-preserving usage analytics so we can improve focus flows, and on iPhone it measures whether our own ads lead to installs: anonymously through Apple for everyone, and in more detail only if you are an adult and allow tracking (see Advertising measurement below).`,
+      body: `When you sign in with Apple or Google, your account keeps your focus history, daily goals, and timer settings in sync between your Mac and iPhone. We store only what the app needs for that: your email address, an account identifier, and the focus data you create. We never sell your account or focus data. Starting with iOS 1.17, Pomodoro Pro on iPhone is required to use the main app; Apple processes App Store payments, and RevenueCat keeps purchase and entitlement status linked to your account so Pro works wherever you sign in. Focus Protection’s app choices never leave your iPhone. You can export your data or delete your account at any time from Settings, or from the account menu on the iPhone paywall. Separately, the app may send privacy-preserving product analytics through TelemetryDeck. Starting with iOS 1.17, the iPhone app may also measure whether our own ads lead to installs and subscriptions, as described in Advertising measurement below. The Mac app does not include those advertising measurement kits.`,
     },
     localData: {
       title: 'Data stored on your device',
-      body: 'Your timer settings, session preferences, and focus history are saved locally on your Mac or iPhone using standard system storage, so the timer keeps working offline. Each account signed in on a device has its own separate local store. Your sign-in session is kept in the system Keychain. Language, appearance, Launch at Login, notification preferences, Live Activity preferences, and Focus Protection selections stay on each device and are not synced. Focus history content itself is not uploaded to our analytics provider.',
+      body: 'Your timer settings, session preferences, and focus history are saved locally on your Mac or iPhone using standard system storage, so the timer keeps working offline. Each account signed in on a device has its own separate local store. Your sign-in session is kept in the system Keychain. Language, appearance, Launch at Login, notification preferences, Live Activity preferences, onboarding questionnaire answers, and Focus Protection selections stay on each device and are not synced as raw answers. Focus history content itself is not uploaded to our analytics provider.',
       migrationSafety:
         'When you first sign in on a device that already has focus history, the app asks before moving that history into your account. Until the move is confirmed on our servers, plus 90 days, the app keeps the previous local copy and a local backup file on the device as a safety net, then removes them automatically.',
     },
@@ -427,7 +442,11 @@ export const enMessages: PulseMessages = {
         'Focus data: completed and deleted focus and break sessions (times, durations, local day and time zone, the tag you chose, and any session notes), the tags you create (name and colour), daily goal targets, your best streak, and the synced settings (session lengths, daily goal, sound, animations, completion sound, celebration animal).',
       ],
       closing:
-        'This data is used only to provide sync, history, and account features. It is linked to your account, is not used for tracking, and is not shared with third parties other than the processors below.',
+        'This data is used only to provide sync, history, and account features. It is linked to your account, is not used for advertising tracking, and is not shared with third parties other than the processors below for those purposes.',
+    },
+    onboarding: {
+      title: 'Onboarding and personalization (iPhone)',
+      body: 'Starting with iOS 1.17, the iPhone app includes a redesigned onboarding that helps you build a focus plan. Answers you choose there (such as focus activities, challenges, distraction preferences, daily focus goals, preferred session lengths, and related plan settings) are stored on that device to personalize the plan. The settings that result from your plan (for example selected tags, daily goal, and session duration preferences) can sync with your account like other synced preferences. We do not upload the full onboarding questionnaire as a separate record to analytics or advertising platforms. Product analytics and advertising measurement may record that an onboarding step was shown or completed (for example a step name such as activity or daily_goal), not the text of your answers.',
     },
     processors: {
       title: 'Processors and storage location',
@@ -436,30 +455,30 @@ export const enMessages: PulseMessages = {
         '(database and authentication) in the European Union. Sign-in is handled by',
       orWord: 'or',
       bodyAfterProviders:
-        ', depending on the option you choose. Pomodoro Pro purchases and entitlements are managed with',
+        ', depending on the option you choose. Pomodoro Pro purchases and entitlements on iPhone are managed with',
       bodyAfterRevenueCat:
-        '(see Purchases below). Data is encrypted in transit, and access is restricted so each account can read only its own data.',
+        '(see Purchases below). Advertising measurement processors used on iPhone are described under Advertising measurement. Data is encrypted in transit, and access is restricted so each account can read only its own data.',
     },
     purchases: {
-      title: 'Purchases (iPhone)',
+      title: 'Purchases and subscriptions (iPhone)',
       bodyBeforeRevenueCat:
-        'Pomodoro Pro is sold through the App Store as Monthly, Annual, Limited Annual (when offered), and Lifetime products; eligible subscriptions may include a free trial shown before purchase. Apple handles payment, and we never see your payment card details. To unlock Pro on every device you sign in on, the app shares your account ID with',
+        'Starting with iOS 1.17, Pomodoro Pro on iPhone is sold through the App Store as Monthly and Annual auto-renewable subscriptions. Eligible Apple Accounts may receive a short introductory free trial on Annual only; Monthly has no trial. Lifetime and Limited Annual are no longer offered for new purchase, but existing Lifetime and Limited Annual entitlements continue to unlock Pro. Apple’s StoreKit processes App Store payments and trial eligibility, and we never receive your payment card details. To verify subscription status, manage entitlements, restore previous purchases, and sync eligible purchase rights across supported devices for your signed-in account, the app shares your account ID with',
       bodyAfterRevenueCat:
-        ', which keeps your purchase and entitlement history (products bought, purchase and renewal dates, trial or subscription status, and lifetime unlock) linked to that ID. This data is used only to grant and restore Pro access, is not used for tracking, and is not shared with our analytics provider. Pro requires a signed-in account; nothing is sent to RevenueCat before you sign in.',
+        ', which keeps purchase and entitlement history (products, purchase and renewal dates, trial or subscription status, and lifetime unlock) linked to that ID. This purchase record is used to grant and restore Pro access. Separately, when advertising measurement is active on iPhone, purchase-related conversion events may be sent as described under Advertising measurement. Nothing is sent to RevenueCat before you sign in.',
     },
     focusProtection: {
       title: 'Focus Protection (iPhone)',
-      body: 'Focus Protection uses Apple’s Screen Time frameworks (including Family Controls, Managed Settings, and Device Activity) to block the apps, categories, and websites you choose while a focus session runs. Apple gives the app only opaque tokens for your choices: we cannot see which apps or websites you picked, how you use them, or any other Screen Time usage information. Your choices stay on that iPhone, are never uploaded or synced to our servers, and are not sent to our analytics provider. We do not collect or sell Screen Time data. You can turn Focus Protection off in the app at any time, or remove the app’s access in Settings → Screen Time → Apps with Screen Time Access.',
+      body: 'Focus Protection uses Apple’s Screen Time frameworks (including Family Controls, Managed Settings, and Device Activity) to block the apps, categories, and websites you choose while a focus session runs. Apple gives the app only opaque tokens for your choices: we cannot see which apps or websites you picked, how you use them, or any other Screen Time usage information. Your choices stay on that iPhone, are never uploaded or synced to our servers, and are not sent to analytics or advertising measurement providers. We do not collect or sell Screen Time data. You can turn Focus Protection off in the app at any time, or remove the app’s access in Settings → Screen Time → Apps with Screen Time Access.',
     },
     retention: {
       title: 'Retention, backups, and deletion',
       items: [
         'Your synced data is kept for as long as your account exists.',
-        'Delete account (Settings → Account → Delete account) permanently deletes your account and all synced data from our live database, revokes the app’s Sign in with Apple authorization when one is stored, asks RevenueCat to delete the purchase record linked to your account, and removes that account’s data from the device you delete it on. Local copies on your other devices can no longer sync and stay there until you delete the app on those devices, or remove them from the sign-in screen when it offers to.',
+        'Delete account permanently deletes your account and all synced data from our live database, revokes the app’s Sign in with Apple authorization when one is stored, asks RevenueCat to delete the purchase record linked to your account, and removes that account’s data from the device you delete it on. On iOS 1.17 you can reach Delete Account from Settings → Account, or from the account menu on the paywall even without an active subscription. Local copies on your other devices can no longer sync and stay there until you delete the app on those devices, or remove them from the sign-in screen when it offers to.',
         'Our database provider keeps daily backups for 7 days. Deleted data may remain in those backups until they expire; backups are used only for disaster recovery. We may also keep an encrypted weekly backup for up to 90 days for the same purpose.',
         'Deleting your account does not cancel an App Store subscription; manage or cancel it in your Apple Account settings. Apple keeps its own record of your App Store transactions.',
         'Signing out does not delete anything. Changes that have not synced yet stay on the device until the same account signs in again.',
-        'Analytics records are handled by TelemetryDeck under its retention practices and are not used to restore your focus history.',
+        'Product analytics records are handled by TelemetryDeck under its retention practices and are not used to restore your focus history. Advertising measurement partners retain event data under their own policies.',
       ],
     },
     export: {
@@ -467,39 +486,39 @@ export const enMessages: PulseMessages = {
       body: 'Settings → Account → Export my data saves a JSON file with your sessions, daily goal targets, synced settings, and account profile. Data that has not been moved into an account yet can also be exported from the sign-in screen.',
     },
     analytics: {
-      title: 'Analytics',
+      title: 'Product analytics',
       introBeforeLink: 'We use',
       introAfterLink:
-        ', a privacy-focused analytics service, to understand how the app is used (for example: focus or break sessions started or completed, history opened, settings changes, notification permission results, onboarding completion, and selected review or migration diagnostics). Signals do not include free-form text, names, emails, session notes, or your focus history contents.',
+        ', a privacy-focused analytics service, to understand how the app is used on Mac and iPhone (for example: focus or break sessions started or completed, history opened, settings changes, notification permission results, onboarding step progress, paywall and subscription funnel events, and selected review or migration diagnostics). Signals do not include free-form text, names, emails, session notes, or your focus history contents.',
       identifier:
-        'TelemetryDeck identifies installs with a hashed device-scoped identifier and may attach non-personal device metadata (such as model, OS version, and locale). This data is used only for analytics, is not linked to your identity by us, and is not used for tracking across other companies’ apps or websites.',
+        'TelemetryDeck identifies installs with a hashed device-scoped identifier and may attach non-personal device metadata (such as model, OS version, and locale). This product analytics data is used to improve the app, is not linked to your identity by us, and is separate from the advertising measurement described below.',
       learnMore: 'Learn more:',
       faqLabel: 'TelemetryDeck Privacy FAQ',
     },
     advertising: {
-      title: 'Advertising measurement (iPhone)',
+      title: 'Advertising measurement (iPhone, starting with iOS 1.17)',
       intro:
-        'We advertise Pomodoro on Google, Instagram and TikTok. The app does not show ads. The iPhone app includes the official measurement kits of Google (Google Analytics for Firebase), Meta and TikTok so we can tell whether those ads lead to people installing and using the app.',
+        'We advertise Pomodoro on platforms such as Google, Instagram, and TikTok. The app does not show ads. Starting with iOS 1.17, the iPhone app includes Google Analytics for Firebase, the Meta SDK, and the TikTok Events SDK so we can measure whether our own ads lead to installs, onboarding completion, paywall views, trials, and subscriptions. These kits are linked only to the iPhone app, not to Mac.',
       items: [
         {
           label: 'For everyone (no tracking):',
-          body: 'Google Analytics for Firebase records the in-app moments listed below with every advertising consent turned off, so the data is not used for ads or shared with Meta or TikTok. It only sets Apple’s SKAdNetwork conversion value; Apple then tells the ad network, anonymously and with a delay, whether an ad led to an install and how far the new user got. Meta’s and TikTok’s kits are not started.',
+          body: 'When tracking is not authorized, eligible installs outside the excluded regions below may still use Google Analytics for Firebase with advertising consents denied. In that mode, events are used to set Apple’s SKAdNetwork conversion values so Apple can report anonymous, delayed install attribution to ad networks. Meta and TikTok are not started in that mode. This limited Google Analytics path is application measurement through Apple’s attribution mechanism, not cross-app tracking with the Identifier for Advertisers (IDFA).',
         },
         {
           label: 'Only if you allow tracking:',
-          body: 'After your first completed focus session, the app may show Apple’s age range sheet and, only if you share that you are 18 or older, Apple’s “Allow to track” prompt. If you allow tracking, the in-app moments below are also sent to Meta, TikTok and Google Ads with the Identifier for Advertisers (IDFA), random identifiers created by the kits or the system for this app (such as the identifier for vendor) and basic device information (such as model, OS version, language, time zone and IP address), so they can match them to your interactions with our ads. You can change your choice at any time in iOS Settings → Privacy & Security → Tracking; the app works the same either way.',
+          body: 'After your first completed Focus or Stopwatch session on iOS 26 or later, the app may show Apple’s Declared Age Range sheet once per install and, only if you share that you are 18 or older, Apple’s App Tracking Transparency prompt. If you allow tracking, the in-app moments below may also be sent to Meta, TikTok, and Google with the IDFA, app-scoped device identifiers (such as the identifier for vendor), and basic device information (such as model, OS version, language, time zone, and IP address) so those partners can match them to interactions with our ads. You can change your choice later in iOS Settings → Privacy & Security → Tracking. The app works the same either way. Ad personalization is always turned off in our Firebase configuration.',
         },
         {
           label: 'The in-app moments:',
-          body: 'That the app was opened, that onboarding finished, that the Pro screen was shown (and from which screen), that the first focus session was completed, and that a free trial, subscription or Lifetime purchase started (the plan, its price and currency, and the App Store transaction number).',
+          body: 'Moments that may be measured include app open or activation, onboarding progress and completion, paywall presentation, first completed focus session, and free trial, subscription, or Lifetime purchase conversions (including product identifier, price, currency, and App Store transaction identifier when applicable). Subscription funnel diagnostics may also be recorded in Firebase when that provider is enabled.',
         },
         {
           label: 'What is never sent:',
-          body: 'Your email address, name, account ID, focus history, tag names, notes or Focus Protection choices. Ad personalization is always turned off.',
+          body: 'What is never sent to advertising measurement partners: your email address, name, Pomodoro account ID, focus history contents, tag names, session notes, or Focus Protection choices.',
         },
         {
           label: 'Where measurement is off:',
-          body: 'People who share an age under 18, builds installed through TestFlight or App Review, and App Store accounts from the European Economic Area, the United Kingdom and Switzerland.',
+          body: 'Advertising measurement is off for people who share an age under 18, installs from TestFlight or App Review, and App Store accounts from the European Economic Area, the United Kingdom, and Switzerland. On iOS 17 through iOS 25, the age and tracking prompts are not shown; those installs stay on the limited Google Analytics / SKAdNetwork path when otherwise eligible.',
         },
       ],
       learnMore: 'Learn more:',
@@ -517,21 +536,21 @@ export const enMessages: PulseMessages = {
     },
     notifications: {
       title: 'Notifications and Live Activities (iPhone)',
-      body: 'On iPhone, optional local notifications and Live Activities help you see when a session ends or keep an active session visible on the Lock Screen and Dynamic Island. Permission is requested when you choose to enable related features. Notification and Live Activity content stays on your device and is not sent to our servers.',
+      body: 'On iPhone, optional local notifications and Live Activities help you see when a session ends or keep an active session visible on the Lock Screen and Dynamic Island. Starting with iOS 1.17, the app may also schedule a local reminder before an eligible free trial ends. Permission is requested when you choose to enable related features. Notification and Live Activity content stays on your device and is not sent to our servers. These reminders are local notifications, not push messages from our servers.',
     },
     whatWeDoNotDo: {
       title: 'What we do not do',
       items: [
-        'No ads in the app',
-        'No sharing of your account, email, or focus data with advertising platforms',
+        'No ads shown inside the app',
         'No sale of personal information',
+        'No sharing of your email, account ID, focus history, tag names, session notes, or Focus Protection choices with advertising platforms',
         'No access to your contacts, photos, precise location, camera, or microphone for analytics',
         'No collection or upload of Screen Time usage details beyond the opaque tokens Apple provides for Focus Protection on your device',
       ],
     },
     children: {
       title: 'Children',
-      body: `${PULSE_APP_NAME} does not knowingly collect personal information from children beyond what an account needs to sync, as described above. Analytics signals are anonymous and do not include personal content. People who share an age under 18 through Apple’s age range sheet are never measured for advertising, and the “Allow to track” prompt is only shown to people who share that they are 18 or older.`,
+      body: `${PULSE_APP_NAME} does not knowingly collect personal information from children beyond what an account needs to sync, as described above. Product analytics signals are anonymous and do not include personal content. Starting with iOS 1.17, people who share an age under 18 through Apple’s Declared Age Range sheet are never measured for advertising, and the App Tracking Transparency prompt is only shown to people who share that they are 18 or older.`,
     },
     privacyRights: {
       title: 'Your privacy rights (including GDPR and KVKK)',
@@ -541,7 +560,7 @@ export const enMessages: PulseMessages = {
         'Request access to the personal data we hold about your account',
         'Request correction of inaccurate personal data',
         'Export your data from the app (Settings → Account → Export my data)',
-        'Delete your account and synced data (Settings → Account → Delete account), or ask us to help with deletion',
+        'Delete your account and synced data (Settings → Account → Delete account, or the iPhone paywall account menu), or ask us to help with deletion',
         'Object to or restrict certain processing where the law provides that right',
         'Lodge a complaint with your local data protection authority',
       ],
