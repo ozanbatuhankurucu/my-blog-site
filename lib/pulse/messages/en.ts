@@ -495,24 +495,36 @@ export const enMessages: PulseMessages = {
       learnMore: 'Learn more:',
       faqLabel: 'TelemetryDeck Privacy FAQ',
     },
-    advertisingMeasurement: {
+    advertising: {
       title: 'Advertising measurement (iPhone, starting with iOS 1.17)',
       intro:
         'We advertise Pomodoro on platforms such as Google, Instagram, and TikTok. The app does not show ads. Starting with iOS 1.17, the iPhone app includes Google Analytics for Firebase, the Meta SDK, and the TikTok Events SDK so we can measure whether our own ads lead to installs, onboarding completion, paywall views, trials, and subscriptions. These kits are linked only to the iPhone app, not to Mac.',
-      limitedBody:
-        'When tracking is not authorized, eligible installs outside the excluded regions below may still use Google Analytics for Firebase with advertising consents denied. In that mode, events are used to set Apple’s SKAdNetwork conversion values so Apple can report anonymous, delayed install attribution to ad networks. Meta and TikTok are not started in that mode. This limited Google Analytics path is application measurement through Apple’s attribution mechanism, not cross-app tracking with the Identifier for Advertisers (IDFA).',
-      trackingBody:
-        'After your first completed Focus or Stopwatch session on iOS 26 or later, the app may show Apple’s Declared Age Range sheet once per install and, only if you share that you are 18 or older, Apple’s App Tracking Transparency prompt. If you allow tracking, the in-app moments below may also be sent to Meta, TikTok, and Google with the IDFA, app-scoped device identifiers (such as the identifier for vendor), and basic device information (such as model, OS version, language, time zone, and IP address) so those partners can match them to interactions with our ads. You can change your choice later in iOS Settings → Privacy & Security → Tracking. The app works the same either way. Ad personalization is always turned off in our Firebase configuration.',
-      momentsBody:
-        'Moments that may be measured include app open or activation, onboarding progress and completion, paywall presentation, first completed focus session, and free trial, subscription, or Lifetime purchase conversions (including product identifier, price, currency, and App Store transaction identifier when applicable). Subscription funnel diagnostics may also be recorded in Firebase when that provider is enabled.',
-      neverSentBody:
-        'What is never sent to advertising measurement partners: your email address, name, Pomodoro account ID, focus history contents, tag names, session notes, or Focus Protection choices.',
-      whereOffBody:
-        'Advertising measurement is off for people who share an age under 18, installs from TestFlight or App Review, and App Store accounts from the European Economic Area, the United Kingdom, and Switzerland. On iOS 17 through iOS 25, the age and tracking prompts are not shown; those installs stay on the limited Google Analytics / SKAdNetwork path when otherwise eligible.',
+      items: [
+        {
+          label: 'For everyone (no tracking):',
+          body: 'When tracking is not authorized, eligible installs outside the excluded regions below may still use Google Analytics for Firebase with advertising consents denied. In that mode, events are used to set Apple’s SKAdNetwork conversion values so Apple can report anonymous, delayed install attribution to ad networks. Meta and TikTok are not started in that mode. This limited Google Analytics path is application measurement through Apple’s attribution mechanism, not cross-app tracking with the Identifier for Advertisers (IDFA).',
+        },
+        {
+          label: 'Only if you allow tracking:',
+          body: 'After your first completed Focus or Stopwatch session on iOS 26 or later, the app may show Apple’s Declared Age Range sheet once per install and, only if you share that you are 18 or older, Apple’s App Tracking Transparency prompt. If you allow tracking, the in-app moments below may also be sent to Meta, TikTok, and Google with the IDFA, app-scoped device identifiers (such as the identifier for vendor), and basic device information (such as model, OS version, language, time zone, and IP address) so those partners can match them to interactions with our ads. You can change your choice later in iOS Settings → Privacy & Security → Tracking. The app works the same either way. Ad personalization is always turned off in our Firebase configuration.',
+        },
+        {
+          label: 'The in-app moments:',
+          body: 'Moments that may be measured include app open or activation, onboarding progress and completion, paywall presentation, first completed focus session, and free trial, subscription, or Lifetime purchase conversions (including product identifier, price, currency, and App Store transaction identifier when applicable). Subscription funnel diagnostics may also be recorded in Firebase when that provider is enabled.',
+        },
+        {
+          label: 'What is never sent:',
+          body: 'What is never sent to advertising measurement partners: your email address, name, Pomodoro account ID, focus history contents, tag names, session notes, or Focus Protection choices.',
+        },
+        {
+          label: 'Where measurement is off:',
+          body: 'Advertising measurement is off for people who share an age under 18, installs from TestFlight or App Review, and App Store accounts from the European Economic Area, the United Kingdom, and Switzerland. On iOS 17 through iOS 25, the age and tracking prompts are not shown; those installs stay on the limited Google Analytics / SKAdNetwork path when otherwise eligible.',
+        },
+      ],
       learnMore: 'Learn more:',
-      googleLabel: 'How Google uses information from apps that use its services',
-      metaLabel: 'Meta Privacy Policy',
-      tiktokLabel: 'TikTok Privacy Policy',
+      googleLinkLabel: 'How Google uses information from apps that use its services',
+      metaLinkLabel: 'Meta Privacy Policy',
+      tiktokLinkLabel: 'TikTok Privacy Policy',
     },
     appStoreUpdates: {
       title: 'App Store updates',

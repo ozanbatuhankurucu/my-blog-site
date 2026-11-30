@@ -495,24 +495,36 @@ export const deMessages: PulseMessages = {
       learnMore: 'Mehr erfahren:',
       faqLabel: 'TelemetryDeck Privacy FAQ',
     },
-    advertisingMeasurement: {
+    advertising: {
       title: 'Werbemessung (iPhone, ab iOS 1.17)',
       intro:
         'Wir werben für Pomodoro auf Plattformen wie Google, Instagram und TikTok. Die App zeigt keine Anzeigen. Ab iOS 1.17 enthält die iPhone-App Google Analytics for Firebase, das Meta SDK und das TikTok Events SDK, damit wir messen können, ob unsere eigenen Anzeigen zu Installationen, Onboarding-Abschluss, Paywall-Ansichten, Testphasen und Abonnements führen. Diese Kits sind nur mit der iPhone-App verknüpft, nicht mit dem Mac.',
-      limitedBody:
-        'Wenn Tracking nicht autorisiert ist, können berechtigte Installationen außerhalb der unten ausgeschlossenen Regionen weiterhin Google Analytics for Firebase mit abgelehnten Werbeeinwilligungen nutzen. In diesem Modus werden Ereignisse genutzt, um Apples SKAdNetwork-Conversion-Werte zu setzen, damit Apple anonyme, verzögerte Installationsattribution an Werbenetzwerke melden kann. Meta und TikTok werden in diesem Modus nicht gestartet. Dieser begrenzte Google-Analytics-Pfad ist Anwendungsmessung über Apples Attributionsmechanismus, kein Cross-App-Tracking mit der Identifier for Advertisers (IDFA).',
-      trackingBody:
-        'Nach Ihrer ersten abgeschlossenen Fokus- oder Stopwatch-Sitzung auf iOS 26 oder neuer kann die App einmal pro Installation Apples Declared-Age-Range-Blatt zeigen und nur wenn Sie teilen, dass Sie 18 oder älter sind, Apples App-Tracking-Transparency-Abfrage. Wenn Sie Tracking erlauben, können die unten genannten In-App-Momente auch an Meta, TikTok und Google mit der IDFA, app-bezogenen Gerätekennungen (z. B. Identifier for Vendor) und grundlegenden Geräteinformationen (z. B. Modell, OS-Version, Sprache, Zeitzone und IP-Adresse) gesendet werden, damit diese Partner sie mit Interaktionen mit unseren Anzeigen abgleichen können. Sie können Ihre Wahl später unter iOS-Einstellungen → Datenschutz & Sicherheit → Tracking ändern. Die App funktioniert in beiden Fällen gleich. Werbe-Personalisierung ist in unserer Firebase-Konfiguration immer ausgeschaltet.',
-      momentsBody:
-        'Messbare Momente können App-Öffnung oder Aktivierung, Onboarding-Fortschritt und -Abschluss, Paywall-Darstellung, erste abgeschlossene Fokus-Sitzung sowie kostenlose Test-, Abonnement- oder Lifetime-Kauf-Conversions umfassen (einschließlich Produktkennung, Preis, Währung und App-Store-Transaktionskennung sofern zutreffend). Abonnement-Funnel-Diagnosen können auch in Firebase aufgezeichnet werden, wenn dieser Anbieter aktiviert ist.',
-      neverSentBody:
-        'Was nie an Werbemessungspartner gesendet wird: Ihre E-Mail-Adresse, Name, Pomodoro-Konto-ID, Inhalte des Fokusverlaufs, Tagnamen, Sitzungsnotizen oder Focus-Protection-Auswahl.',
-      whereOffBody:
-        'Werbemessung ist aus für Personen, die ein Alter unter 18 teilen, Installationen aus TestFlight oder App Review sowie App-Store-Konten aus dem Europäischen Wirtschaftsraum, dem Vereinigten Königreich und der Schweiz. Unter iOS 17 bis iOS 25 werden Alters- und Tracking-Abfragen nicht gezeigt; diese Installationen bleiben auf dem begrenzten Google-Analytics-/SKAdNetwork-Pfad, wenn sie sonst berechtigt sind.',
+      items: [
+        {
+          label: 'Für alle (kein Tracking):',
+          body: 'Wenn Tracking nicht autorisiert ist, können berechtigte Installationen außerhalb der unten ausgeschlossenen Regionen weiterhin Google Analytics for Firebase mit abgelehnten Werbeeinwilligungen nutzen. In diesem Modus werden Ereignisse genutzt, um Apples SKAdNetwork-Conversion-Werte zu setzen, damit Apple anonyme, verzögerte Installationsattribution an Werbenetzwerke melden kann. Meta und TikTok werden in diesem Modus nicht gestartet. Dieser begrenzte Google-Analytics-Pfad ist Anwendungsmessung über Apples Attributionsmechanismus, kein Cross-App-Tracking mit der Identifier for Advertisers (IDFA).',
+        },
+        {
+          label: 'Nur wenn Sie Tracking erlauben:',
+          body: 'Nach Ihrer ersten abgeschlossenen Fokus- oder Stopwatch-Sitzung auf iOS 26 oder neuer kann die App einmal pro Installation Apples Declared-Age-Range-Blatt zeigen und nur wenn Sie teilen, dass Sie 18 oder älter sind, Apples App-Tracking-Transparency-Abfrage. Wenn Sie Tracking erlauben, können die unten genannten In-App-Momente auch an Meta, TikTok und Google mit der IDFA, app-bezogenen Gerätekennungen (z. B. Identifier for Vendor) und grundlegenden Geräteinformationen (z. B. Modell, OS-Version, Sprache, Zeitzone und IP-Adresse) gesendet werden, damit diese Partner sie mit Interaktionen mit unseren Anzeigen abgleichen können. Sie können Ihre Wahl später unter iOS-Einstellungen → Datenschutz & Sicherheit → Tracking ändern. Die App funktioniert in beiden Fällen gleich. Werbe-Personalisierung ist in unserer Firebase-Konfiguration immer ausgeschaltet.',
+        },
+        {
+          label: 'Die In-App-Momente:',
+          body: 'Messbare Momente können App-Öffnung oder Aktivierung, Onboarding-Fortschritt und -Abschluss, Paywall-Darstellung, erste abgeschlossene Fokus-Sitzung sowie kostenlose Test-, Abonnement- oder Lifetime-Kauf-Conversions umfassen (einschließlich Produktkennung, Preis, Währung und App-Store-Transaktionskennung sofern zutreffend). Abonnement-Funnel-Diagnosen können auch in Firebase aufgezeichnet werden, wenn dieser Anbieter aktiviert ist.',
+        },
+        {
+          label: 'Was nie gesendet wird:',
+          body: 'Was nie an Werbemessungspartner gesendet wird: Ihre E-Mail-Adresse, Name, Pomodoro-Konto-ID, Inhalte des Fokusverlaufs, Tagnamen, Sitzungsnotizen oder Focus-Protection-Auswahl.',
+        },
+        {
+          label: 'Wo die Messung deaktiviert ist:',
+          body: 'Werbemessung ist aus für Personen, die ein Alter unter 18 teilen, Installationen aus TestFlight oder App Review sowie App-Store-Konten aus dem Europäischen Wirtschaftsraum, dem Vereinigten Königreich und der Schweiz. Unter iOS 17 bis iOS 25 werden Alters- und Tracking-Abfragen nicht gezeigt; diese Installationen bleiben auf dem begrenzten Google-Analytics-/SKAdNetwork-Pfad, wenn sie sonst berechtigt sind.',
+        },
+      ],
       learnMore: 'Mehr erfahren:',
-      googleLabel: 'Wie Google Informationen aus Apps verwendet, die seine Dienste nutzen',
-      metaLabel: 'Meta Privacy Policy',
-      tiktokLabel: 'TikTok Privacy Policy',
+      googleLinkLabel: 'Wie Google Informationen aus Apps verwendet, die seine Dienste nutzen',
+      metaLinkLabel: 'Meta Privacy Policy',
+      tiktokLinkLabel: 'TikTok Privacy Policy',
     },
     appStoreUpdates: {
       title: 'App-Store-Updates',

@@ -495,24 +495,36 @@ export const jaMessages: PulseMessages = {
       learnMore: '詳細:',
       faqLabel: 'TelemetryDeck Privacy FAQ',
     },
-    advertisingMeasurement: {
+    advertising: {
       title: '広告測定（iPhone、iOS 1.17以降）',
       intro:
         'Google、Instagram、TikTokなどのプラットフォームでPomodoroを広告します。アプリは広告を表示しません。iOS 1.17以降、iPhoneアプリにはGoogle Analytics for Firebase、Meta SDK、TikTok Events SDKが含まれ、自社広告がインストール、オンボーディング完了、ペイウォール表示、トライアル、サブスクリプションにつながったかを測定できます。これらのキットはiPhoneアプリにのみ紐づき、Macにはありません。',
-      limitedBody:
-        'トラッキングが許可されていない場合でも、下記の除外地域以外の対象インストールは、広告同意を拒否した状態でGoogle Analytics for Firebaseを使うことがあります。そのモードでは、Appleが広告ネットワークへ匿名で遅延したインストール帰属を報告できるよう、イベントがAppleのSKAdNetworkコンバージョン値の設定に使われます。MetaとTikTokはそのモードでは起動されません。この限定的なGoogle Analytics経路は、Identifier for Advertisers（IDFA）によるクロスアプリ追跡ではなく、Appleの帰属メカニズムによるアプリ測定です。',
-      trackingBody:
-        'iOS 26以降で最初のフォーカスまたはStopwatchセッション完了後、アプリはインストールごとに一度AppleのDeclared Age Rangeシートを表示し、18歳以上であることを共有した場合にのみAppleのApp Tracking Transparencyプロンプトを表示する場合があります。トラッキングを許可すると、下記のアプリ内モーメントがIDFA、アプリ範囲のデバイス識別子（identifier for vendorなど）、基本的なデバイス情報（モデル、OSバージョン、言語、タイムゾーン、IPアドレスなど）とともにMeta、TikTok、Googleへも送信され、パートナーが自社広告とのやり取りに照合できるようになります。後からiOS設定 → プライバシーとセキュリティ → トラッキングで変更できます。どちらの選択でもアプリの動作は同じです。Firebase設定では広告のパーソナライズは常にオフです。',
-      momentsBody:
-        '測定される可能性があるモーメントには、アプリの起動またはアクティブ化、オンボーディングの進捗と完了、ペイウォール表示、最初のフォーカスセッション完了、無料トライアル・サブスクリプション・Lifetime購入のコンバージョン（該当する場合は製品識別子、価格、通貨、App Store取引識別子を含む）があります。そのプロバイダーが有効な場合、サブスクリプションファネルの診断がFirebaseに記録されることもあります。',
-      neverSentBody:
-        '広告測定パートナーに決して送られないもの: メールアドレス、名前、PomodoroアカウントID、フォーカス履歴の内容、タグ名、セッションメモ、Focus Protectionの選択。',
-      whereOffBody:
-        '広告測定は、18歳未満の年齢を共有した人、TestFlightまたはApp Reviewからのインストール、欧州経済領域・英国・スイスのApp Storeアカウントではオフです。iOS 17からiOS 25では年齢とトラッキングのプロンプトは表示されず、それ以外で対象であれば限定的なGoogle Analytics / SKAdNetwork経路のままです。',
+      items: [
+        {
+          label: 'すべてのユーザー（トラッキングなし）:',
+          body: 'トラッキングが許可されていない場合でも、下記の除外地域以外の対象インストールは、広告同意を拒否した状態でGoogle Analytics for Firebaseを使うことがあります。そのモードでは、Appleが広告ネットワークへ匿名で遅延したインストール帰属を報告できるよう、イベントがAppleのSKAdNetworkコンバージョン値の設定に使われます。MetaとTikTokはそのモードでは起動されません。この限定的なGoogle Analytics経路は、Identifier for Advertisers（IDFA）によるクロスアプリ追跡ではなく、Appleの帰属メカニズムによるアプリ測定です。',
+        },
+        {
+          label: 'トラッキングを許可した場合のみ:',
+          body: 'iOS 26以降で最初のフォーカスまたはStopwatchセッション完了後、アプリはインストールごとに一度AppleのDeclared Age Rangeシートを表示し、18歳以上であることを共有した場合にのみAppleのApp Tracking Transparencyプロンプトを表示する場合があります。トラッキングを許可すると、下記のアプリ内モーメントがIDFA、アプリ範囲のデバイス識別子（identifier for vendorなど）、基本的なデバイス情報（モデル、OSバージョン、言語、タイムゾーン、IPアドレスなど）とともにMeta、TikTok、Googleへも送信され、パートナーが自社広告とのやり取りに照合できるようになります。後からiOS設定 → プライバシーとセキュリティ → トラッキングで変更できます。どちらの選択でもアプリの動作は同じです。Firebase設定では広告のパーソナライズは常にオフです。',
+        },
+        {
+          label: 'アプリ内の出来事:',
+          body: '測定される可能性があるモーメントには、アプリの起動またはアクティブ化、オンボーディングの進捗と完了、ペイウォール表示、最初のフォーカスセッション完了、無料トライアル・サブスクリプション・Lifetime購入のコンバージョン（該当する場合は製品識別子、価格、通貨、App Store取引識別子を含む）があります。そのプロバイダーが有効な場合、サブスクリプションファネルの診断がFirebaseに記録されることもあります。',
+        },
+        {
+          label: '送信されないもの:',
+          body: '広告測定パートナーに決して送られないもの: メールアドレス、名前、PomodoroアカウントID、フォーカス履歴の内容、タグ名、セッションメモ、Focus Protectionの選択。',
+        },
+        {
+          label: '測定を行わない対象:',
+          body: '広告測定は、18歳未満の年齢を共有した人、TestFlightまたはApp Reviewからのインストール、欧州経済領域・英国・スイスのApp Storeアカウントではオフです。iOS 17からiOS 25では年齢とトラッキングのプロンプトは表示されず、それ以外で対象であれば限定的なGoogle Analytics / SKAdNetwork経路のままです。',
+        },
+      ],
       learnMore: '詳細:',
-      googleLabel: 'Googleがそのサービスを使うアプリからの情報をどう利用するか',
-      metaLabel: 'Meta Privacy Policy',
-      tiktokLabel: 'TikTok Privacy Policy',
+      googleLinkLabel: 'Googleがそのサービスを使うアプリからの情報をどう利用するか',
+      metaLinkLabel: 'Meta Privacy Policy',
+      tiktokLinkLabel: 'TikTok Privacy Policy',
     },
     appStoreUpdates: {
       title: 'App Storeのアップデート',

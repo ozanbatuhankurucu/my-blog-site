@@ -145,13 +145,12 @@ describe('Pulse message catalogs', () => {
       assert.ok(messages.privacy.analytics.introAfterLink.length > 0)
       assert.ok(messages.privacy.onboarding.title.length > 0)
       assert.ok(messages.privacy.onboarding.body.length > 0)
-      assert.ok(messages.privacy.advertisingMeasurement.title.length > 0)
-      assert.ok(messages.privacy.advertisingMeasurement.intro.length > 0)
-      assert.ok(messages.privacy.advertisingMeasurement.limitedBody.length > 0)
-      assert.ok(messages.privacy.advertisingMeasurement.trackingBody.length > 0)
-      assert.ok(messages.privacy.advertisingMeasurement.momentsBody.length > 0)
-      assert.ok(messages.privacy.advertisingMeasurement.neverSentBody.length > 0)
-      assert.ok(messages.privacy.advertisingMeasurement.whereOffBody.length > 0)
+      assert.ok(messages.privacy.advertising.title.length > 0)
+      assert.ok(messages.privacy.advertising.intro.length > 0)
+      assert.equal(messages.privacy.advertising.items.length, 5)
+      assert.ok(messages.privacy.advertising.googleLinkLabel.length > 0)
+      assert.ok(messages.privacy.advertising.metaLinkLabel.length > 0)
+      assert.ok(messages.privacy.advertising.tiktokLinkLabel.length > 0)
       assert.equal(messages.privacy.whatWeDoNotDo.items.length, 5)
       assert.ok(messages.privacy.processors.bodyBeforeSupabase.length > 0)
       assert.ok(messages.privacy.processors.bodyAfterSupabase.length > 0)
@@ -195,8 +194,8 @@ describe('Pulse message catalogs', () => {
       assert.match(privacy.summary.body, /RevenueCat|Focus Protection|Pomodoro Pro/i)
       assert.match(privacy.summary.body, /1\.17/)
       assert.match(
-        privacy.advertisingMeasurement.intro,
-        /Firebase|Meta|TikTok|Google Analytics|SKAdNetwork|Firebase|메타|틱톡/i
+        privacy.advertising.intro + privacy.advertising.items.map((item) => item.body).join(' '),
+        /Firebase|Meta|TikTok|Google Analytics|SKAdNetwork|메타|틱톡/i
       )
       assert.match(
         privacy.purchases.bodyBeforeRevenueCat,

@@ -495,24 +495,36 @@ export const trMessages: PulseMessages = {
       learnMore: 'Daha fazla bilgi:',
       faqLabel: 'TelemetryDeck Privacy FAQ',
     },
-    advertisingMeasurement: {
+    advertising: {
       title: 'Reklam ölçümü (iPhone, iOS 1.17’den itibaren)',
       intro:
         'Pomodoro’yu Google, Instagram ve TikTok gibi platformlarda reklam ederiz. Uygulama reklam göstermez. iOS 1.17’den itibaren iPhone uygulaması, kendi reklamlarımızın yükleme, tanıtım tamamlama, ödeme duvarı görüntüleme, deneme ve aboneliklere yol açıp açmadığını ölçmek için Google Analytics for Firebase, Meta SDK ve TikTok Events SDK içerir. Bu kitler yalnızca iPhone uygulamasına bağlıdır, Mac’e değil.',
-      limitedBody:
-        'Takip yetkilendirilmediğinde, aşağıdaki hariç tutulan bölgeler dışındaki uygun yüklemeler yine de reklam onayları reddedilmiş halde Google Analytics for Firebase kullanabilir. Bu modda olaylar, Apple’ın reklam ağlarına anonim, gecikmeli yükleme atfı bildirebilmesi için Apple’ın SKAdNetwork dönüşüm değerlerini ayarlamak üzere kullanılır. Meta ve TikTok o modda başlatılmaz. Bu sınırlı Google Analytics yolu, Identifier for Advertisers (IDFA) ile uygulama arası takip değil, Apple’ın atıf mekanizması üzerinden uygulama ölçümüdür.',
-      trackingBody:
-        'iOS 26 veya sonrasında ilk tamamlanan Odak veya Stopwatch seansınızdan sonra uygulama, kurulum başına bir kez Apple’ın Declared Age Range sayfasını gösterebilir ve yalnızca 18 yaşında veya daha büyük olduğunuzu paylaşırsanız Apple’ın App Tracking Transparency istemini gösterebilir. Takibe izin verirseniz, aşağıdaki uygulama içi anlar Meta, TikTok ve Google’a IDFA, uygulama kapsamlı cihaz tanımlayıcıları (örneğin identifier for vendor) ve temel cihaz bilgileri (model, işletim sistemi sürümü, dil, saat dilimi ve IP adresi gibi) ile de gönderilebilir; böylece bu ortaklar bunları reklamlarımızla etkileşimlere eşleştirebilir. Seçiminizi daha sonra iOS Ayarları → Gizlilik ve Güvenlik → Takip’ten değiştirebilirsiniz. Uygulama her iki şekilde de aynı çalışır. Firebase yapılandırmamızda reklam kişiselleştirme her zaman kapalıdır.',
-      momentsBody:
-        'Ölçülebilecek anlar arasında uygulama açılışı veya etkinleştirme, tanıtım ilerlemesi ve tamamlama, ödeme duvarı sunumu, ilk tamamlanan odak seansı ve ücretsiz deneme, abonelik veya Lifetime satın alma dönüşümleri (uygun olduğunda ürün tanımlayıcısı, fiyat, para birimi ve App Store işlem tanımlayıcısı dahil) yer alır. Bu sağlayıcı etkinleştirildiğinde abonelik hunisi tanıları Firebase’de de kaydedilebilir.',
-      neverSentBody:
-        'Reklam ölçüm ortaklarına asla gönderilmeyenler: e-posta adresiniz, adınız, Pomodoro hesap kimliğiniz, odak geçmişi içeriği, etiket adları, seans notları veya Focus Protection seçimleri.',
-      whereOffBody:
-        'Reklam ölçümü, 18 yaşın altında bir yaş paylaşan kişiler, TestFlight veya App Review yüklemeleri ve Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre’deki App Store hesapları için kapalıdır. iOS 17 ile iOS 25 arasında yaş ve takip istemleri gösterilmez; bu yüklemeler aksi halde uygunsa sınırlı Google Analytics / SKAdNetwork yolunda kalır.',
+      items: [
+        {
+          label: 'Herkes için (izleme yok):',
+          body: 'Takip yetkilendirilmediğinde, aşağıdaki hariç tutulan bölgeler dışındaki uygun yüklemeler yine de reklam onayları reddedilmiş halde Google Analytics for Firebase kullanabilir. Bu modda olaylar, Apple’ın reklam ağlarına anonim, gecikmeli yükleme atfı bildirebilmesi için Apple’ın SKAdNetwork dönüşüm değerlerini ayarlamak üzere kullanılır. Meta ve TikTok o modda başlatılmaz. Bu sınırlı Google Analytics yolu, Identifier for Advertisers (IDFA) ile uygulama arası takip değil, Apple’ın atıf mekanizması üzerinden uygulama ölçümüdür.',
+        },
+        {
+          label: 'Yalnızca izlemeye izin verirseniz:',
+          body: 'iOS 26 veya sonrasında ilk tamamlanan Odak veya Stopwatch seansınızdan sonra uygulama, kurulum başına bir kez Apple’ın Declared Age Range sayfasını gösterebilir ve yalnızca 18 yaşında veya daha büyük olduğunuzu paylaşırsanız Apple’ın App Tracking Transparency istemini gösterebilir. Takibe izin verirseniz, aşağıdaki uygulama içi anlar Meta, TikTok ve Google’a IDFA, uygulama kapsamlı cihaz tanımlayıcıları (örneğin identifier for vendor) ve temel cihaz bilgileri (model, işletim sistemi sürümü, dil, saat dilimi ve IP adresi gibi) ile de gönderilebilir; böylece bu ortaklar bunları reklamlarımızla etkileşimlere eşleştirebilir. Seçiminizi daha sonra iOS Ayarları → Gizlilik ve Güvenlik → Takip’ten değiştirebilirsiniz. Uygulama her iki şekilde de aynı çalışır. Firebase yapılandırmamızda reklam kişiselleştirme her zaman kapalıdır.',
+        },
+        {
+          label: 'Uygulama içi anlar:',
+          body: 'Ölçülebilecek anlar arasında uygulama açılışı veya etkinleştirme, tanıtım ilerlemesi ve tamamlama, ödeme duvarı sunumu, ilk tamamlanan odak seansı ve ücretsiz deneme, abonelik veya Lifetime satın alma dönüşümleri (uygun olduğunda ürün tanımlayıcısı, fiyat, para birimi ve App Store işlem tanımlayıcısı dahil) yer alır. Bu sağlayıcı etkinleştirildiğinde abonelik hunisi tanıları Firebase’de de kaydedilebilir.',
+        },
+        {
+          label: 'Asla gönderilmeyenler:',
+          body: 'Reklam ölçüm ortaklarına asla gönderilmeyenler: e-posta adresiniz, adınız, Pomodoro hesap kimliğiniz, odak geçmişi içeriği, etiket adları, seans notları veya Focus Protection seçimleri.',
+        },
+        {
+          label: 'Ölçümün kapalı olduğu durumlar:',
+          body: 'Reklam ölçümü, 18 yaşın altında bir yaş paylaşan kişiler, TestFlight veya App Review yüklemeleri ve Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre’deki App Store hesapları için kapalıdır. iOS 17 ile iOS 25 arasında yaş ve takip istemleri gösterilmez; bu yüklemeler aksi halde uygunsa sınırlı Google Analytics / SKAdNetwork yolunda kalır.',
+        },
+      ],
       learnMore: 'Daha fazla bilgi:',
-      googleLabel: 'Google’ın hizmetlerini kullanan uygulamalardan gelen bilgileri nasıl kullandığı',
-      metaLabel: 'Meta Privacy Policy',
-      tiktokLabel: 'TikTok Privacy Policy',
+      googleLinkLabel: 'Google’ın hizmetlerini kullanan uygulamalardan gelen bilgileri nasıl kullandığı',
+      metaLinkLabel: 'Meta Privacy Policy',
+      tiktokLinkLabel: 'TikTok Privacy Policy',
     },
     appStoreUpdates: {
       title: 'App Store güncellemeleri',

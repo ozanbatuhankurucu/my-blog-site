@@ -495,24 +495,36 @@ export const zhHantMessages: PulseMessages = {
       learnMore: '瞭解更多：',
       faqLabel: 'TelemetryDeck Privacy FAQ',
     },
-    advertisingMeasurement: {
+    advertising: {
       title: '廣告衡量（iPhone，自 iOS 1.17 起）',
       intro:
         '我們在 Google、Instagram 與 TikTok 等平台上為 Pomodoro 投放廣告。應用不顯示廣告。自 iOS 1.17 起，iPhone 應用包含 Google Analytics for Firebase、Meta SDK 與 TikTok Events SDK，以便衡量我們自己的廣告是否帶來安裝、引導完成、付費牆瀏覽、試用與訂閱。這些套件僅關聯到 iPhone 應用，不關聯到 Mac。',
-      limitedBody:
-        '在追蹤未獲授權時，下方排除地區以外的符合條件安裝仍可能在廣告同意被拒絕的情況下使用 Google Analytics for Firebase。在該模式下，事件用於設定 Apple 的 SKAdNetwork 轉換值，以便 Apple 向廣告網路報告匿名、延遲的安裝歸因。Meta 與 TikTok 不會在該模式下啟動。此有限的 Google Analytics 路徑是通過 Apple 歸因機制進行的應用衡量，而非使用 Identifier for Advertisers（IDFA）的跨應用追蹤。',
-      trackingBody:
-        '在 iOS 26 或更高版本上完成首次專注或 Stopwatch 時段後，應用可能在每次安裝顯示一次 Apple 的 Declared Age Range 表單，並且僅當你分享你已滿 18 歲時，才顯示 Apple 的 App Tracking Transparency 提示。若你允許追蹤，下方應用內時刻也可能連同 IDFA、應用範圍裝置識別碼（例如 identifier for vendor）以及基本裝置資訊（例如型號、作業系統版本、語言、時區與 IP 地址）發送給 Meta、TikTok 與 Google，以便這些合作夥伴將其匹配到與我們廣告的互動。你可稍後在 iOS 設定 → 隱私權與安全性 → 追蹤中更改選擇。無論哪種選擇，應用的行為相同。我們的 Firebase 配置中廣告個人化始終關閉。',
-      momentsBody:
-        '可能衡量的時刻包括應用開啟或激活、引導進度與完成、付費牆展示、首次完成的專注時段，以及免費試用、訂閱或 Lifetime 購買轉換（在適用時包括產品識別碼、價格、貨幣與 App Store 交易識別碼）。啟用該提供方時，也可能在 Firebase 中記錄訂閱漏斗診斷。',
-      neverSentBody:
-        '永不發送給廣告衡量合作夥伴的內容：你的電子郵件地址、姓名、Pomodoro 帳號 ID、專注歷史內容、標籤名稱、時段備註或 Focus Protection 選擇。',
-      whereOffBody:
-        '對分享未滿 18 歲的人、來自 TestFlight 或 App Review 的安裝，以及歐洲經濟區、英國與瑞士的 App Store 帳號，廣告衡量處於關閉狀態。在 iOS 17 至 iOS 25 上，不會顯示年齡與追蹤提示；這些安裝在其他方面符合條件時會停留在有限的 Google Analytics / SKAdNetwork 路徑上。',
+      items: [
+        {
+          label: '對所有人（不追蹤）：',
+          body: '在追蹤未獲授權時，下方排除地區以外的符合條件安裝仍可能在廣告同意被拒絕的情況下使用 Google Analytics for Firebase。在該模式下，事件用於設定 Apple 的 SKAdNetwork 轉換值，以便 Apple 向廣告網路報告匿名、延遲的安裝歸因。Meta 與 TikTok 不會在該模式下啟動。此有限的 Google Analytics 路徑是通過 Apple 歸因機制進行的應用衡量，而非使用 Identifier for Advertisers（IDFA）的跨應用追蹤。',
+        },
+        {
+          label: '僅在你允許追蹤時：',
+          body: '在 iOS 26 或更高版本上完成首次專注或 Stopwatch 時段後，應用可能在每次安裝顯示一次 Apple 的 Declared Age Range 表單，並且僅當你分享你已滿 18 歲時，才顯示 Apple 的 App Tracking Transparency 提示。若你允許追蹤，下方應用內時刻也可能連同 IDFA、應用範圍裝置識別碼（例如 identifier for vendor）以及基本裝置資訊（例如型號、作業系統版本、語言、時區與 IP 地址）發送給 Meta、TikTok 與 Google，以便這些合作夥伴將其匹配到與我們廣告的互動。你可稍後在 iOS 設定 → 隱私權與安全性 → 追蹤中更改選擇。無論哪種選擇，應用的行為相同。我們的 Firebase 配置中廣告個人化始終關閉。',
+        },
+        {
+          label: 'App 內事件：',
+          body: '可能衡量的時刻包括應用開啟或激活、引導進度與完成、付費牆展示、首次完成的專注時段，以及免費試用、訂閱或 Lifetime 購買轉換（在適用時包括產品識別碼、價格、貨幣與 App Store 交易識別碼）。啟用該提供方時，也可能在 Firebase 中記錄訂閱漏斗診斷。',
+        },
+        {
+          label: '絕不會傳送的內容：',
+          body: '永不發送給廣告衡量合作夥伴的內容：你的電子郵件地址、姓名、Pomodoro 帳號 ID、專注歷史內容、標籤名稱、時段備註或 Focus Protection 選擇。',
+        },
+        {
+          label: '不進行衡量的情況：',
+          body: '對分享未滿 18 歲的人、來自 TestFlight 或 App Review 的安裝，以及歐洲經濟區、英國與瑞士的 App Store 帳號，廣告衡量處於關閉狀態。在 iOS 17 至 iOS 25 上，不會顯示年齡與追蹤提示；這些安裝在其他方面符合條件時會停留在有限的 Google Analytics / SKAdNetwork 路徑上。',
+        },
+      ],
       learnMore: '瞭解更多：',
-      googleLabel: 'Google 如何使用來自使用其服務的應用的資訊',
-      metaLabel: 'Meta Privacy Policy',
-      tiktokLabel: 'TikTok Privacy Policy',
+      googleLinkLabel: 'Google 如何使用來自使用其服務的應用的資訊',
+      metaLinkLabel: 'Meta Privacy Policy',
+      tiktokLinkLabel: 'TikTok Privacy Policy',
     },
     appStoreUpdates: {
       title: 'App Store 更新',

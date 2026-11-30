@@ -1,3 +1,4 @@
+import { Fragment } from 'react'
 import Link from 'next/link'
 import { LuArrowLeft } from 'react-icons/lu'
 import { PulseLocaleSwitcher } from '../PulseLocaleSwitcher'
@@ -16,8 +17,20 @@ export function PulsePrivacyPage({ locale }: PulsePrivacyPageProps) {
   const pulsePath = getPulseAppPath(locale)
   const localeConfig = PULSE_LOCALE_CONFIG[locale]
   const isRtl = localeConfig.dir === 'rtl'
+  const advertisingLinks = [
+    {
+      href: 'https://policies.google.com/technologies/partner-sites',
+      label: messages.advertising.googleLinkLabel,
+    },
+    { href: 'https://www.facebook.com/privacy/policy/', label: messages.advertising.metaLinkLabel },
+    {
+      href: 'https://www.tiktok.com/legal/page/global/privacy-policy/en',
+      label: messages.advertising.tiktokLinkLabel,
+    },
+  ]
 
   return (
+
     <article
       className='container max-w-2xl py-16 md:py-24'
       lang={localeConfig.languageTag}
@@ -176,41 +189,29 @@ export function PulsePrivacyPage({ locale }: PulsePrivacyPageProps) {
         </section>
 
         <section>
-          <h2 className='font-mono text-xl font-medium text-text-primary mb-4'>
-            {messages.advertisingMeasurement.title}
-          </h2>
-          <p className='mb-4'>{messages.advertisingMeasurement.intro}</p>
-          <p className='mb-4'>{messages.advertisingMeasurement.limitedBody}</p>
-          <p className='mb-4'>{messages.advertisingMeasurement.trackingBody}</p>
-          <p className='mb-4'>{messages.advertisingMeasurement.momentsBody}</p>
-          <p className='mb-4'>{messages.advertisingMeasurement.neverSentBody}</p>
-          <p className='mb-4'>{messages.advertisingMeasurement.whereOffBody}</p>
+          <h2 className='font-mono text-xl font-medium text-text-primary mb-4'>{messages.advertising.title}</h2>
+          <p className='mb-4'>{messages.advertising.intro}</p>
+          <ul className='list-disc list-inside space-y-2 mb-4'>
+            {messages.advertising.items.map((item) => (
+              <li key={item.label}>
+                <strong className='font-medium text-text-primary'>{item.label}</strong> {item.body}
+              </li>
+            ))}
+          </ul>
           <p>
-            {messages.advertisingMeasurement.learnMore}{' '}
-            <a
-              href='https://policies.google.com/technologies/partner-sites'
-              className='text-accent hover:text-accent-hover transition-colors'
-              target='_blank'
-              rel='noopener noreferrer'>
-              {messages.advertisingMeasurement.googleLabel}
-            </a>
-            {', '}
-            <a
-              href='https://www.facebook.com/privacy/policy/'
-              className='text-accent hover:text-accent-hover transition-colors'
-              target='_blank'
-              rel='noopener noreferrer'>
-              {messages.advertisingMeasurement.metaLabel}
-            </a>
-            {', '}
-            <a
-              href='https://www.tiktok.com/legal/page/global/privacy-policy/en'
-              className='text-accent hover:text-accent-hover transition-colors'
-              target='_blank'
-              rel='noopener noreferrer'>
-              {messages.advertisingMeasurement.tiktokLabel}
-            </a>
-            .
+            {messages.advertising.learnMore}{' '}
+            {advertisingLinks.map((link, index) => (
+              <Fragment key={link.href}>
+                {index > 0 && ' · '}
+                <a
+                  href={link.href}
+                  className='text-accent hover:text-accent-hover transition-colors'
+                  target='_blank'
+                  rel='noopener noreferrer'>
+                  {link.label}
+                </a>
+              </Fragment>
+            ))}
           </p>
         </section>
 

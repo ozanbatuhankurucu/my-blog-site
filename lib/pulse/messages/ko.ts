@@ -495,24 +495,36 @@ export const koMessages: PulseMessages = {
       learnMore: '자세히 알아보기:',
       faqLabel: 'TelemetryDeck Privacy FAQ',
     },
-    advertisingMeasurement: {
+    advertising: {
       title: '광고 측정(iPhone, iOS 1.17부터)',
       intro:
         'Google, Instagram, TikTok 같은 플랫폼에서 Pomodoro를 광고합니다. 앱은 광고를 표시하지 않습니다. iOS 1.17부터 iPhone 앱에는 Google Analytics for Firebase, Meta SDK, TikTok Events SDK가 포함되어 자체 광고가 설치, 온보딩 완료, 페이월 조회, 체험, 구독으로 이어지는지 측정할 수 있습니다. 이러한 키트는 iPhone 앱에만 연결되며 Mac에는 없습니다.',
-      limitedBody:
-        '추적이 승인되지 않은 경우에도 아래 제외 지역 외의 대상 설치는 광고 동의를 거부한 상태로 Google Analytics for Firebase를 계속 사용할 수 있습니다. 이 모드에서는 Apple이 광고 네트워크에 익명·지연된 설치 어트리뷰션을 보고할 수 있도록 이벤트가 Apple의 SKAdNetwork 전환 값을 설정하는 데 사용됩니다. Meta와 TikTok은 해당 모드에서 시작되지 않습니다. 이 제한된 Google Analytics 경로는 Identifier for Advertisers(IDFA)를 통한 교차 앱 추적이 아니라 Apple의 어트리뷰션 메커니즘을 통한 앱 측정입니다.',
-      trackingBody:
-        'iOS 26 이상에서 첫 완료된 포커스 또는 Stopwatch 세션 이후, 앱은 설치당 한 번 Apple의 Declared Age Range 시트를 표시할 수 있으며, 18세 이상임을 공유한 경우에만 Apple의 App Tracking Transparency 프롬프트를 표시합니다. 추적을 허용하면 아래 인앱 순간이 IDFA, 앱 범위 기기 식별자(identifier for vendor 등), 기본 기기 정보(모델, OS 버전, 언어, 시간대, IP 주소 등)와 함께 Meta, TikTok, Google에도 전송되어 파트너가 자사 광고와의 상호작용에 매칭할 수 있습니다. 나중에 iOS 설정 → 개인정보 보호 및 보안 → 추적에서 선택을 변경할 수 있습니다. 어느 쪽을 선택해도 앱은 동일하게 작동합니다. Firebase 구성에서 광고 개인화는 항상 꺼져 있습니다.',
-      momentsBody:
-        '측정될 수 있는 순간에는 앱 열기 또는 활성화, 온보딩 진행과 완료, 페이월 표시, 첫 완료 포커스 세션, 무료 체험·구독·Lifetime 구매 전환(해당 시 제품 식별자, 가격, 통화, App Store 거래 식별자 포함)이 포함됩니다. 해당 제공자가 활성화된 경우 구독 퍼널 진단이 Firebase에 기록될 수도 있습니다.',
-      neverSentBody:
-        '광고 측정 파트너에게 절대 전송되지 않는 것: 이메일 주소, 이름, Pomodoro 계정 ID, 포커스 기록 내용, 태그 이름, 세션 메모, Focus Protection 선택.',
-      whereOffBody:
-        '광고 측정은 18세 미만 나이를 공유한 사람, TestFlight 또는 App Review 설치, 유럽경제지역·영국·스위스의 App Store 계정에서는 꺼져 있습니다. iOS 17부터 iOS 25까지는 나이와 추적 프롬프트가 표시되지 않으며, 그 외 자격이 있으면 제한된 Google Analytics / SKAdNetwork 경로에 머무릅니다.',
+      items: [
+        {
+          label: '모든 사용자(추적 없음):',
+          body: '추적이 승인되지 않은 경우에도 아래 제외 지역 외의 대상 설치는 광고 동의를 거부한 상태로 Google Analytics for Firebase를 계속 사용할 수 있습니다. 이 모드에서는 Apple이 광고 네트워크에 익명·지연된 설치 어트리뷰션을 보고할 수 있도록 이벤트가 Apple의 SKAdNetwork 전환 값을 설정하는 데 사용됩니다. Meta와 TikTok은 해당 모드에서 시작되지 않습니다. 이 제한된 Google Analytics 경로는 Identifier for Advertisers(IDFA)를 통한 교차 앱 추적이 아니라 Apple의 어트리뷰션 메커니즘을 통한 앱 측정입니다.',
+        },
+        {
+          label: '추적을 허용한 경우에만:',
+          body: 'iOS 26 이상에서 첫 완료된 포커스 또는 Stopwatch 세션 이후, 앱은 설치당 한 번 Apple의 Declared Age Range 시트를 표시할 수 있으며, 18세 이상임을 공유한 경우에만 Apple의 App Tracking Transparency 프롬프트를 표시합니다. 추적을 허용하면 아래 인앱 순간이 IDFA, 앱 범위 기기 식별자(identifier for vendor 등), 기본 기기 정보(모델, OS 버전, 언어, 시간대, IP 주소 등)와 함께 Meta, TikTok, Google에도 전송되어 파트너가 자사 광고와의 상호작용에 매칭할 수 있습니다. 나중에 iOS 설정 → 개인정보 보호 및 보안 → 추적에서 선택을 변경할 수 있습니다. 어느 쪽을 선택해도 앱은 동일하게 작동합니다. Firebase 구성에서 광고 개인화는 항상 꺼져 있습니다.',
+        },
+        {
+          label: '앱 내 이벤트:',
+          body: '측정될 수 있는 순간에는 앱 열기 또는 활성화, 온보딩 진행과 완료, 페이월 표시, 첫 완료 포커스 세션, 무료 체험·구독·Lifetime 구매 전환(해당 시 제품 식별자, 가격, 통화, App Store 거래 식별자 포함)이 포함됩니다. 해당 제공자가 활성화된 경우 구독 퍼널 진단이 Firebase에 기록될 수도 있습니다.',
+        },
+        {
+          label: '절대 전송되지 않는 정보:',
+          body: '광고 측정 파트너에게 절대 전송되지 않는 것: 이메일 주소, 이름, Pomodoro 계정 ID, 포커스 기록 내용, 태그 이름, 세션 메모, Focus Protection 선택.',
+        },
+        {
+          label: '측정이 꺼지는 경우:',
+          body: '광고 측정은 18세 미만 나이를 공유한 사람, TestFlight 또는 App Review 설치, 유럽경제지역·영국·스위스의 App Store 계정에서는 꺼져 있습니다. iOS 17부터 iOS 25까지는 나이와 추적 프롬프트가 표시되지 않으며, 그 외 자격이 있으면 제한된 Google Analytics / SKAdNetwork 경로에 머무릅니다.',
+        },
+      ],
       learnMore: '자세히 알아보기:',
-      googleLabel: 'Google이 자사 서비스를 사용하는 앱의 정보를 어떻게 사용하는지',
-      metaLabel: 'Meta Privacy Policy',
-      tiktokLabel: 'TikTok Privacy Policy',
+      googleLinkLabel: 'Google이 자사 서비스를 사용하는 앱의 정보를 어떻게 사용하는지',
+      metaLinkLabel: 'Meta Privacy Policy',
+      tiktokLinkLabel: 'TikTok Privacy Policy',
     },
     appStoreUpdates: {
       title: 'App Store 업데이트',

@@ -22,6 +22,11 @@ export interface PulseFaqItem {
   answer: string
 }
 
+export interface PulseLabeledItem {
+  label: string
+  body: string
+}
+
 export interface PulseFaqSection {
   title: string
   items: PulseFaqItem[]
@@ -182,18 +187,14 @@ export interface PulsePrivacyMessages {
     learnMore: string
     faqLabel: string
   }
-  advertisingMeasurement: {
+  advertising: {
     title: string
     intro: string
-    limitedBody: string
-    trackingBody: string
-    momentsBody: string
-    neverSentBody: string
-    whereOffBody: string
+    items: PulseLabeledItem[]
     learnMore: string
-    googleLabel: string
-    metaLabel: string
-    tiktokLabel: string
+    googleLinkLabel: string
+    metaLinkLabel: string
+    tiktokLinkLabel: string
   }
   appStoreUpdates: {
     title: string
