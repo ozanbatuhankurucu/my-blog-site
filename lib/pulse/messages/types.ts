@@ -145,6 +145,10 @@ export interface PulsePrivacyMessages {
     items: string[]
     closing: string
   }
+  onboarding: {
+    title: string
+    body: string
+  }
   processors: {
     title: string
     bodyBeforeSupabase: string
@@ -177,6 +181,19 @@ export interface PulsePrivacyMessages {
     identifier: string
     learnMore: string
     faqLabel: string
+  }
+  advertisingMeasurement: {
+    title: string
+    intro: string
+    limitedBody: string
+    trackingBody: string
+    momentsBody: string
+    neverSentBody: string
+    whereOffBody: string
+    learnMore: string
+    googleLabel: string
+    metaLabel: string
+    tiktokLabel: string
   }
   appStoreUpdates: {
     title: string

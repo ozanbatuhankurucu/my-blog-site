@@ -126,8 +126,8 @@ export const zhHantMessages: PulseMessages = {
         '使用 Apple 或 Google 登入',
         '每台裝置上的離線優先專注',
         '歷史與已同步偏好的雲端同步',
-        '無廣告網路',
-        '可隨時在設定中刪除帳號',
+        'App 內無廣告',
+        '可隨時在設定或 iPhone 付費牆選單中刪除帳號',
       ],
     },
     closing: {
@@ -139,41 +139,41 @@ export const zhHantMessages: PulseMessages = {
   },
   support: {
     metaTitle: `${PULSE_APP_NAME} 支援`,
-    metaDescription: `${PULSE_APP_NAME} 在 iPhone 與 Mac 上的支援、常見問題與帳號協助 — 包括 Pomodoro Pro、免費試用、Limited Annual 優惠、Focus Protection、登入、同步與帳號刪除。`,
+    metaDescription: `${PULSE_APP_NAME} 在 iPhone 與 Mac 上的支援與常見問題，包括 iOS 1.17 的 Pomodoro Pro 訂閱、免費試用、恢復購買、Focus Protection、登入、同步與帳號刪除。`,
     title: `${PULSE_APP_NAME} 支援`,
-    intro: `${PULSE_APP_NAME} 是一款面向 iPhone 與 Mac 的平靜番茄鐘計時器。使用 Apple 或 Google 登入，即可在裝置間同步 Focus History。在 iPhone 上，可選的 Pomodoro Pro 可解鎖 Focus Protection、自訂標籤、Tag Insights、Stopwatch Mode、Session Notes 與 Custom Breaks。`,
+    intro: `${PULSE_APP_NAME} 是適用於 iPhone 與 Mac 的平和 Pomodoro 計時器。使用 Apple 或 Google 登入，即可在裝置間同步 Focus History。自 iOS 1.17 起，使用主 iPhone 應用需要有效的 Pomodoro Pro 訂閱、符合條件的免費試用，或此前購買的 Lifetime 權益。Mac 應用保持現有存取模式，不需要訂閱。`,
     gettingStarted: {
-      title: '入門',
+      title: '開始使用',
       items: [
         {
-          question: '如何開始、暫停、繼續或完成專注工作階段？',
+          question: '如何開始、暫停、繼續或完成專注時段？',
           answer:
-            '在 Mac 上，點一下選單列中的 App 圖示，選擇專注、短休息或長休息，然後按開始。在 iPhone 上，開啟 App，選擇一次工作階段並按開始。可從執行中的工作階段控制暫停與繼續。倒數結束時工作階段會自動完成；也可從控制停止或略過。計時器運行時你可以離開 App。',
+            '在 Mac 上，點擊選單欄中的應用圖標，選擇專注、短休息或長休息，然後按開始。在 iPhone 上，開啟應用，選擇時段並按開始。可從正在進行的時段控件中暫停與繼續。倒計時結束時時段會自動完成；也可從控件中停止或跳過。計時器運行時可以離開應用。在 iOS 1.17 或更高版本上，主計時器可用前需要有效的 Pro 權益。',
         },
         {
-          question: '專注與休息計時器如何運作？',
+          question: '專注與休息計時器如何工作？',
           answer:
-            '專注用於深度工作。短休息與長休息是休息工作階段。App 可在你結束後建議下一步，但絕不會替你自動開始下一次工作階段。開啟設定可調整專注、短休息與長休息時長，或選擇預設節奏並微調分鐘數。',
+            '專注用於深度工作。短休息與長休息是休息時段。應用可在結束後建議下一步，但絕不會替你自動開始下一時段。開啟設定以調整專注、短休息與長休息時長，或選擇預設節奏並微調分鐘數。',
         },
         {
-          question: '標籤與自訂標籤如何運作？',
+          question: '標籤與自定義標籤如何工作？',
           answer:
-            '你可以用內建標籤免費標記工作階段。iPhone 上的 Pomodoro Pro 可解鎖具有自訂名稱與顏色的自訂標籤。所選標籤會與工作階段一起儲存，並可與帳號同步。',
+            '你可以用內置標籤標記時段，或用自己的名稱與顏色建立自定義標籤。所選標籤會隨時段保存，並可與帳號同步。在 iPhone 上，標籤需有效的 Pomodoro Pro 權益才可用。',
         },
         {
-          question: 'Daily Focus Goals 與連續紀錄如何運作？',
+          question: 'Daily Focus Goals 與連續記錄如何工作？',
           answer:
-            '在設定中設定每天想要完成的專注工作階段數量。進度會顯示在主畫面與 Focus History 中。登入後，連續紀錄會追蹤連續完成專注工作階段的天數。',
+            '在設定中設定每天想要完成的專注時段數量。進度會顯示在主頁與 Focus History 中。登入後，連續記錄會追蹤完成專注時段的連續天數。',
         },
         {
-          question: '如何查看效率統計與工作階段歷史？',
+          question: '如何查看效率統計與時段歷史？',
           answer:
-            '開啟 Focus History / 摘要，查看總計、連續紀錄、每週進度與過去工作階段。Pomodoro Pro 可在 iPhone 上解鎖更豐富的 Tag Insights 與額外歷史篩選。',
+            '開啟 Focus History / 摘要，查看合計、連續記錄、每週進度、過往時段、Tag Insights 與篩選。在 iPhone 上，這些視圖需要有效的 Pomodoro Pro 權益。',
         },
         {
           question: '如何更改語言與外觀？',
           answer:
-            '在設定中選擇語言（系統或支援的語言）與外觀（系統、淺色或深色）。這些偏好保留在各裝置上，不會同步。支援的語言為英語、土耳其語、德語、日語、韓語、簡體中文與繁體中文。',
+            '在設定中選擇語言（系統或受支援語言）與外觀（系統、淺色或深色）。這些偏好保留在每臺裝置上，不會同步。受支援語言為英語、土耳其語、德語、日語、韓語、簡體中文與繁體中文。',
         },
       ],
     },
@@ -183,62 +183,62 @@ export const zhHantMessages: PulseMessages = {
         {
           question: '為什麼需要登入？',
           answer:
-            '帳號可讓 Focus History、Daily Focus Goals 與已同步偏好在 iPhone 與 Mac 上隨你保留。新安裝會在使用計時器前要求登入。從舊版本升級的裝置可在你登入前繼續使用本機歷史。Pomodoro Pro 購買也會保留在你已登入的帳號中。',
+            '帳號可讓 Focus History、Daily Focus Goals 與已同步偏好在 iPhone 與 Mac 上跟隨你。新安裝會在使用計時器前要求登入。從舊版本升級的裝置可在登入前繼續使用本地歷史。iPhone 上的 Pomodoro Pro 購買會歸屬已登入帳號。',
         },
         {
           question: '如何使用 Apple 或 Google 登入？',
           answer:
-            '在登入畫面選擇透過 Apple 繼續或透過 Google 繼續，並完成提供者之流程。Apple 可能會提供隱藏我的電子郵件。',
+            '在登入螢幕選擇通過 Apple 繼續或通過 Google 繼續，並完成提供方流程。Apple 可能提供隱藏我的電子郵件。',
         },
         {
-          question: '如何登出？',
+          question: '如何退出登入？',
           answer:
-            '開啟設定 → 帳號 → 登出。若部分變更尚未同步，App 可能會要求你先同步或仍登出。登出不會刪除帳號。',
+            '開啟設定 → 帳號 → 退出登入。若仍有未同步更改，應用可能請你先同步或仍要退出。在 iOS 1.17 付費牆上，開啟右上角帳號選單並選擇退出登入。退出登入不會刪除帳號。',
         },
         {
           question: '如何重新登入？',
           answer:
-            '在登入畫面使用相同的 Apple 或 Google 方式。該帳號的雲端歷史會還原到該裝置。',
+            '在登入螢幕使用相同的 Apple 或 Google 方式。該帳號的雲端歷史會恢復到裝置上。',
         },
         {
-          question: '如果使用其他帳號會怎樣？',
+          question: '使用其他帳號會怎樣？',
           answer:
-            '每個帳號都有自己的歷史。登入其他帳號不會合併無關歷史。在已有本機工作階段的裝置上確認歷史歸屬前，請仔細選擇。',
+            '每個帳號有各自的歷史。登入另一帳號不會合併無關歷史。在已有本地時段的裝置上確認歷史認領前請謹慎選擇。',
         },
         {
-          question: '能否將 Apple 與 Google 連結到同一帳號？',
+          question: '可以把 Apple 與 Google 關聯到同一帳號嗎？',
           answer:
-            '可以。在設定 → 帳號中，當另一種登入方式尚未被其他帳號使用時，可以連結。',
+            '可以。在設定 → 帳號中，若另一登入方式尚未被其他帳號使用，即可關聯。',
         },
       ],
     },
     cloudSync: {
-      title: '雲端同步',
+      title: '雲同步',
       items: [
         {
-          question: '裝置之間同步哪些內容？',
+          question: '裝置間同步哪些內容？',
           answer:
-            '專注與休息工作階段歷史（包括所選標籤與任何工作階段備註）、你建立的標籤、Daily Focus Goal 紀錄、與連續紀錄相關的帳號資料，以及已同步偏好，例如工作階段時長、每日目標、音效、動畫、完成音效與慶祝動物。',
+            '專注與休息時段歷史（包括所選標籤與任何時段備註）、你建立的標籤、Daily Focus Goal 記錄、與連續相關的帳號資料，以及時段時長、每日目標、聲音、動畫、完成音與慶祝動物等已同步偏好。',
         },
         {
           question: '沒有網路時會怎樣？',
           answer:
-            '登入後，你可以繼續離線使用計時器。新工作階段與變更會保留在裝置上，直到有網路連線。',
+            '登入後可在離線時繼續使用計時器。新時段與更改會保留在裝置上，直到有連接。在 iPhone 上，已驗證的 Pro 權益可在緩存權益期結束前繼續離線工作。',
         },
         {
-          question: '重新連線後會怎樣？',
+          question: '重新聯網後會怎樣？',
           answer:
-            'App 會將待處理變更同步到你的帳號。同步採用離線優先並最終一致 — 並非即時即時協作。',
+            '應用會將待同步更改同步到你的帳號。同步為離線優先並最終一致，並非即時即時協作。',
         },
         {
           question: '如何在 iPhone 與 Mac 上使用同一帳號？',
           answer:
-            '在兩台裝置上安裝 App，並用同一 Apple 或 Google 帳號登入。還原完成後，Focus History 可在兩邊顯示。',
+            '在兩臺裝置上安裝應用，並用相同的 Apple 或 Google 帳號登入。恢復完成後，Focus History 可出現在兩臺裝置上。在 iPhone 上購買的 Pomodoro Pro 會為該已登入帳號在所有支援 Pro 功能的裝置上解鎖 Pro。',
         },
         {
-          question: '如果歷史缺失該怎麼辦？',
+          question: '如果歷史缺失怎麼辦？',
           answer:
-            '確認已登入同一帳號，等待還原/同步完成，然後再次查看 Focus History。若登入了其他帳號，該帳號會顯示其自身歷史。',
+            '確認已登入同一帳號，等待恢復/同步完成，然後再次查看 Focus History。若登入了其他帳號，該帳號會顯示其自有歷史。',
         },
       ],
     },
@@ -246,19 +246,19 @@ export const zhHantMessages: PulseMessages = {
       title: '從舊版本升級',
       items: [
         {
-          question: '現有本機歷史會怎樣？',
+          question: '現有本地歷史會怎樣？',
           answer:
-            '現有本機歷史不會被悄悄刪除。登入後，App 會在將該歷史加入帳號前徵求確認。',
+            '現有本地歷史不會被悄悄刪除。登入後，應用會在將該歷史加入帳號前詢問。更新到 iOS 1.17 時，即使 iPhone 開始要求有效訂閱，時段歷史、標籤與偏好仍會保留。',
         },
         {
-          question: '應如何認領我的歷史？',
+          question: '應如何認領歷史？',
           answer:
-            '登入應擁有該歷史的帳號，查看「新增你的歷史」畫面，然後選擇加入此帳號。若顯示的帳號不對，請使用其他帳號。工作階段之後無法移到其他帳號。',
+            '登入應擁有該歷史的帳號，查看添加你的歷史螢幕，然後選擇添加到此帳號。若顯示的帳號不正確，請使用其他帳號。時段之後無法移到另一帳號。',
         },
         {
-          question: '如果裝置與帳號設定不同會怎樣？',
+          question: '若裝置與帳號設定不同怎麼辦？',
           answer:
-            'App 可能會詢問是保留此裝置設定還是使用帳號設定。語言、外觀、通知偏好與 Focus Protection 選擇保留在裝置本機。',
+            '應用可能詢問是保留此裝置的設定還是使用帳號設定。語言、外觀、通知偏好與 Focus Protection 選擇保留在裝置本地。',
         },
       ],
     },
@@ -268,77 +268,92 @@ export const zhHantMessages: PulseMessages = {
         {
           question: '如何在 iPhone 上啟用通知？',
           answer:
-            '開啟設定 → 通知並選擇啟用；若權限此前被拒絕，請開啟系統設定。工作階段結束提醒需要通知權限。',
+            '開啟設定 → 通知並選擇啟用；若此前拒絕過權限，則開啟系統設定。時段結束提醒需要通知權限。在 iOS 1.17 試用說明期間，應用也可能請求通知權限，以便在免費試用結束前提醒你。',
         },
         {
-          question: 'Live Activities 如何運作？',
+          question: 'Live Activities 如何工作？',
           answer:
-            '在支援的 iPhone 上，可選的 Live Activity 可在鎖定畫面與動態島顯示進行中的工作階段。可在設定中開啟或關閉 Live Activities。Live Activities 不使用我們伺服器的推播通知。',
+            '在受支援的 iPhone 上，可選的 Live Activity 可在鎖定螢幕與 Dynamic Island 上顯示進行中的時段。可在設定中開關 Live Activities。Live Activities 不使用我們伺服器的推送通知。',
         },
         {
-          question: '如果通知已關閉會怎樣？',
+          question: '如果通知已關閉怎麼辦？',
           answer:
-            '沒有通知權限時，工作階段結束提醒無法顯示。請使用設定 → 通知 → 開啟設定，在 iOS 設定中開啟。',
+            '沒有通知權限時，時段結束提醒與免費試用提醒無法顯示。使用設定 → 通知 → 開啟設定，在 iOS 設定中開啟。',
         },
       ],
     },
     pomodoroPro: {
-      title: 'Pomodoro Pro',
+      title: 'Pomodoro Pro 與訂閱',
       items: [
         {
-          question: '免費版與 Pomodoro Pro 有何差別？',
+          question: 'iPhone 上需要訂閱嗎？',
           answer:
-            '免費版包含專注與休息計時器、內建標籤、Focus History 基本功能、Daily Focus Goals、連續紀錄、登入與雲端同步。iPhone 上的 Pomodoro Pro 可解鎖 Focus Protection、自訂標籤、Tag Insights、Stopwatch Mode、Session Notes、Custom Breaks、編輯或刪除過去工作階段，以及更豐富的統計篩選。',
+            '自 iOS 1.17 起需要。存取主 iPhone 應用需要有效的月度或年度訂閱、符合條件的有效免費試用，或此前購買的 Lifetime 權益。現有免費使用者需訂閱才能在 iPhone 上繼續使用。現有時段歷史、標籤與偏好會保留。Pomodoro Pro 在 iOS 1.17 上不是可選升級。',
         },
         {
-          question: '有哪些購買選項？',
+          question: 'Mac 應用需要訂閱嗎？',
           answer:
-            'Pomodoro Pro 提供月訂閱、年訂閱、在可用時的 Limited Annual 優惠，或 Lifetime 一次性購買。除非在目前週期結束前至少 24 小時取消，否則訂閱會自動續訂。Lifetime 只收費一次，不是訂閱。',
+            '不需要。Mac 應用保持現有存取模式，不需要 Pomodoro Pro。登入與同步方式不變。Focus Protection 及其他僅限 iPhone 的功能仍僅在具備有效 Pro 權益的 iPhone 上可用。',
         },
         {
-          question: '什麼是 Limited Annual 優惠？',
+          question: '有哪些訂閱方案？',
           answer:
-            'Limited Annual 是面向此前未購買過 Pro 的符合條件使用者、可能在有限時間內顯示的折扣年度 Pomodoro Pro 訂閱。它解鎖與一般年度方案相同的 Pro 權益。可用性有時間限制，且並非保證適用於每個帳號。',
+            '在 iPhone 上，Pomodoro Pro 通過 App Store 以月度與年度自動續訂訂閱提供。月度沒有介紹性免費試用。年度可能為符合條件的 Apple 帳號提供 3 天介紹性免費試用。當前價格在應用中顯示，並取決於你的 App Store 店面。Lifetime 與 Limited Annual 不再面向新購買提供。',
         },
         {
-          question: '訂閱是否包含免費試用？',
+          question: '誰可以獲得年度免費試用？',
           answer:
-            '符合條件的月訂閱或年訂閱可能包含免費試用。只有在確認你的 Apple 帳號符合條件時，付費牆才會顯示免費試用；試用時長會在你確認前顯示在付費牆與 App Store 購買頁上。Lifetime 不包含試用。若不符合條件，將顯示標準價格。',
+            '試用資格由 Apple 訂閱系統針對你的 Apple 帳號決定。僅當 StoreKit 確認你符合條件時，付費牆才會顯示免費試用；試用時長會在確認前顯示在付費牆與 App Store 購買表中。並非每個新的 Pomodoro 帳號都會獲得免費試用。若不符合條件，將顯示標準年度價格。',
         },
         {
-          question: '在哪裡購買或查看 Pomodoro Pro？',
+          question: '現有訂閱者與 Lifetime 購買者會怎樣？',
           answer:
-            '在 iPhone 上開啟設定 → Pomodoro Pro。你必須已登入。Pro 會隨你的帳號保留在你登入的每台裝置上。',
+            '現有訂閱者保留有效訂閱存取。在已批准的價格過渡下，現有訂閱者保留當前續訂價格。此前購買 Lifetime 的使用者保留永久存取並可恢復。現有 Limited Annual 訂閱者保留其有效訂閱權利。Lifetime 與 Limited Annual 不再可由新客戶購買。',
         },
         {
-          question: '如何還原購買？',
+          question: '在哪裡開始訂閱或查看方案？',
           answer:
-            '在付費牆或設定 → Pomodoro Pro 中使用還原購買。使用同一 Apple 帳號完成的購買會轉移到你目前登入的帳號。若未找到任何內容，請確認使用的是購買 Pro 的 Apple 帳號，並在連線時重試。',
+            '在 iPhone 上按提示完成登入與引導。符合條件的帳號會先看到免費試用說明，然後是預選年度的付費牆。購買後開啟設定 → Pomodoro Pro 查看方案。Pro 歸屬已登入帳號。',
+        },
+        {
+          question: '如何恢復購買？',
+          answer:
+            '在 iOS 1.17 付費牆底部點按恢復（位於購買問題？下方），然後確認。獲得存取後，也可從設定 → Pomodoro Pro 恢復。使用完成購買的同一 Apple 帳號，保持在線，並保持登入 Pomodoro 帳號。重新安裝應用不會重置介紹優惠資格。',
         },
       ],
     },
     purchases: {
-      title: '訂閱與購買',
+      title: '管理訂閱與購買',
       items: [
+        {
+          question: '如何開始符合條件的年度免費試用？',
+          answer:
+            '在 iPhone 上登入，完成引導，如有顯示則查看免費試用說明，在付費牆提供免費試用時選擇年度，然後確認 App Store 購買表。僅當你的 Apple 帳號符合條件時，Apple 才會開始試用。若不希望續訂為付費年度訂閱，請至少在試用結束前 24 小時取消。',
+        },
         {
           question: '如何管理或取消訂閱？',
           answer:
-            '訂閱由 Apple 計費。在 iPhone 上開啟設定 → Pomodoro Pro → 管理訂閱，或前往設定 → [你的名稱] → 訂閱並選擇該 App。至少在續訂前 24 小時取消，以免產生下一筆費用。刪除 App 或 Pomodoro 帳號不會取消訂閱。',
+            '訂閱由 Apple 計費。在 iPhone 上，開啟付費牆帳號選單（右上角）→ 管理訂閱，或前往設定 → Pomodoro Pro → 管理訂閱，或開啟 iOS 設定 → [你的姓名] → 訂閱並選擇 Pomodoro。至少在續訂或免費試用結束前 24 小時取消。取消並不總是立即結束存取；根據 Apple 訂閱條款，你可在剩餘試用或付費期結束前繼續存取。官方 Apple 指南：https://support.apple.com/en-us/118428',
         },
         {
           question: '如何申請退款？',
           answer:
-            '退款由 Apple 處理。請造訪 reportaproblem.apple.com，使用購買所用的 Apple 帳號登入，找到交易並提交退款請求。我們無法自行處理 App Store 退款。',
+            'App Store 退款請求由 Apple 處理，而非 Pomodoro。存取 https://reportaproblem.apple.com/，使用購買所用的 Apple 帳號登入，找到交易並提交退款請求。退款是否獲批由 Apple 決定，不保證通過。',
         },
         {
-          question: '如果購買失敗或 Pro 未解鎖怎麼辦？',
+          question: '我已付款為何仍看到付費牆？',
           answer:
-            '保持登入，檢查網路連線並重試。若付款待處理（例如「詢問購買」），Pro 會在核准後解鎖。若已付款，請使用還原購買。對於有效訂閱的付款問題，請在 App Store 設定中更新付款方式。',
+            '確認你已登入應擁有 Pro 的 Pomodoro 帳號，且裝置使用的是購買訂閱或 Lifetime 解鎖的 Apple 帳號。在付費牆上點按恢復，等待連接後再試。若付款待處理（例如“詢問購買”），批准後會解鎖 Pro。若有效訂閱出現付款問題，請在 App Store 設定中更新付款方式。',
         },
         {
-          question: '若在訂閱仍有效時購買 Lifetime 會怎樣？',
+          question: '若恢復找不到我的 Lifetime 購買怎麼辦？',
           answer:
-            'Lifetime 會永久解鎖 Pro，但現有訂閱不會自動取消。請在 App Store 訂閱設定中關閉自動續訂，以免再次被扣款。',
+            'Lifetime 曾是一次性 App Store 購買，現已停售，但過往購買者仍保留存取。登入 Pomodoro，使用購買 Lifetime 的同一 Apple 帳號，在在線時於付費牆點按恢復並等待確認。若 App Store 登入了錯誤的 Apple 帳號，請在 iOS 設定中切換帳號後再次恢復。',
+        },
+        {
+          question: '刪除應用或 Pomodoro 帳號會取消訂閱嗎？',
+          answer:
+            '不會。刪除應用或刪除 Pomodoro 帳號不會取消 App Store 訂閱。請在 Apple 訂閱設定中另行取消。同樣，取消訂閱也不會刪除你的 Pomodoro 帳號或專注歷史。',
         },
       ],
     },
@@ -348,22 +363,22 @@ export const zhHantMessages: PulseMessages = {
         {
           question: '什麼是 Focus Protection？',
           answer:
-            'Focus Protection 是 iPhone 上的 Pomodoro Pro 功能。它使用 Apple 的 Screen Time API，在專注工作階段進行時封鎖你選擇的 App、類別或網站。休息從不被封鎖。工作階段結束後，被封鎖的 App 會自動解鎖。你的封鎖選擇保留在該 iPhone 上，不會上傳或同步。',
+            'Focus Protection 是在具備有效 Pomodoro Pro 權益時可在 iPhone 上使用的功能。它使用 Apple 的 Screen Time API，在專注時段運行時屏蔽你選擇的應用、類別或網站。休息時段永不屏蔽。時段結束後，被屏蔽應用會自動解鎖。你的屏蔽選擇保留在該 iPhone 上，不會上傳或同步。',
         },
         {
           question: '如何設定？',
           answer:
-            '在 Pro 已啟用時，開啟設定 → Focus Protection。依提示允許 Screen Time 取用，選擇要封鎖的內容，然後開啟 Focus Protection。開始一次專注工作階段即可套用封鎖。',
+            '在 Pro 有效時，開啟設定 → Focus Protection。按提示允許 Screen Time 存取，選擇要屏蔽的內容，然後開啟 Focus Protection。開始專注時段即可應用屏蔽。',
         },
         {
-          question: '如何關閉或解鎖 App？',
+          question: '如何關閉或解鎖應用？',
           answer:
-            '在設定中開啟 Focus Protection 並關閉該功能，或在工作階段後的封鎖畫面上使用解鎖選項。要完全移除 App 的 Screen Time 取用，請前往 iOS 設定 → 螢幕使用時間 → 具有螢幕使用時間取用權限的 App。',
+            '在設定中開啟 Focus Protection 並關閉該功能，或在時段結束後的屏蔽螢幕上使用解鎖選項。要完全移除應用的 Screen Time 存取，請前往 iOS 設定 → 螢幕使用時間 → 具有螢幕使用時間存取權限的 App。',
         },
         {
-          question: '如果 Focus Protection 無法運作怎麼辦？',
+          question: '若 Focus Protection 無效怎麼辦？',
           answer:
-            '確認 Pro 已啟用、已允許 Screen Time 取用，並且已選擇要封鎖的 App 或類別。Focus Protection 僅在專注工作階段期間生效，休息期間不適用。若系統設定中已撤銷取用，請開啟 App 並再次允許。權限變更後重新啟動 iPhone 可能有幫助。',
+            '確認 Pro 有效、已允許 Screen Time 存取，並已選擇要屏蔽的應用或類別。Focus Protection 僅在專注時段生效，不在休息時段生效。若在系統設定中撤銷了存取，請開啟應用並再次允許。權限更改後重啟 iPhone 可能有幫助。',
         },
       ],
     },
@@ -371,154 +386,178 @@ export const zhHantMessages: PulseMessages = {
       title: '帳號與隱私',
       items: [
         {
-          question: '如何刪除帳號？',
+          question: '沒有訂閱時如何刪除帳號？',
           answer:
-            '登入後，開啟設定 → 帳號 → 刪除帳號，然後確認。你的帳號與已同步的專注歷史會從我們的線上資料庫永久刪除。此操作無法復原。刪除需要網路連線。刪除帳號不會取消 App Store 訂閱 — 請在 App Store 設定中管理。',
+            '在 iOS 1.17 付費牆上，開啟右上角帳號選單並選擇刪除帳號，然後確認。無需有效訂閱即可進入此選單。獲得應用存取後，也可使用設定 → 帳號 → 刪除帳號。刪除需要網路連接且無法撤銷。',
         },
         {
           question: '刪除帳號會影響什麼？',
           answer:
-            '該帳號的已同步雲端資料會被移除；若已儲存，Sign in with Apple 授權會被撤銷；會請求購買提供者刪除與你帳號關聯的購買紀錄；並會從你執行刪除的裝置上移除該帳號資料。其他裝置上的本機複本將無法再同步；如有需要，請在那些裝置上移除 App 或清除資料。提供者備份可能在有限還原窗口內保留已刪除資料。Apple 會保留其自己的 App Store 交易紀錄。',
+            '該帳號的已同步雲資料會被移除；若已儲存，Sign in with Apple 授權會被撤銷；會請求購買提供方刪除與帳號關聯的購買記錄；並在你執行刪除的裝置上移除該帳號資料。其他裝置上的本地副本無法再同步；如需可在那些裝置上移除應用或清除。提供方備份可能在有限恢復窗口內保留已刪資料。Apple 保留其自有的 App Store 交易記錄。刪除 Pomodoro 帳號不會取消 App Store 訂閱。',
         },
         {
           question: '如何匯出我的資料？',
           answer:
-            '設定 → 帳號 → 匯出我的資料會儲存包含工作階段、每日目標、已同步設定與帳號檔案的 JSON 檔案。尚未認領的本機資料也可從登入畫面匯出。',
+            '設定 → 帳號 → 匯出我的資料會保存包含時段、每日目標、已同步設定與帳號資料的 JSON 檔案。尚未認領的本地資料也可從登入螢幕匯出。刪除帳號確認也可在刪除前提供匯出。',
         },
         {
           question: '隱私權政策在哪裡？',
           answer:
-            '可從產品網站開啟隱私權政策，或使用本站產品頁面上的隱私連結。',
+            '可從產品網站、付費牆上的隱私鏈接，或本站產品頁上的隱私鏈接開啟隱私權政策。',
         },
       ],
     },
     requirements: {
-      title: '系統需求',
-      body: 'iPhone：iOS 17 或更高版本。Mac：macOS 14.6 或更高版本。Pomodoro Pro 購買、免費試用、Limited Annual 優惠與 Focus Protection 可在 iPhone 上使用。',
+      title: '系統要求',
+      body: 'iPhone：iOS 17 或更高版本。Mac：macOS 14.6 或更高版本。自 iOS 1.17 起，使用主 iPhone 應用需要 Pomodoro Pro（月度、年度、符合條件的試用或此前的 Lifetime）。Focus Protection 在具備 Pro 的 iPhone 上可用。Mac 應用不需要訂閱。',
     },
     contact: {
       title: '聯絡',
-      body: '如需協助、回饋或錯誤回報：',
+      body: '如需幫助、反饋或錯誤報告：',
     },
     privacyPolicyLink: '隱私權政策',
   },
   privacy: {
     metaTitle: `${PULSE_APP_NAME} 隱私權政策`,
-    metaDescription: `${PULSE_APP_NAME} 的隱私權政策，涵蓋 Apple 與 Google 登入、雲端同步、透過 RevenueCat 進行的 Pomodoro Pro 購買、Focus Protection、分析、帳號刪除，以及 Mac 與 iPhone 上的隱私權利。`,
+    metaDescription: `${PULSE_APP_NAME} 隱私權政策，涵蓋 Apple 與 Google 登入、雲同步、通過 RevenueCat 提供的 iOS 1.17 Pomodoro Pro 訂閱、Focus Protection、TelemetryDeck 分析、iPhone 廣告衡量、帳號刪除與隱私權利。`,
     title: '隱私權政策',
-    subtitle: `${PULSE_APP_NAME} — 適用於 Mac 與 iPhone 的番茄鐘計時器`,
-    lastUpdated: '最後更新：2026年11月9日',
+    subtitle: `${PULSE_APP_NAME} — 適用於 Mac 與 iPhone 的 Pomodoro 計時器`,
+    lastUpdated: '最後更新：2026 年 11 月 30 日',
     summary: {
       title: '摘要',
-      body: `當你使用 Apple 或 Google 登入時，你的帳號會在 Mac 與 iPhone 之間同步專注歷史、每日目標與計時器設定。我們只儲存 App 所需內容：你的電子郵件地址、帳號識別碼，以及你建立的專注資料。我們從不出售這些資料，不將其用於廣告，也不與我們的分析提供者共享。若你在 iPhone 上購買 Pomodoro Pro — 包括月訂閱、年訂閱、Limited Annual、Lifetime 或符合條件的免費試用 — 我們的購買提供者 RevenueCat 會將你的購買與權益歷史關聯到帳號，使 Pro 在你登入的每台裝置上可用。Focus Protection 的 App 選擇絕不會離開你的 iPhone。你可以隨時在設定中匯出資料或刪除帳號。另外，App 可能會傳送匿名、注重隱私的使用分析，以便我們改進專注流程。`,
+      body: `當你使用 Apple 或 Google 登入時，帳號會在 Mac 與 iPhone 之間同步專注歷史、每日目標與計時器設定。我們只儲存應用為此所需的內容：你的電子郵件地址、帳號識別碼，以及你建立的專注資料。我們從不出售你的帳號或專注資料。自 iOS 1.17 起，使用主應用需要在 iPhone 上使用 Pomodoro Pro；Apple 處理 App Store 付款，RevenueCat 將購買與權益狀態關聯到你的帳號，以便你在任何登入處都能使用 Pro。Focus Protection 的應用選擇永不離開你的 iPhone。你可以隨時從設定或 iPhone 付費牆的帳號選單匯出資料或刪除帳號。另外，應用可能通過 TelemetryDeck 發送注重隱私的產品分析。自 iOS 1.17 起，iPhone 應用也可能按下方廣告衡量所述，衡量我們自己的廣告是否帶來安裝與訂閱。Mac 應用不包含這些廣告衡量套件。`,
     },
     localData: {
       title: '儲存在裝置上的資料',
-      body: '你的計時器設定、工作階段偏好與專注歷史使用標準系統儲存保存在 Mac 或 iPhone 本機，以便計時器在離線時繼續運作。裝置上登入的每個帳號都有各自獨立的本機儲存。登入工作階段保存在系統鑰匙圈中。語言、外觀、登入時開啟、通知偏好、Live Activity 偏好與 Focus Protection 選擇保留在各裝置上，不會同步。專注歷史內容本身不會上傳到我們的分析提供者。',
+      body: '你的計時器設定、時段偏好與專注歷史使用標準系統儲存保存在 Mac 或 iPhone 本地，以便計時器可離線工作。每臺裝置上登入的每個帳號都有獨立的本地儲存。登入會話保存在系統鑰匙串中。語言、外觀、登入時開啟、通知偏好、Live Activity 偏好、引導問卷答案與 Focus Protection 選擇保留在每臺裝置上，不會作為原始答案同步。專注歷史內容本身不會上傳到我們的分析提供方。',
       migrationSafety:
-        '當你首次在已有專注歷史的裝置上登入時，App 會在將該歷史移入帳號前徵求確認。在伺服器確認遷移完成之前，外加 90 天，App 會將先前的本機複本與裝置上的本機備份檔案作為安全網保留，然後自動移除。',
+        '當你首次在已有專注歷史的裝置上登入時，應用會在將該歷史移入帳號前詢問。在我們的伺服器確認移動之前，外加 90 天，應用會將先前本地副本與裝置上的本地備份檔案作為安全網保留，然後自動移除。',
     },
     accountAndSync: {
       title: '你的帳號與已同步資料',
       intro: '若你登入，我們會處理：',
       items: [
-        '聯絡資訊：Sign in with Apple（可能是透過隱藏我的電子郵件取得的私人轉送地址）或 Google 共享的電子郵件地址。我們不請求你的姓名。',
-        '識別碼：登入時建立的帳號 ID，以及每次安裝的隨機 ID，僅用於同步並識別哪台裝置進行了變更。',
-        '專注資料：已完成與已刪除的專注和休息工作階段（時間、時長、本機日期與時區、所選標籤及任何工作階段備註）、你建立的標籤（名稱與顏色）、每日目標、最佳連續紀錄，以及已同步設定（工作階段時長、每日目標、音效、動畫、完成音效、慶祝動物）。',
+        '聯絡資訊：Sign in with Apple（可能是通過隱藏我的電子郵件提供的私人中繼地址）或 Google 共用的電子郵件地址。我們不請求你的姓名。',
+        '識別碼：登入時建立的帳號 ID，以及每次安裝的隨機 ID，僅用於同步並識別哪臺裝置進行了更改。',
+        '專注資料：已完成與已刪除的專注與休息時段（時間、時長、本地日期與時區、所選標籤與任何時段備註）、你建立的標籤（名稱與顏色）、每日目標、最佳連續記錄，以及已同步設定（時段時長、每日目標、聲音、動畫、完成音、慶祝動物）。',
       ],
       closing:
-        '這些資料僅用於提供同步、歷史與帳號功能。它們關聯到你的帳號，不用於追蹤，也不會與下列處理者以外的第三方共享。',
+        '這些資料僅用於提供同步、歷史與帳號功能。它們與你的帳號關聯，不用於廣告追蹤，也不會為這些目的與下方處理者以外的第三方共用。',
+    },
+    onboarding: {
+      title: '引導與個人化（iPhone）',
+      body: '自 iOS 1.17 起，iPhone 應用包含重新設計的引導，幫助你制定專注計劃。你在其中選擇的答案（例如專注活動、挑戰、分心偏好、每日專注目標、偏好時段時長及相關計劃設定）會儲存在該裝置上以個人化計劃。由計劃產生的設定（例如所選標籤、每日目標與時段時長偏好）可像其他已同步偏好一樣與帳號同步。我們不會將完整引導問卷作為單獨記錄上傳到分析或廣告平台。產品分析與廣告衡量可能記錄某個引導步驟已顯示或完成（例如步驟名稱如 activity 或 daily_goal），而不是你的答案文本。',
     },
     processors: {
       title: '處理者與儲存位置',
-      bodyBeforeSupabase: '帳號與同步資料儲存在',
+      bodyBeforeSupabase: '帳號與同步資料儲存於',
       bodyAfterSupabase:
-        '（資料庫與身分驗證）中，位於歐盟。登入由',
+        '（資料庫與身份驗證），位於歐盟。登入由',
       orWord: '或',
       bodyAfterProviders:
-        '依你選擇的選項處理。Pomodoro Pro 購買與權益由',
+        '處理，取決於你選擇的選項。iPhone 上的 Pomodoro Pro 購買與權益由',
       bodyAfterRevenueCat:
-        '管理（見下方購買）。資料在傳輸中加密，取用受限，使每個帳號只能讀取自己的資料。',
+        '管理（見下方購買）。iPhone 上使用的廣告衡量處理者在廣告衡量中說明。資料在傳輸中加密，存取受限，使每個帳號只能讀取自己的資料。',
     },
     purchases: {
-      title: '購買（iPhone）',
+      title: '購買與訂閱（iPhone）',
       bodyBeforeRevenueCat:
-        'Pomodoro Pro 透過 App Store 以月訂閱、年訂閱、Limited Annual（在提供時）與 Lifetime 產品銷售；符合條件的訂閱可能包含購買前顯示的免費試用。Apple 處理付款，我們絕不會看到你的付款卡詳情。為在你登入的每台裝置上解鎖 Pro，App 會將你的帳號 ID 與',
+        '自 iOS 1.17 起，iPhone 上的 Pomodoro Pro 通過 App Store 以月度與年度自動續訂訂閱銷售。符合條件的 Apple 帳號可能僅在年度獲得簡短介紹性免費試用；月度沒有試用。Lifetime 與 Limited Annual 不再面向新購買提供，但現有 Lifetime 與 Limited Annual 權益繼續解鎖 Pro。Apple 的 StoreKit 處理 App Store 付款與試用資格，我們從不接收你的支付卡詳情。為驗證訂閱狀態、管理權益、恢復以往購買，並在支援裝置間為已登入帳號同步符合條件的購買權利，應用會將你的帳號 ID 分享給',
       bodyAfterRevenueCat:
-        '共享，後者會將你的購買與權益歷史（已購產品、購買與續訂日期、試用或訂閱狀態，以及 lifetime 解鎖）關聯到該 ID。這些資料僅用於授予與還原 Pro 取用，不用於追蹤，也不與我們的分析提供者共享。Pro 需要已登入帳號；登入前不會向 RevenueCat 傳送任何內容。',
+        '，其將購買與權益歷史（產品、購買與續訂日期、試用或訂閱狀態以及終身解鎖）關聯到該 ID。此購買記錄用於授予與恢復 Pro 存取。另外，當 iPhone 上廣告衡量處於活動狀態時，可能按廣告衡量所述發送與購買相關的轉換事件。登入前不會向 RevenueCat 發送任何內容。',
     },
     focusProtection: {
       title: 'Focus Protection（iPhone）',
-      body: 'Focus Protection 使用 Apple 的 Screen Time 框架（包括 Family Controls、Managed Settings 與 Device Activity），在專注工作階段進行時封鎖你選擇的 App、類別與網站。Apple 僅向 App 提供關於你選擇的不透明權杖：我們無法看到你選擇了哪些 App 或網站、你如何使用它們，或任何其他 Screen Time 使用資訊。你的選擇保留在該 iPhone 上，絕不會上傳或同步到我們的伺服器，也不會傳送給我們的分析提供者。我們不收集或出售 Screen Time 資料。你可以隨時在 App 中關閉 Focus Protection，或在設定 → 螢幕使用時間 → 具有螢幕使用時間取用權限的 App 中移除 App 的取用權限。',
+      body: 'Focus Protection 使用 Apple 的 Screen Time 框架（包括 Family Controls、Managed Settings 與 Device Activity），在專注時段運行時屏蔽你選擇的應用、類別與網站。Apple 僅向應用提供你選擇的不透明令牌：我們無法看到你選擇了哪些應用或網站、你如何使用它們，或任何其他 Screen Time 使用資訊。你的選擇保留在該 iPhone 上，永不上傳或同步到我們的伺服器，也不會發送給分析或廣告衡量提供方。我們不收集或出售 Screen Time 資料。你可以隨時在應用中關閉 Focus Protection，或在設定 → 螢幕使用時間 → 具有螢幕使用時間存取權限的 App 中移除應用存取。',
     },
     retention: {
       title: '保留、備份與刪除',
       items: [
-        '只要你的帳號存在，已同步資料就會被保留。',
-        '刪除帳號（設定 → 帳號 → 刪除帳號）會從我們的線上資料庫永久刪除你的帳號與所有已同步資料；若已儲存，會撤銷 App 的 Sign in with Apple 授權；請求 RevenueCat 刪除與你帳號關聯的購買紀錄；並從你執行刪除的裝置上移除該帳號資料。其他裝置上的本機複本將無法再同步，並保留在那裡，直到你在那些裝置上刪除 App，或在登入畫面提供選項時將其移除。',
-        '我們的資料庫提供者保留 7 天的每日備份。已刪除資料可能在這些備份到期前仍存在；備份僅用於災難復原。我們也可能為同一目的將加密的每週備份保留最多 90 天。',
-        '刪除帳號不會取消 App Store 訂閱；請在 Apple 帳號設定中管理或取消。Apple 會保留其自己的 App Store 交易紀錄。',
-        '登出不會刪除任何內容。尚未同步的變更會保留在裝置上，直到同一帳號再次登入。',
-        '分析紀錄由 TelemetryDeck 按其保留慣例處理，不會用於還原你的專注歷史。',
+        '只要帳號存在，就會保留已同步資料。',
+        '刪除帳號會永久從我們的即時資料庫刪除你的帳號與所有已同步資料，撤銷應用已儲存的 Sign in with Apple 授權，請求 RevenueCat 刪除與帳號關聯的購買記錄，並從你執行刪除的裝置上移除該帳號資料。在 iOS 1.17 上，即使沒有有效訂閱，也可從設定 → 帳號或付費牆帳號選單進入刪除帳號。其他裝置上的本地副本無法再同步，並會保留到你在那些裝置上刪除應用，或在登入螢幕提供時移除。',
+        '我們的資料庫提供方保留 7 天的每日備份。已刪資料可能在這些備份過期前仍留存；備份僅用於災難恢復。我們也可能為同一目的保留最多 90 天的加密每週備份。',
+        '刪除帳號不會取消 App Store 訂閱；請在 Apple 帳號設定中管理或取消。Apple 保留其自有的 App Store 交易記錄。',
+        '退出登入不會刪除任何內容。尚未同步的更改會保留在裝置上，直到同一帳號再次登入。',
+        '產品分析記錄由 TelemetryDeck 按其保留實踐處理，不用於恢復你的專注歷史。廣告衡量合作夥伴按其自身政策保留事件資料。',
       ],
     },
     export: {
       title: '匯出',
-      body: '設定 → 帳號 → 匯出我的資料會儲存包含你的工作階段、每日目標、已同步設定與帳號檔案的 JSON 檔案。尚未移入帳號的資料也可從登入畫面匯出。',
+      body: '設定 → 帳號 → 匯出我的資料會保存包含時段、每日目標、已同步設定與帳號資料的 JSON 檔案。尚未移入帳號的資料也可從登入螢幕匯出。',
     },
     analytics: {
-      title: '分析',
-      introBeforeLink: '我們使用',
+      title: '產品分析',
+      introBeforeLink: '我們使用注重隱私的分析服務',
       introAfterLink:
-        '這一注重隱私的分析服務，了解 App 的使用方式（例如：已開始或完成的專注/休息工作階段、開啟歷史、設定變更、通知權限結果、引導完成，以及選定的審查或遷移診斷）。訊號不包含自由文字、姓名、電子郵件、工作階段備註或專注歷史內容。',
+        '，以瞭解應用在 Mac 與 iPhone 上的使用方式（例如：已開始或完成的專注或休息時段、開啟歷史、設定更改、通知權限結果、引導步驟進度、付費牆與訂閱漏斗事件，以及選定的審核或遷移診斷）。信號不包含自由文本、姓名、電子郵件、時段備註或專注歷史內容。',
       identifier:
-        'TelemetryDeck 使用經過雜湊的裝置範圍識別碼識別安裝，並可附加非個人裝置中繼資料（例如機型、作業系統版本與地區設定）。這些資料僅用於分析，不會由我們關聯到你的身分，也不會用於跨其他公司 App 或網站的追蹤。',
-      learnMore: '深入了解：',
-      faqLabel: 'TelemetryDeck 隱私常見問題',
+        'TelemetryDeck 使用經過哈希的裝置範圍識別碼識別安裝，並可能附加非個人裝置中繼資料（例如型號、作業系統版本與區域設定）。這些產品分析資料用於改進應用，不會由我們關聯到你的身份，並與下方所述廣告衡量分開。',
+      learnMore: '瞭解更多：',
+      faqLabel: 'TelemetryDeck Privacy FAQ',
+    },
+    advertisingMeasurement: {
+      title: '廣告衡量（iPhone，自 iOS 1.17 起）',
+      intro:
+        '我們在 Google、Instagram 與 TikTok 等平台上為 Pomodoro 投放廣告。應用不顯示廣告。自 iOS 1.17 起，iPhone 應用包含 Google Analytics for Firebase、Meta SDK 與 TikTok Events SDK，以便衡量我們自己的廣告是否帶來安裝、引導完成、付費牆瀏覽、試用與訂閱。這些套件僅關聯到 iPhone 應用，不關聯到 Mac。',
+      limitedBody:
+        '在追蹤未獲授權時，下方排除地區以外的符合條件安裝仍可能在廣告同意被拒絕的情況下使用 Google Analytics for Firebase。在該模式下，事件用於設定 Apple 的 SKAdNetwork 轉換值，以便 Apple 向廣告網路報告匿名、延遲的安裝歸因。Meta 與 TikTok 不會在該模式下啟動。此有限的 Google Analytics 路徑是通過 Apple 歸因機制進行的應用衡量，而非使用 Identifier for Advertisers（IDFA）的跨應用追蹤。',
+      trackingBody:
+        '在 iOS 26 或更高版本上完成首次專注或 Stopwatch 時段後，應用可能在每次安裝顯示一次 Apple 的 Declared Age Range 表單，並且僅當你分享你已滿 18 歲時，才顯示 Apple 的 App Tracking Transparency 提示。若你允許追蹤，下方應用內時刻也可能連同 IDFA、應用範圍裝置識別碼（例如 identifier for vendor）以及基本裝置資訊（例如型號、作業系統版本、語言、時區與 IP 地址）發送給 Meta、TikTok 與 Google，以便這些合作夥伴將其匹配到與我們廣告的互動。你可稍後在 iOS 設定 → 隱私權與安全性 → 追蹤中更改選擇。無論哪種選擇，應用的行為相同。我們的 Firebase 配置中廣告個人化始終關閉。',
+      momentsBody:
+        '可能衡量的時刻包括應用開啟或激活、引導進度與完成、付費牆展示、首次完成的專注時段，以及免費試用、訂閱或 Lifetime 購買轉換（在適用時包括產品識別碼、價格、貨幣與 App Store 交易識別碼）。啟用該提供方時，也可能在 Firebase 中記錄訂閱漏斗診斷。',
+      neverSentBody:
+        '永不發送給廣告衡量合作夥伴的內容：你的電子郵件地址、姓名、Pomodoro 帳號 ID、專注歷史內容、標籤名稱、時段備註或 Focus Protection 選擇。',
+      whereOffBody:
+        '對分享未滿 18 歲的人、來自 TestFlight 或 App Review 的安裝，以及歐洲經濟區、英國與瑞士的 App Store 帳號，廣告衡量處於關閉狀態。在 iOS 17 至 iOS 25 上，不會顯示年齡與追蹤提示；這些安裝在其他方面符合條件時會停留在有限的 Google Analytics / SKAdNetwork 路徑上。',
+      learnMore: '瞭解更多：',
+      googleLabel: 'Google 如何使用來自使用其服務的應用的資訊',
+      metaLabel: 'Meta Privacy Policy',
+      tiktokLabel: 'TikTok Privacy Policy',
     },
     appStoreUpdates: {
       title: 'App Store 更新',
-      body: '若你在設定中使用「檢查更新」，App 可能會聯絡 Apple，以查看 App Store 是否有更新版本。',
+      body: '若你在設定中使用“檢查更新”，應用可能聯絡 Apple，查看 App Store 是否有更新版本。',
     },
     launchAtLogin: {
       title: '登入時開啟（Mac）',
-      body: '若你在 Mac 的設定中啟用登入時開啟，App 會使用 macOS 系統 API 註冊為登入項目。此偏好由你控制，可隨時關閉。',
+      body: '若你在 Mac 設定中啟用登入時開啟，應用會使用 macOS 系統 API 註冊為登入項。此偏好由你控制，可隨時禁用。',
     },
     notifications: {
       title: '通知與 Live Activities（iPhone）',
-      body: '在 iPhone 上，可選的本機通知與 Live Activities 可協助你了解工作階段何時結束，或在鎖定畫面與動態島保持進行中工作階段可見。當你選擇啟用相關功能時會請求權限。通知與 Live Activity 內容保留在你的裝置上，不會傳送到我們的伺服器。',
+      body: '在 iPhone 上，可選的本地通知與 Live Activities 可幫助你在時段結束時獲知，或在鎖定螢幕與 Dynamic Island 上保持進行中的時段可見。自 iOS 1.17 起，應用也可能在符合條件的免費試用結束前安排本地提醒。當你選擇啟用相關功能時會請求權限。通知與 Live Activity 內容保留在裝置上，不會發送到我們的伺服器。這些提醒是本地通知，不是來自我們伺服器的推送消息。',
     },
     whatWeDoNotDo: {
       title: '我們不會做的事',
       items: [
-        '無廣告網路',
+        '應用內不展示廣告',
         '不出售個人資訊',
-        '不為分析取用你的聯絡人、照片、精確位置、相機或麥克風',
-        '不收集或上傳超出 Apple 為裝置上 Focus Protection 提供的不透明權杖之外的 Screen Time 使用詳情',
+        '不與廣告平台共用你的電子郵件、帳號 ID、專注歷史、標籤名稱、時段備註或 Focus Protection 選擇',
+        '不為分析存取你的通訊錄、照片、精確位置、相機或麥克風',
+        '不收集或上傳超出 Apple 為裝置上 Focus Protection 提供的不透明令牌之外的 Screen Time 使用詳情',
       ],
     },
     children: {
       title: '兒童',
-      body: `${PULSE_APP_NAME} 不會在知情情況下，收集超出帳號同步所需（如上所述）之外的兒童個人資訊。分析訊號是匿名的，不包含個人內容。`,
+      body: `${PULSE_APP_NAME} 不會在帳號同步所需範圍之外故意收集兒童的個人資訊，如上所述。產品分析信號是匿名的，不包含個人內容。自 iOS 1.17 起，通過 Apple 的 Declared Age Range 表單分享未滿 18 歲的人不會被用於廣告衡量，且 App Tracking Transparency 提示僅向分享已滿 18 歲的人顯示。`,
     },
     privacyRights: {
       title: '你的隱私權利（包括 GDPR 與 KVKK）',
       intro:
-        '依你的居住地，你可能享有歐盟/英國《一般資料保護規則》（GDPR）、土耳其《個人資料保護法》（KVKK）以及類似法律下的權利。在適用法律允許的範圍內，這些權利可能包括：',
+        '根據你的居住地，你可能享有歐盟/英國《通用資料保護條例》（GDPR）、土耳其《個人資料保護法》（KVKK）及類似法律下的權利。在適用法律允許的範圍內，這些權利可能包括：',
       items: [
-        '請求查閱我們持有的與你帳號相關的個人資料',
+        '請求存取我們持有的與你帳號相關的個人資料',
         '請求更正不準確的個人資料',
-        '從 App 匯出你的資料（設定 → 帳號 → 匯出我的資料）',
-        '刪除你的帳號與已同步資料（設定 → 帳號 → 刪除帳號），或請求我們協助刪除',
-        '在法律提供該權利的情況下，反對或限制特定處理',
-        '向當地資料保護機關提出申訴',
+        '從應用匯出你的資料（設定 → 帳號 → 匯出我的資料）',
+        '刪除你的帳號與已同步資料（設定 → 帳號 → 刪除帳號，或 iPhone 付費牆帳號選單），或請求我們協助刪除',
+        '在法律提供該權利的情況下反對或限制某些處理',
+        '向當地資料保護機構提出投訴',
       ],
       closing:
-        '帳號與同步資料與我們的處理者 Supabase 一起儲存在歐盟。要行使這些權利，請在可用時使用 App 內控制項，或透過下方電子郵件聯絡我們。我們會依適用法律要求回應經驗證的請求。我們不出售個人資料。',
+        '帳號與同步資料與我們的處理者 Supabase 一同儲存在歐盟。要行使這些權利，請在可用時使用應用內控件，或通過下方電子郵件聯絡我們。我們會按適用法律要求回應經驗證的請求。我們不出售個人資料。',
     },
     changes: {
       title: '變更',
-      body: '若本政策發生變更，更新版本將發佈於此 URL，並附上新的「最後更新」日期。',
+      body: '若本政策變更，更新版本將在此 URL 發佈，並附上新的“最後更新”日期。',
     },
     contact: {
       title: '聯絡',
