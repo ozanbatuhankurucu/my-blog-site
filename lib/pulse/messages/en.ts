@@ -422,7 +422,7 @@ export const enMessages: PulseMessages = {
     metaDescription: `Privacy policy for ${PULSE_APP_NAME}, covering Apple and Google sign-in, cloud sync, the iOS 1.17 Pomodoro Pro subscription via RevenueCat, Focus Protection, TelemetryDeck analytics, iPhone advertising measurement, account deletion, and privacy rights.`,
     title: 'Privacy Policy',
     subtitle: `${PULSE_APP_NAME} — Pomodoro timer for Mac and iPhone`,
-    lastUpdated: 'Last updated: 30 November 2026',
+    lastUpdated: 'Last updated: 4 December 2026',
     summary: {
       title: 'Summary',
       body: `When you sign in with Apple or Google, your account keeps your focus history, daily goals, and timer settings in sync between your Mac and iPhone. We store only what the app needs for that: your email address, an account identifier, and the focus data you create. We never sell your account or focus data. Starting with iOS 1.17, Pomodoro Pro on iPhone is required to use the main app; Apple processes App Store payments, and RevenueCat keeps purchase and entitlement status linked to your account so Pro works wherever you sign in. Focus Protection’s app choices never leave your iPhone. You can export your data or delete your account at any time from Settings, or from the account menu on the iPhone paywall. Separately, the app may send privacy-preserving product analytics through TelemetryDeck. Starting with iOS 1.17, the iPhone app may also measure whether our own ads lead to installs and subscriptions, as described in Advertising measurement below. The Mac app does not include those advertising measurement kits.`,
@@ -502,11 +502,11 @@ export const enMessages: PulseMessages = {
       items: [
         {
           label: 'For everyone (no tracking):',
-          body: 'When tracking is not authorized, eligible installs outside the excluded regions below may still use Google Analytics for Firebase with advertising consents denied. In that mode, events are used to set Apple’s SKAdNetwork conversion values so Apple can report anonymous, delayed install attribution to ad networks. Meta and TikTok are not started in that mode. This limited Google Analytics path is application measurement through Apple’s attribution mechanism, not cross-app tracking with the Identifier for Advertisers (IDFA).',
+          body: 'When tracking is not authorized, eligible installs outside the excluded regions below may still use Google Analytics for Firebase with advertising consents denied. In that mode, events are used to set Apple’s SKAdNetwork conversion values so Apple can report anonymous, delayed install attribution to ad networks (including Meta and TikTok). The TikTok Events SDK starts at launch in a limited mode with tracking disabled; its install and launch events stay on the device and are sent to TikTok only if you later allow tracking. Meta does not receive measurement data in this mode. This limited Google Analytics path is application measurement through Apple’s attribution mechanism, not cross-app tracking with the Identifier for Advertisers (IDFA).',
         },
         {
           label: 'Only if you allow tracking:',
-          body: 'After your first completed Focus or Stopwatch session on iOS 26 or later, the app may show Apple’s Declared Age Range sheet once per install and, only if you share that you are 18 or older, Apple’s App Tracking Transparency prompt. If you allow tracking, the in-app moments below may also be sent to Meta, TikTok, and Google with the IDFA, app-scoped device identifiers (such as the identifier for vendor), and basic device information (such as model, OS version, language, time zone, and IP address) so those partners can match them to interactions with our ads. You can change your choice later in iOS Settings → Privacy & Security → Tracking. The app works the same either way. Ad personalization is always turned off in our Firebase configuration.',
+          body: 'After your first completed Focus or Stopwatch session, the app asks for App Tracking Transparency. On iOS 17 through iOS 25, the ATT prompt is shown directly. On iOS 26 or later, Apple’s Declared Age Range sheet is shown first, and the ATT prompt follows only if you share that you are 18 or older. If you allow tracking, the in-app moments below may also be sent to Meta, TikTok, and Google. Data used for tracking when you allow it includes Device ID (IDFA), Product Interaction, Coarse Location, and Purchase History, along with app-scoped device identifiers (such as the identifier for vendor) and basic device information (such as model, OS version, language, time zone, and IP address) so those partners can match them to interactions with our ads. No new data types were added in this version. You can change your choice later in iOS Settings → Privacy & Security → Tracking. Every feature of the app works the same whatever you choose. Ad personalization is always turned off in our Firebase configuration.',
         },
         {
           label: 'The in-app moments:',
@@ -518,7 +518,7 @@ export const enMessages: PulseMessages = {
         },
         {
           label: 'Where measurement is off:',
-          body: 'Advertising measurement is off for people who share an age under 18, installs from TestFlight or App Review, and App Store accounts from the European Economic Area, the United Kingdom, and Switzerland. On iOS 17 through iOS 25, the age and tracking prompts are not shown; those installs stay on the limited Google Analytics / SKAdNetwork path when otherwise eligible.',
+          body: 'Meta and TikTok receive no data from people who share an age under 18, who decline the age or ATT prompt, installs from TestFlight or App Review, and App Store accounts from the European Economic Area, the United Kingdom, and Switzerland. For those users, Google Analytics for Firebase runs with all advertising consents denied. Install attribution for all users can still happen through Apple’s SKAdNetwork, which is privacy-preserving: Apple sends aggregated, anonymized install postbacks to ad networks (including TikTok and Meta). Google Analytics for Firebase sets the SKAdNetwork conversion values.',
         },
       ],
       learnMore: 'Learn more:',

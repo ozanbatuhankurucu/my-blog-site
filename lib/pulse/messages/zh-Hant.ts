@@ -422,7 +422,7 @@ export const zhHantMessages: PulseMessages = {
     metaDescription: `${PULSE_APP_NAME} 隱私權政策，涵蓋 Apple 與 Google 登入、雲同步、通過 RevenueCat 提供的 iOS 1.17 Pomodoro Pro 訂閱、Focus Protection、TelemetryDeck 分析、iPhone 廣告衡量、帳號刪除與隱私權利。`,
     title: '隱私權政策',
     subtitle: `${PULSE_APP_NAME} — 適用於 Mac 與 iPhone 的 Pomodoro 計時器`,
-    lastUpdated: '最後更新：2026 年 11 月 30 日',
+    lastUpdated: '最後更新：2026 年 12 月 4 日',
     summary: {
       title: '摘要',
       body: `當你使用 Apple 或 Google 登入時，帳號會在 Mac 與 iPhone 之間同步專注歷史、每日目標與計時器設定。我們只儲存應用為此所需的內容：你的電子郵件地址、帳號識別碼，以及你建立的專注資料。我們從不出售你的帳號或專注資料。自 iOS 1.17 起，使用主應用需要在 iPhone 上使用 Pomodoro Pro；Apple 處理 App Store 付款，RevenueCat 將購買與權益狀態關聯到你的帳號，以便你在任何登入處都能使用 Pro。Focus Protection 的應用選擇永不離開你的 iPhone。你可以隨時從設定或 iPhone 付費牆的帳號選單匯出資料或刪除帳號。另外，應用可能通過 TelemetryDeck 發送注重隱私的產品分析。自 iOS 1.17 起，iPhone 應用也可能按下方廣告衡量所述，衡量我們自己的廣告是否帶來安裝與訂閱。Mac 應用不包含這些廣告衡量套件。`,
@@ -502,11 +502,11 @@ export const zhHantMessages: PulseMessages = {
       items: [
         {
           label: '對所有人（不追蹤）：',
-          body: '在追蹤未獲授權時，下方排除地區以外的符合條件安裝仍可能在廣告同意被拒絕的情況下使用 Google Analytics for Firebase。在該模式下，事件用於設定 Apple 的 SKAdNetwork 轉換值，以便 Apple 向廣告網路報告匿名、延遲的安裝歸因。Meta 與 TikTok 不會在該模式下啟動。此有限的 Google Analytics 路徑是通過 Apple 歸因機制進行的應用衡量，而非使用 Identifier for Advertisers（IDFA）的跨應用追蹤。',
+          body: '在追蹤未獲授權時，下方排除地區以外的符合條件安裝仍可能在廣告同意被拒絕的情況下使用 Google Analytics for Firebase。在該模式下，事件用於設定 Apple 的 SKAdNetwork 轉換值，以便 Apple 向廣告網路（包括 Meta 與 TikTok）報告匿名、延遲的安裝歸因。TikTok Events SDK 在應用啟動時以追蹤停用的有限模式啟動；其安裝與啟動事件保留在裝置上，僅在你稍後允許追蹤時才會傳送給 TikTok。Meta 在該模式下不會收到衡量資料。此有限的 Google Analytics 路徑是通過 Apple 歸因機制進行的應用衡量，而非使用 Identifier for Advertisers（IDFA）的跨應用追蹤。',
         },
         {
           label: '僅在你允許追蹤時：',
-          body: '在 iOS 26 或更高版本上完成首次專注或 Stopwatch 時段後，應用可能在每次安裝顯示一次 Apple 的 Declared Age Range 表單，並且僅當你分享你已滿 18 歲時，才顯示 Apple 的 App Tracking Transparency 提示。若你允許追蹤，下方應用內時刻也可能連同 IDFA、應用範圍裝置識別碼（例如 identifier for vendor）以及基本裝置資訊（例如型號、作業系統版本、語言、時區與 IP 地址）發送給 Meta、TikTok 與 Google，以便這些合作夥伴將其匹配到與我們廣告的互動。你可稍後在 iOS 設定 → 隱私權與安全性 → 追蹤中更改選擇。無論哪種選擇，應用的行為相同。我們的 Firebase 配置中廣告個人化始終關閉。',
+          body: '在完成首次專注或 Stopwatch 時段後，應用會請求 App Tracking Transparency。在 iOS 17 至 iOS 25 上，會直接顯示 ATT 提示。在 iOS 26 或更高版本上，會先顯示 Apple 的 Declared Age Range 表單，並且僅當你分享你已滿 18 歲時，才會隨後顯示 ATT 提示。若你允許追蹤，下方應用內時刻也可能傳送給 Meta、TikTok 與 Google。允許追蹤時使用的資料包括 Device ID（IDFA）、Product Interaction、Coarse Location 與 Purchase History，以及應用範圍裝置識別碼（例如 identifier for vendor）和基本裝置資訊（例如型號、作業系統版本、語言、時區與 IP 地址），以便這些合作夥伴將其匹配到與我們廣告的互動。此版本未新增資料類型。你可稍後在 iOS 設定 → 隱私權與安全性 → 追蹤中更改選擇。無論你如何選擇，應用的所有功能都同樣可用。我們的 Firebase 配置中廣告個人化始終關閉。',
         },
         {
           label: 'App 內事件：',
@@ -518,7 +518,7 @@ export const zhHantMessages: PulseMessages = {
         },
         {
           label: '不進行衡量的情況：',
-          body: '對分享未滿 18 歲的人、來自 TestFlight 或 App Review 的安裝，以及歐洲經濟區、英國與瑞士的 App Store 帳號，廣告衡量處於關閉狀態。在 iOS 17 至 iOS 25 上，不會顯示年齡與追蹤提示；這些安裝在其他方面符合條件時會停留在有限的 Google Analytics / SKAdNetwork 路徑上。',
+          body: 'Meta 與 TikTok 不會從分享未滿 18 歲的人、拒絕年齡或 ATT 提示的人、來自 TestFlight 或 App Review 的安裝，以及歐洲經濟區、英國與瑞士的 App Store 帳號接收資料。對於這些使用者，Google Analytics for Firebase 在所有廣告同意均被拒絕的情況下執行。所有使用者的安裝歸因仍可透過 Apple 的隱私保護型 SKAdNetwork 進行：Apple 向廣告網路（包括 TikTok 與 Meta）傳送彙總、匿名化的安裝回傳。Google Analytics for Firebase 設定 SKAdNetwork 轉換值。',
         },
       ],
       learnMore: '瞭解更多：',
