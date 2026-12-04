@@ -422,7 +422,7 @@ export const jaMessages: PulseMessages = {
     metaDescription: `${PULSE_APP_NAME}のプライバシーポリシー。AppleとGoogleでのサインイン、クラウド同期、RevenueCat経由のiOS 1.17 Pomodoro Proサブスクリプション、Focus Protection、TelemetryDeck分析、iPhoneの広告測定、アカウント削除、プライバシーの権利を扱います。`,
     title: 'プライバシーポリシー',
     subtitle: `${PULSE_APP_NAME} — MacとiPhone向けPomodoroタイマー`,
-    lastUpdated: '最終更新: 2026年11月30日',
+    lastUpdated: '最終更新: 2026年12月4日',
     summary: {
       title: '概要',
       body: `AppleまたはGoogleでサインインすると、アカウントはフォーカス履歴、日次目標、タイマー設定をMacとiPhone間で同期します。そのために必要なものだけを保存します。メールアドレス、アカウント識別子、作成したフォーカスデータです。アカウントやフォーカスデータを販売することはありません。iOS 1.17以降、メインアプリを使うにはiPhoneでPomodoro Proが必要です。AppleがApp Storeの支払いを処理し、RevenueCatが購入と権利の状態をアカウントに紐づけて、どこでサインインしてもProが機能するようにします。Focus Protectionのアプリ選択はiPhoneから離れません。設定から、またはiPhoneペイウォールのアカウントメニューから、いつでもデータのエクスポートやアカウント削除ができます。別途、アプリはTelemetryDeck経由でプライバシーを保護する製品分析を送信する場合があります。iOS 1.17以降、iPhoneアプリは下記の広告測定で説明するとおり、自社広告がインストールやサブスクリプションにつながったかも測定する場合があります。Macアプリにはこれらの広告測定キットは含まれません。`,
@@ -502,11 +502,11 @@ export const jaMessages: PulseMessages = {
       items: [
         {
           label: 'すべてのユーザー（トラッキングなし）:',
-          body: 'トラッキングが許可されていない場合でも、下記の除外地域以外の対象インストールは、広告同意を拒否した状態でGoogle Analytics for Firebaseを使うことがあります。そのモードでは、Appleが広告ネットワークへ匿名で遅延したインストール帰属を報告できるよう、イベントがAppleのSKAdNetworkコンバージョン値の設定に使われます。MetaとTikTokはそのモードでは起動されません。この限定的なGoogle Analytics経路は、Identifier for Advertisers（IDFA）によるクロスアプリ追跡ではなく、Appleの帰属メカニズムによるアプリ測定です。',
+          body: 'トラッキングが許可されていない場合でも、下記の除外地域以外の対象インストールは、広告同意を拒否した状態でGoogle Analytics for Firebaseを使うことがあります。そのモードでは、Appleが広告ネットワーク（MetaとTikTokを含む）へ匿名で遅延したインストール帰属を報告できるよう、イベントがAppleのSKAdNetworkコンバージョン値の設定に使われます。TikTok Events SDKはトラッキング無効の限定モードで起動時に開始され、インストール／起動イベントは端末上に保持され、後からトラッキングを許可した場合にのみTikTokへ送信されます。Metaはこのモードでは測定データを受け取りません。この限定的なGoogle Analytics経路は、Identifier for Advertisers（IDFA）によるクロスアプリ追跡ではなく、Appleの帰属メカニズムによるアプリ測定です。',
         },
         {
           label: 'トラッキングを許可した場合のみ:',
-          body: 'iOS 26以降で最初のフォーカスまたはStopwatchセッション完了後、アプリはインストールごとに一度AppleのDeclared Age Rangeシートを表示し、18歳以上であることを共有した場合にのみAppleのApp Tracking Transparencyプロンプトを表示する場合があります。トラッキングを許可すると、下記のアプリ内モーメントがIDFA、アプリ範囲のデバイス識別子（identifier for vendorなど）、基本的なデバイス情報（モデル、OSバージョン、言語、タイムゾーン、IPアドレスなど）とともにMeta、TikTok、Googleへも送信され、パートナーが自社広告とのやり取りに照合できるようになります。後からiOS設定 → プライバシーとセキュリティ → トラッキングで変更できます。どちらの選択でもアプリの動作は同じです。Firebase設定では広告のパーソナライズは常にオフです。',
+          body: '最初のフォーカスまたはStopwatchセッション完了後、アプリはApp Tracking Transparencyを求めます。iOS 17からiOS 25ではATTプロンプトが直接表示されます。iOS 26以降では、まずAppleのDeclared Age Rangeシートが表示され、18歳以上であることを共有した場合にのみATTプロンプトが続きます。トラッキングを許可すると、下記のアプリ内モーメントがMeta、TikTok、Googleへも送信される場合があります。許可時にトラッキングに使われるデータには、Device ID（IDFA）、Product Interaction、Coarse Location、Purchase Historyに加え、アプリ範囲のデバイス識別子（identifier for vendorなど）と基本的なデバイス情報（モデル、OSバージョン、言語、タイムゾーン、IPアドレスなど）が含まれ、パートナーが自社広告とのやり取りに照合できるようになります。このバージョンで新しいデータ種類は追加されていません。後からiOS設定 → プライバシーとセキュリティ → トラッキングで変更できます。どの選択でもアプリのすべての機能は同じように動作します。Firebase設定では広告のパーソナライズは常にオフです。',
         },
         {
           label: 'アプリ内の出来事:',
@@ -518,7 +518,7 @@ export const jaMessages: PulseMessages = {
         },
         {
           label: '測定を行わない対象:',
-          body: '広告測定は、18歳未満の年齢を共有した人、TestFlightまたはApp Reviewからのインストール、欧州経済領域・英国・スイスのApp Storeアカウントではオフです。iOS 17からiOS 25では年齢とトラッキングのプロンプトは表示されず、それ以外で対象であれば限定的なGoogle Analytics / SKAdNetwork経路のままです。',
+          body: 'MetaとTikTokは、18歳未満の年齢を共有した人、年齢またはATTプロンプトを拒否した人、TestFlightまたはApp Reviewからのインストール、欧州経済領域・英国・スイスのApp Storeアカウントからはデータを受け取りません。これらのユーザーでは、Google Analytics for Firebaseはすべての広告同意を拒否した状態で動作します。すべてのユーザーについて、インストール帰属は引き続きAppleのプライバシー保護型SKAdNetworkを通じて行われる場合があります。Appleは集約・匿名化されたインストールポストバックを広告ネットワーク（TikTokとMetaを含む）へ送信します。Google Analytics for FirebaseがSKAdNetworkコンバージョン値を設定します。',
         },
       ],
       learnMore: '詳細:',

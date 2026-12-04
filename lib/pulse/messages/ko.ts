@@ -422,7 +422,7 @@ export const koMessages: PulseMessages = {
     metaDescription: `${PULSE_APP_NAME} 개인정보 처리방침. Apple 및 Google 로그인, 클라우드 동기화, RevenueCat을 통한 iOS 1.17 Pomodoro Pro 구독, Focus Protection, TelemetryDeck 분석, iPhone 광고 측정, 계정 삭제, 개인정보 권리를 다룹니다.`,
     title: '개인정보 처리방침',
     subtitle: `${PULSE_APP_NAME} — Mac 및 iPhone용 Pomodoro 타이머`,
-    lastUpdated: '최종 업데이트: 2026년 11월 30일',
+    lastUpdated: '최종 업데이트: 2026년 12월 4일',
     summary: {
       title: '요약',
       body: `Apple 또는 Google로 로그인하면 계정이 포커스 기록, 일일 목표, 타이머 설정을 Mac과 iPhone 간에 동기화합니다. 이를 위해 필요한 것만 저장합니다. 이메일 주소, 계정 식별자, 생성한 포커스 데이터입니다. 계정이나 포커스 데이터를 판매하지 않습니다. iOS 1.17부터 메인 앱을 사용하려면 iPhone에서 Pomodoro Pro가 필요합니다. Apple이 App Store 결제를 처리하고, RevenueCat이 구매 및 권한 상태를 계정에 연결하여 어디서 로그인하든 Pro가 작동하게 합니다. Focus Protection의 앱 선택은 iPhone을 떠나지 않습니다. 설정 또는 iPhone 페이월 계정 메뉴에서 언제든지 데이터를 내보내거나 계정을 삭제할 수 있습니다. 별도로 앱은 TelemetryDeck을 통해 프라이버시를 보호하는 제품 분석을 보낼 수 있습니다. iOS 1.17부터 iPhone 앱은 아래 광고 측정에 설명된 대로 자체 광고가 설치와 구독으로 이어지는지도 측정할 수 있습니다. Mac 앱에는 이러한 광고 측정 키트가 포함되지 않습니다.`,
@@ -502,11 +502,11 @@ export const koMessages: PulseMessages = {
       items: [
         {
           label: '모든 사용자(추적 없음):',
-          body: '추적이 승인되지 않은 경우에도 아래 제외 지역 외의 대상 설치는 광고 동의를 거부한 상태로 Google Analytics for Firebase를 계속 사용할 수 있습니다. 이 모드에서는 Apple이 광고 네트워크에 익명·지연된 설치 어트리뷰션을 보고할 수 있도록 이벤트가 Apple의 SKAdNetwork 전환 값을 설정하는 데 사용됩니다. Meta와 TikTok은 해당 모드에서 시작되지 않습니다. 이 제한된 Google Analytics 경로는 Identifier for Advertisers(IDFA)를 통한 교차 앱 추적이 아니라 Apple의 어트리뷰션 메커니즘을 통한 앱 측정입니다.',
+          body: '추적이 승인되지 않은 경우에도 아래 제외 지역 외의 대상 설치는 광고 동의를 거부한 상태로 Google Analytics for Firebase를 계속 사용할 수 있습니다. 이 모드에서는 Apple이 광고 네트워크(Meta와 TikTok 포함)에 익명·지연된 설치 어트리뷰션을 보고할 수 있도록 이벤트가 Apple의 SKAdNetwork 전환 값을 설정하는 데 사용됩니다. TikTok Events SDK는 추적이 비활성화된 제한 모드로 앱 실행 시 시작되며, 설치/실행 이벤트는 기기에 보관되고 나중에 추적을 허용한 경우에만 TikTok으로 전송됩니다. Meta는 이 모드에서 측정 데이터를 받지 않습니다. 이 제한된 Google Analytics 경로는 Identifier for Advertisers(IDFA)를 통한 교차 앱 추적이 아니라 Apple의 어트리뷰션 메커니즘을 통한 앱 측정입니다.',
         },
         {
           label: '추적을 허용한 경우에만:',
-          body: 'iOS 26 이상에서 첫 완료된 포커스 또는 Stopwatch 세션 이후, 앱은 설치당 한 번 Apple의 Declared Age Range 시트를 표시할 수 있으며, 18세 이상임을 공유한 경우에만 Apple의 App Tracking Transparency 프롬프트를 표시합니다. 추적을 허용하면 아래 인앱 순간이 IDFA, 앱 범위 기기 식별자(identifier for vendor 등), 기본 기기 정보(모델, OS 버전, 언어, 시간대, IP 주소 등)와 함께 Meta, TikTok, Google에도 전송되어 파트너가 자사 광고와의 상호작용에 매칭할 수 있습니다. 나중에 iOS 설정 → 개인정보 보호 및 보안 → 추적에서 선택을 변경할 수 있습니다. 어느 쪽을 선택해도 앱은 동일하게 작동합니다. Firebase 구성에서 광고 개인화는 항상 꺼져 있습니다.',
+          body: '첫 완료된 포커스 또는 Stopwatch 세션 이후, 앱은 App Tracking Transparency를 요청합니다. iOS 17부터 iOS 25까지는 ATT 프롬프트가 바로 표시됩니다. iOS 26 이상에서는 먼저 Apple의 Declared Age Range 시트가 표시되며, 18세 이상임을 공유한 경우에만 ATT 프롬프트가 이어집니다. 추적을 허용하면 아래 인앱 순간이 Meta, TikTok, Google에도 전송될 수 있습니다. 허용 시 추적에 사용되는 데이터에는 Device ID(IDFA), Product Interaction, Coarse Location, Purchase History와 함께 앱 범위 기기 식별자(identifier for vendor 등) 및 기본 기기 정보(모델, OS 버전, 언어, 시간대, IP 주소 등)가 포함되어 파트너가 자사 광고와의 상호작용에 매칭할 수 있습니다. 이 버전에서 새로운 데이터 유형은 추가되지 않았습니다. 나중에 iOS 설정 → 개인정보 보호 및 보안 → 추적에서 선택을 변경할 수 있습니다. 어떤 선택을 하든 앱의 모든 기능은 동일하게 작동합니다. Firebase 구성에서 광고 개인화는 항상 꺼져 있습니다.',
         },
         {
           label: '앱 내 이벤트:',
@@ -518,7 +518,7 @@ export const koMessages: PulseMessages = {
         },
         {
           label: '측정이 꺼지는 경우:',
-          body: '광고 측정은 18세 미만 나이를 공유한 사람, TestFlight 또는 App Review 설치, 유럽경제지역·영국·스위스의 App Store 계정에서는 꺼져 있습니다. iOS 17부터 iOS 25까지는 나이와 추적 프롬프트가 표시되지 않으며, 그 외 자격이 있으면 제한된 Google Analytics / SKAdNetwork 경로에 머무릅니다.',
+          body: 'Meta와 TikTok은 18세 미만 나이를 공유한 사람, 나이 또는 ATT 프롬프트를 거부한 사람, TestFlight 또는 App Review 설치, 유럽경제지역·영국·스위스의 App Store 계정으로부터 데이터를 받지 않습니다. 이러한 사용자의 경우 Google Analytics for Firebase는 모든 광고 동의를 거부한 상태로 실행됩니다. 모든 사용자에 대한 설치 어트리뷰션은 여전히 Apple의 개인정보 보호형 SKAdNetwork를 통해 이루어질 수 있습니다. Apple은 집계·익명화된 설치 포스트백을 광고 네트워크(TikTok과 Meta 포함)에 보냅니다. Google Analytics for Firebase가 SKAdNetwork 전환 값을 설정합니다.',
         },
       ],
       learnMore: '자세히 알아보기:',
