@@ -421,11 +421,11 @@ export const enMessages: PulseMessages = {
     metaTitle: `${PULSE_APP_NAME} Privacy Policy`,
     metaDescription: `Privacy policy for ${PULSE_APP_NAME}, covering Apple and Google sign-in, cloud sync, the iOS 1.17 Pomodoro Pro subscription via RevenueCat, Focus Protection, TelemetryDeck analytics, iPhone advertising measurement, account deletion, and privacy rights.`,
     title: 'Privacy Policy',
-    subtitle: `${PULSE_APP_NAME} — Pomodoro timer for Mac and iPhone`,
-    lastUpdated: 'Last updated: 4 December 2026',
+    subtitle: `${PULSE_APP_NAME} — Pomodoro timer for Mac, iPhone, and iPad`,
+    lastUpdated: 'Last updated: 11 December 2026',
     summary: {
       title: 'Summary',
-      body: `When you sign in with Apple or Google, your account keeps your focus history, daily goals, and timer settings in sync between your Mac and iPhone. We store only what the app needs for that: your email address, an account identifier, and the focus data you create. We never sell your account or focus data. Starting with iOS 1.17, Pomodoro Pro on iPhone is required to use the main app; Apple processes App Store payments, and RevenueCat keeps purchase and entitlement status linked to your account so Pro works wherever you sign in. Focus Protection’s app choices never leave your iPhone. You can export your data or delete your account at any time from Settings, or from the account menu on the iPhone paywall. Separately, the app may send privacy-preserving product analytics through TelemetryDeck. Starting with iOS 1.17, the iPhone app may also measure whether our own ads lead to installs and subscriptions, as described in Advertising measurement below. The Mac app does not include those advertising measurement kits.`,
+      body: `When you sign in with Apple or Google, your account keeps your focus history, daily goals, and timer settings in sync between your Mac and iPhone. We store only what the app needs for that: your email address, an account identifier, and the focus data you create. We never sell your account or focus data. Starting with iOS 1.17, Pomodoro Pro on iPhone is required to use the main app; Apple processes App Store payments, and RevenueCat keeps purchase and entitlement status linked to your account so Pro works wherever you sign in. Focus Protection’s app choices never leave your iPhone. You can export your data or delete your account at any time from Settings, or from the account menu on the iPhone paywall. Separately, the app may send privacy-preserving product analytics through TelemetryDeck. Starting with iOS 1.17, the iPhone app may also measure whether our own ads lead to installs and subscriptions, as described in Advertising measurement below. The Mac app does not include those advertising measurement kits. Starting with iOS 1.21, a running timer can also be shared live between your signed-in iPhone and iPad, using push messages delivered by Apple, as described under Shared timer below.`,
     },
     localData: {
       title: 'Data stored on your device',
@@ -438,8 +438,9 @@ export const enMessages: PulseMessages = {
       intro: 'If you sign in, we process:',
       items: [
         'Contact info: the email address shared by Sign in with Apple (which may be a private relay address via Hide My Email) or Google. We do not request your name.',
-        'Identifiers: an account ID created at sign-in, and a random ID for each install, used only to sync and to identify which device made a change.',
+        'Identifiers: an account ID created at sign-in, and a random ID for each install, used only to sync, to identify which device made a change, and (on iPhone and iPad) to deliver shared-timer updates to the right device.',
         'Focus data: completed and deleted focus and break sessions (times, durations, local day and time zone, the tag you chose, and any session notes), the tags you create (name and colour), daily goal targets, your best streak, and the synced settings (session lengths, daily goal, sound, animations, completion sound, celebration animal).',
+        'Shared timer (iPhone and iPad, starting with iOS 1.21): the state of the session currently running on your account (its phase, start time, planned or elapsed time, the ID of the selected tag, and which device last changed it), kept as a single record that each new session overwrites. To keep the timer and its Live Activity up to date on your other iPhone or iPad, we also store, for each device, the push tokens issued by Apple for background updates and Live Activities, the app’s bundle identifier and build environment, the app language, and technical delivery results (time, status, and Apple’s message ID). The Mac app does not take part in the shared timer.',
       ],
       closing:
         'This data is used only to provide sync, history, and account features. It is linked to your account, is not used for advertising tracking, and is not shared with third parties other than the processors below for those purposes.',
@@ -457,7 +458,7 @@ export const enMessages: PulseMessages = {
       bodyAfterProviders:
         ', depending on the option you choose. Pomodoro Pro purchases and entitlements on iPhone are managed with',
       bodyAfterRevenueCat:
-        '(see Purchases below). Advertising measurement processors used on iPhone are described under Advertising measurement. Data is encrypted in transit, and access is restricted so each account can read only its own data.',
+        '(see Purchases below). Shared-timer updates for iPhone and iPad are sent from our Supabase servers through the Apple Push Notification service. Advertising measurement processors used on iPhone are described under Advertising measurement. Data is encrypted in transit, and access is restricted so each account can read only its own data.',
     },
     purchases: {
       title: 'Purchases and subscriptions (iPhone)',
@@ -474,16 +475,17 @@ export const enMessages: PulseMessages = {
       title: 'Retention, backups, and deletion',
       items: [
         'Your synced data is kept for as long as your account exists.',
+        'Shared-timer push tokens are removed when you sign out on that device, when Apple reports them as no longer valid, or after 60 days without being refreshed. The shared timer record is kept while your account exists and holds only the latest session.',
         'Delete account permanently deletes your account and all synced data from our live database, revokes the app’s Sign in with Apple authorization when one is stored, asks RevenueCat to delete the purchase record linked to your account, and removes that account’s data from the device you delete it on. On iOS 1.17 you can reach Delete Account from Settings → Account, or from the account menu on the paywall even without an active subscription. Local copies on your other devices can no longer sync and stay there until you delete the app on those devices, or remove them from the sign-in screen when it offers to.',
         'Our database provider keeps daily backups for 7 days. Deleted data may remain in those backups until they expire; backups are used only for disaster recovery. We may also keep an encrypted weekly backup for up to 90 days for the same purpose.',
         'Deleting your account does not cancel an App Store subscription; manage or cancel it in your Apple Account settings. Apple keeps its own record of your App Store transactions.',
-        'Signing out does not delete anything. Changes that have not synced yet stay on the device until the same account signs in again.',
+        'Signing out does not delete your synced data; it only removes that device’s shared-timer push tokens. Changes that have not synced yet stay on the device until the same account signs in again.',
         'Product analytics records are handled by TelemetryDeck under its retention practices and are not used to restore your focus history. Advertising measurement partners retain event data under their own policies.',
       ],
     },
     export: {
       title: 'Export',
-      body: 'Settings → Account → Export my data saves a JSON file with your sessions, daily goal targets, synced settings, and account profile. Data that has not been moved into an account yet can also be exported from the sign-in screen.',
+      body: 'Settings → Account → Export my data saves a JSON file with your sessions, daily goal targets, synced settings, and account profile. Data that has not been moved into an account yet can also be exported from the sign-in screen. The temporary shared-timer record and push tokens are not included.',
     },
     analytics: {
       title: 'Product analytics',
@@ -535,8 +537,8 @@ export const enMessages: PulseMessages = {
       body: 'If you enable Launch at Login in Settings on Mac, the app uses macOS system APIs to register as a login item. This preference is controlled by you and can be disabled at any time.',
     },
     notifications: {
-      title: 'Notifications and Live Activities (iPhone)',
-      body: 'On iPhone, optional local notifications and Live Activities help you see when a session ends or keep an active session visible on the Lock Screen and Dynamic Island. Starting with iOS 1.17, the app may also schedule a local reminder before an eligible free trial ends. Permission is requested when you choose to enable related features. Notification and Live Activity content stays on your device and is not sent to our servers. These reminders are local notifications, not push messages from our servers.',
+      title: 'Notifications and Live Activities (iPhone and iPad)',
+      body: 'On iPhone and iPad, optional local notifications and Live Activities help you see when a session ends or keep an active session visible on the Lock Screen and Dynamic Island. Starting with iOS 1.17, the app may also schedule a local reminder before an eligible free trial ends; session-end alerts and trial reminders are local notifications, not push messages from our servers. Permission is requested when you choose to enable related features. Starting with iOS 1.21, when you are signed in on more than one iPhone or iPad, our servers send silent background pushes and Live Activity updates through the Apple Push Notification service so a session started, paused, or stopped on one device is reflected on the others. These pushes contain only timer information (phase, start and end times, paused time, and today’s session counts and focus time), not your email, tag names, or session notes. Delivery is handled by Apple and is not guaranteed. You can turn off Live Activities for the app in iOS Settings.',
     },
     whatWeDoNotDo: {
       title: 'What we do not do',

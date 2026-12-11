@@ -421,11 +421,11 @@ export const zhHansMessages: PulseMessages = {
     metaTitle: `${PULSE_APP_NAME} 隐私政策`,
     metaDescription: `${PULSE_APP_NAME} 隐私政策，涵盖 Apple 与 Google 登录、云同步、通过 RevenueCat 提供的 iOS 1.17 Pomodoro Pro 订阅、Focus Protection、TelemetryDeck 分析、iPhone 广告衡量、账户删除与隐私权利。`,
     title: '隐私政策',
-    subtitle: `${PULSE_APP_NAME} — 适用于 Mac 与 iPhone 的 Pomodoro 计时器`,
-    lastUpdated: '最后更新：2026 年 12 月 4 日',
+    subtitle: `${PULSE_APP_NAME} — 适用于 Mac、iPhone 与 iPad 的 Pomodoro 计时器`,
+    lastUpdated: '最后更新：2026 年 12 月 11 日',
     summary: {
       title: '摘要',
-      body: `当你使用 Apple 或 Google 登录时，账户会在 Mac 与 iPhone 之间同步专注历史、每日目标与计时器设置。我们只存储应用为此所需的内容：你的电子邮件地址、账户标识符，以及你创建的专注数据。我们从不出售你的账户或专注数据。自 iOS 1.17 起，使用主应用需要在 iPhone 上使用 Pomodoro Pro；Apple 处理 App Store 付款，RevenueCat 将购买与权益状态关联到你的账户，以便你在任何登录处都能使用 Pro。Focus Protection 的应用选择永不离开你的 iPhone。你可以随时从设置或 iPhone 付费墙的账户菜单导出数据或删除账户。另外，应用可能通过 TelemetryDeck 发送注重隐私的产品分析。自 iOS 1.17 起，iPhone 应用也可能按下方广告衡量所述，衡量我们自己的广告是否带来安装与订阅。Mac 应用不包含这些广告衡量套件。`,
+      body: `当你使用 Apple 或 Google 登录时，账户会在 Mac 与 iPhone 之间同步专注历史、每日目标与计时器设置。我们只存储应用为此所需的内容：你的电子邮件地址、账户标识符，以及你创建的专注数据。我们从不出售你的账户或专注数据。自 iOS 1.17 起，使用主应用需要在 iPhone 上使用 Pomodoro Pro；Apple 处理 App Store 付款，RevenueCat 将购买与权益状态关联到你的账户，以便你在任何登录处都能使用 Pro。Focus Protection 的应用选择永不离开你的 iPhone。你可以随时从设置或 iPhone 付费墙的账户菜单导出数据或删除账户。另外，应用可能通过 TelemetryDeck 发送注重隐私的产品分析。自 iOS 1.17 起，iPhone 应用也可能按下方广告衡量所述，衡量我们自己的广告是否带来安装与订阅。Mac 应用不包含这些广告衡量套件。自 iOS 1.21 起，正在运行的计时器还可通过 Apple 投递的推送消息，在你已登录的 iPhone 与 iPad 之间实时共享，详见下方共享计时器。`,
     },
     localData: {
       title: '存储在设备上的数据',
@@ -438,8 +438,9 @@ export const zhHansMessages: PulseMessages = {
       intro: '若你登录，我们会处理：',
       items: [
         '联系信息：Sign in with Apple（可能是通过隐藏我的电子邮件提供的私人中继地址）或 Google 共享的电子邮件地址。我们不请求你的姓名。',
-        '标识符：登录时创建的账户 ID，以及每次安装的随机 ID，仅用于同步并识别哪台设备进行了更改。',
+        '标识符：登录时创建的账户 ID，以及每次安装的随机 ID，仅用于同步、识别哪台设备进行了更改，以及（在 iPhone 与 iPad 上）将共享计时器更新送达正确的设备。',
         '专注数据：已完成与已删除的专注与休息时段（时间、时长、本地日期与时区、所选标签与任何时段备注）、你创建的标签（名称与颜色）、每日目标、最佳连续记录，以及已同步设置（时段时长、每日目标、声音、动画、完成音、庆祝动物）。',
+        '共享计时器（iPhone 与 iPad，自 iOS 1.21 起）：你的账户上当前运行时段的状态（阶段、开始时间、计划或已用时间、所选标签的 ID，以及最后更改它的设备），以单条记录保存，每个新时段都会将其覆盖。为使计时器及其 Live Activity 在你的其他 iPhone 或 iPad 上保持最新，我们还会为每台设备存储 Apple 为后台更新与 Live Activities 签发的推送令牌、应用的 Bundle ID 与构建环境、应用语言，以及技术性投递结果（时间、状态与 Apple 的消息 ID）。Mac 应用不参与共享计时器。',
       ],
       closing:
         '这些数据仅用于提供同步、历史与账户功能。它们与你的账户关联，不用于广告跟踪，也不会为这些目的与下方处理者以外的第三方共享。',
@@ -457,7 +458,7 @@ export const zhHansMessages: PulseMessages = {
       bodyAfterProviders:
         '处理，取决于你选择的选项。iPhone 上的 Pomodoro Pro 购买与权益由',
       bodyAfterRevenueCat:
-        '管理（见下方购买）。iPhone 上使用的广告衡量处理者在广告衡量中说明。数据在传输中加密，访问受限，使每个账户只能读取自己的数据。',
+        '管理（见下方购买）。iPhone 与 iPad 的共享计时器更新由我们的 Supabase 服务器通过 Apple Push Notification service 发送。iPhone 上使用的广告衡量处理者在广告衡量中说明。数据在传输中加密，访问受限，使每个账户只能读取自己的数据。',
     },
     purchases: {
       title: '购买与订阅（iPhone）',
@@ -474,16 +475,17 @@ export const zhHansMessages: PulseMessages = {
       title: '保留、备份与删除',
       items: [
         '只要账户存在，就会保留已同步数据。',
+        '共享计时器推送令牌会在你于该设备退出登录、Apple 报告其不再有效，或 60 天未刷新后移除。共享计时器记录在账户存在期间保留，且仅包含最新的时段。',
         '删除账户会永久从我们的实时数据库删除你的账户与所有已同步数据，撤销应用已存储的 Sign in with Apple 授权，请求 RevenueCat 删除与账户关联的购买记录，并从你执行删除的设备上移除该账户数据。在 iOS 1.17 上，即使没有有效订阅，也可从设置 → 账户或付费墙账户菜单进入删除账户。其他设备上的本地副本无法再同步，并会保留到你在那些设备上删除应用，或在登录屏幕提供时移除。',
         '我们的数据库提供方保留 7 天的每日备份。已删数据可能在这些备份过期前仍留存；备份仅用于灾难恢复。我们也可能为同一目的保留最多 90 天的加密每周备份。',
         '删除账户不会取消 App Store 订阅；请在 Apple 账户设置中管理或取消。Apple 保留其自有的 App Store 交易记录。',
-        '退出登录不会删除任何内容。尚未同步的更改会保留在设备上，直到同一账户再次登录。',
+        '退出登录不会删除你的已同步数据，只会移除该设备的共享计时器推送令牌。尚未同步的更改会保留在设备上，直到同一账户再次登录。',
         '产品分析记录由 TelemetryDeck 按其保留实践处理，不用于恢复你的专注历史。广告衡量合作伙伴按其自身政策保留事件数据。',
       ],
     },
     export: {
       title: '导出',
-      body: '设置 → 账户 → 导出我的数据会保存包含时段、每日目标、已同步设置与账户资料的 JSON 文件。尚未移入账户的数据也可从登录屏幕导出。',
+      body: '设置 → 账户 → 导出我的数据会保存包含时段、每日目标、已同步设置与账户资料的 JSON 文件。尚未移入账户的数据也可从登录屏幕导出。临时的共享计时器记录与推送令牌不包含在内。',
     },
     analytics: {
       title: '产品分析',
@@ -535,8 +537,8 @@ export const zhHansMessages: PulseMessages = {
       body: '若你在 Mac 设置中启用登录时打开，应用会使用 macOS 系统 API 注册为登录项。此偏好由你控制，可随时禁用。',
     },
     notifications: {
-      title: '通知与 Live Activities（iPhone）',
-      body: '在 iPhone 上，可选的本地通知与 Live Activities 可帮助你在时段结束时获知，或在锁定屏幕与 Dynamic Island 上保持进行中的时段可见。自 iOS 1.17 起，应用也可能在符合条件的免费试用结束前安排本地提醒。当你选择启用相关功能时会请求权限。通知与 Live Activity 内容保留在设备上，不会发送到我们的服务器。这些提醒是本地通知，不是来自我们服务器的推送消息。',
+      title: '通知与 Live Activities（iPhone 与 iPad）',
+      body: '在 iPhone 与 iPad 上，可选的本地通知与 Live Activities 可帮助你在时段结束时获知，或在锁定屏幕与 Dynamic Island 上保持进行中的时段可见。自 iOS 1.17 起，应用也可能在符合条件的免费试用结束前安排本地提醒；时段结束提醒与试用提醒都是本地通知，不是来自我们服务器的推送消息。当你选择启用相关功能时会请求权限。自 iOS 1.21 起，当你在多台 iPhone 或 iPad 上登录时，我们的服务器会通过 Apple Push Notification service 发送静默后台推送与 Live Activity 更新，使在一台设备上开始、暂停或停止的时段同步反映到其他设备上。这些推送仅包含计时器信息（阶段、开始与结束时间、暂停时长，以及今日的时段数与专注时间），不包含你的电子邮件、标签名称或时段备注。推送由 Apple 投递，不保证送达。你可以在 iOS 设置中关闭本应用的 Live Activities。',
     },
     whatWeDoNotDo: {
       title: '我们不会做的事',

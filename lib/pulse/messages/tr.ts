@@ -421,11 +421,11 @@ export const trMessages: PulseMessages = {
     metaTitle: `${PULSE_APP_NAME} Gizlilik Politikası`,
     metaDescription: `${PULSE_APP_NAME} gizlilik politikası: Apple ve Google ile giriş, bulut senkronizasyonu, RevenueCat üzerinden iOS 1.17 Pomodoro Pro aboneliği, Focus Protection, TelemetryDeck analitiği, iPhone reklam ölçümü, hesap silme ve gizlilik hakları.`,
     title: 'Gizlilik Politikası',
-    subtitle: `${PULSE_APP_NAME} — Mac ve iPhone için Pomodoro zamanlayıcısı`,
-    lastUpdated: 'Son güncelleme: 4 Aralık 2026',
+    subtitle: `${PULSE_APP_NAME} — Mac, iPhone ve iPad için Pomodoro zamanlayıcısı`,
+    lastUpdated: 'Son güncelleme: 11 Aralık 2026',
     summary: {
       title: 'Özet',
-      body: `Apple veya Google ile giriş yaptığınızda hesabınız odak geçmişinizi, günlük hedeflerinizi ve zamanlayıcı ayarlarınızı Mac ile iPhone arasında senkronize tutar. Yalnızca bunun için ihtiyacı olanı saklarız: e-posta adresiniz, bir hesap tanımlayıcısı ve oluşturduğunuz odak verileri. Hesap veya odak verilerinizi asla satmayız. iOS 1.17’den itibaren ana uygulamayı kullanmak için iPhone’da Pomodoro Pro gerekir; Apple App Store ödemelerini işler ve RevenueCat, Pro’nun nerede giriş yaparsanız çalışması için satın alma ve hak durumunu hesabınıza bağlı tutar. Focus Protection’ın uygulama seçimleri iPhone’unuzdan asla ayrılmaz. Verilerinizi istediğiniz zaman Ayarlar’dan veya iPhone ödeme duvarındaki hesap menüsünden dışa aktarabilir ya da hesabınızı silebilirsiniz. Ayrı olarak uygulama, TelemetryDeck üzerinden gizliliği koruyan ürün analitiği gönderebilir. iOS 1.17’den itibaren iPhone uygulaması, aşağıda Reklam ölçümü bölümünde açıklandığı gibi kendi reklamlarımızın yükleme ve aboneliklere yol açıp açmadığını da ölçebilir. Mac uygulaması bu reklam ölçüm kitlerini içermez.`,
+      body: `Apple veya Google ile giriş yaptığınızda hesabınız odak geçmişinizi, günlük hedeflerinizi ve zamanlayıcı ayarlarınızı Mac ile iPhone arasında senkronize tutar. Yalnızca bunun için ihtiyacı olanı saklarız: e-posta adresiniz, bir hesap tanımlayıcısı ve oluşturduğunuz odak verileri. Hesap veya odak verilerinizi asla satmayız. iOS 1.17’den itibaren ana uygulamayı kullanmak için iPhone’da Pomodoro Pro gerekir; Apple App Store ödemelerini işler ve RevenueCat, Pro’nun nerede giriş yaparsanız çalışması için satın alma ve hak durumunu hesabınıza bağlı tutar. Focus Protection’ın uygulama seçimleri iPhone’unuzdan asla ayrılmaz. Verilerinizi istediğiniz zaman Ayarlar’dan veya iPhone ödeme duvarındaki hesap menüsünden dışa aktarabilir ya da hesabınızı silebilirsiniz. Ayrı olarak uygulama, TelemetryDeck üzerinden gizliliği koruyan ürün analitiği gönderebilir. iOS 1.17’den itibaren iPhone uygulaması, aşağıda Reklam ölçümü bölümünde açıklandığı gibi kendi reklamlarımızın yükleme ve aboneliklere yol açıp açmadığını da ölçebilir. Mac uygulaması bu reklam ölçüm kitlerini içermez. iOS 1.21’den itibaren çalışan bir zamanlayıcı, aşağıda Paylaşılan zamanlayıcı bölümünde açıklandığı gibi Apple tarafından iletilen anlık iletiler kullanılarak giriş yapılmış iPhone ve iPad’iniz arasında canlı olarak da paylaşılabilir.`,
     },
     localData: {
       title: 'Cihazınızda saklanan veriler',
@@ -438,8 +438,9 @@ export const trMessages: PulseMessages = {
       intro: 'Giriş yaparsanız şunları işleriz:',
       items: [
         'İletişim bilgisi: Sign in with Apple (Hide My Email ile özel yönlendirme adresi olabilir) veya Google tarafından paylaşılan e-posta adresi. Adınızı istemeyiz.',
-        'Tanımlayıcılar: girişte oluşturulan bir hesap kimliği ve her kurulum için rastgele bir kimlik; yalnızca senkronizasyon ve hangi cihazın değişiklik yaptığını belirlemek için kullanılır.',
+        'Tanımlayıcılar: girişte oluşturulan bir hesap kimliği ve her kurulum için rastgele bir kimlik; yalnızca senkronizasyon, hangi cihazın değişiklik yaptığını belirlemek ve (iPhone ve iPad’de) paylaşılan zamanlayıcı güncellemelerini doğru cihaza iletmek için kullanılır.',
         'Odak verileri: tamamlanan ve silinen odak ve mola seansları (zamanlar, süreler, yerel gün ve saat dilimi, seçtiğiniz etiket ve varsa seans notları), oluşturduğunuz etiketler (ad ve renk), günlük hedef hedefleri, en iyi seriniz ve senkronize ayarlar (seans süreleri, günlük hedef, ses, animasyonlar, tamamlanma sesi, kutlama hayvanı).',
+        'Paylaşılan zamanlayıcı (iPhone ve iPad, iOS 1.21’den itibaren): hesabınızda o anda çalışan seansın durumu (aşaması, başlangıç zamanı, planlanan veya geçen süre, seçilen etiketin kimliği ve onu en son hangi cihazın değiştirdiği); her yeni seansın üzerine yazdığı tek bir kayıt olarak tutulur. Zamanlayıcıyı ve Live Activity’sini diğer iPhone veya iPad’inizde güncel tutmak için her cihaz için Apple’ın arka plan güncellemeleri ve Live Activities için verdiği anlık ileti belirteçlerini, uygulamanın paket tanımlayıcısını ve derleme ortamını, uygulama dilini ve teknik teslim sonuçlarını (zaman, durum ve Apple’ın ileti kimliği) da saklarız. Mac uygulaması paylaşılan zamanlayıcıya katılmaz.',
       ],
       closing:
         'Bu veriler yalnızca senkronizasyon, geçmiş ve hesap özelliklerini sağlamak için kullanılır. Hesabınıza bağlıdır, reklam takibi için kullanılmaz ve bu amaçlar için aşağıdaki işleyiciler dışında üçüncü taraflarla paylaşılmaz.',
@@ -457,7 +458,7 @@ export const trMessages: PulseMessages = {
       bodyAfterProviders:
         'tarafından, seçtiğiniz seçeneğe göre yönetilir. iPhone’daki Pomodoro Pro satın alımları ve hakları',
       bodyAfterRevenueCat:
-        'ile yönetilir (aşağıda Satın alımlar’a bakın). iPhone’da kullanılan reklam ölçüm işleyicileri Reklam ölçümü altında açıklanır. Veriler aktarım sırasında şifrelenir ve erişim, her hesabın yalnızca kendi verilerini okuyabileceği şekilde kısıtlanır.',
+        'ile yönetilir (aşağıda Satın alımlar’a bakın). iPhone ve iPad için paylaşılan zamanlayıcı güncellemeleri Supabase sunucularımızdan Apple Push Notification service aracılığıyla gönderilir. iPhone’da kullanılan reklam ölçüm işleyicileri Reklam ölçümü altında açıklanır. Veriler aktarım sırasında şifrelenir ve erişim, her hesabın yalnızca kendi verilerini okuyabileceği şekilde kısıtlanır.',
     },
     purchases: {
       title: 'Satın alımlar ve abonelikler (iPhone)',
@@ -474,16 +475,17 @@ export const trMessages: PulseMessages = {
       title: 'Saklama, yedekler ve silme',
       items: [
         'Senkronize verileriniz hesabınız var olduğu sürece tutulur.',
+        'Paylaşılan zamanlayıcı anlık ileti belirteçleri, o cihazda çıkış yaptığınızda, Apple bunların artık geçerli olmadığını bildirdiğinde veya 60 gün boyunca yenilenmediğinde kaldırılır. Paylaşılan zamanlayıcı kaydı hesabınız var olduğu sürece tutulur ve yalnızca en son seansı içerir.',
         'Hesabı sil, hesabınızı ve tüm senkronize verileri canlı veritabanımızdan kalıcı olarak siler, saklanmışsa uygulamanın Sign in with Apple yetkisini iptal eder, hesabınıza bağlı satın alma kaydını silmesi için RevenueCat’ten ister ve o hesabın verilerini sildiğiniz cihazdan kaldırır. iOS 1.17’de Hesabı Sil’e Ayarlar → Hesap’tan veya aktif abonelik olmasa bile ödeme duvarındaki hesap menüsünden ulaşabilirsiniz. Diğer cihazlarınızdaki yerel kopyalar artık senkronize olamaz ve o cihazlarda uygulamayı silene veya giriş ekranı sunduğunda kaldırana kadar orada kalır.',
         'Veritabanı sağlayıcımız 7 gün boyunca günlük yedek tutar. Silinen veriler bu yedeklerde süreleri dolana kadar kalabilir; yedekler yalnızca felaket kurtarma için kullanılır. Aynı amaçla en fazla 90 gün şifreli haftalık yedek de tutabiliriz.',
         'Hesabınızı silmek App Store aboneliğini iptal etmez; Apple Hesabı ayarlarınızdan yönetin veya iptal edin. Apple kendi App Store işlem kaydını tutar.',
-        'Çıkış yapmak hiçbir şeyi silmez. Henüz senkronize edilmemiş değişiklikler, aynı hesap yeniden giriş yapana kadar cihazda kalır.',
+        'Çıkış yapmak senkronize verilerinizi silmez; yalnızca o cihazın paylaşılan zamanlayıcı anlık ileti belirteçlerini kaldırır. Henüz senkronize edilmemiş değişiklikler, aynı hesap yeniden giriş yapana kadar cihazda kalır.',
         'Ürün analitiği kayıtları TelemetryDeck tarafından kendi saklama uygulamalarına göre işlenir ve odak geçmişinizi geri yüklemek için kullanılmaz. Reklam ölçüm ortakları olay verilerini kendi politikalarına göre saklar.',
       ],
     },
     export: {
       title: 'Dışa aktarma',
-      body: 'Ayarlar → Hesap → Verilerimi dışa aktar, seanslarınız, günlük hedef hedefleriniz, senkronize ayarlarınız ve hesap profilinizle bir JSON dosyası kaydeder. Henüz bir hesaba taşınmamış veriler giriş ekranından da dışa aktarılabilir.',
+      body: 'Ayarlar → Hesap → Verilerimi dışa aktar, seanslarınız, günlük hedef hedefleriniz, senkronize ayarlarınız ve hesap profilinizle bir JSON dosyası kaydeder. Henüz bir hesaba taşınmamış veriler giriş ekranından da dışa aktarılabilir. Geçici paylaşılan zamanlayıcı kaydı ve anlık ileti belirteçleri dahil edilmez.',
     },
     analytics: {
       title: 'Ürün analitiği',
@@ -535,8 +537,8 @@ export const trMessages: PulseMessages = {
       body: 'Mac’te Ayarlar’da Oturum Açıldığında Başlat’ı etkinleştirirseniz uygulama, oturum açma öğesi olarak kaydolmak için macOS sistem API’lerini kullanır. Bu tercih sizin kontrolünüzdedir ve istediğiniz zaman kapatılabilir.',
     },
     notifications: {
-      title: 'Bildirimler ve Live Activities (iPhone)',
-      body: 'iPhone’da isteğe bağlı yerel bildirimler ve Live Activities, bir seans bittiğinde görmenize veya aktif bir seansı Kilit Ekranı’nda ve Dynamic Island’da görünür tutmanıza yardımcı olur. iOS 1.17’den itibaren uygulama, uygun bir ücretsiz deneme bitmeden önce yerel bir hatırlatıcı da zamanlayabilir. İzin, ilgili özellikleri etkinleştirmeyi seçtiğinizde istenir. Bildirim ve Live Activity içeriği cihazınızda kalır ve sunucularımıza gönderilmez. Bu hatırlatıcılar yerel bildirimlerdir; sunucularımızdan anlık iletiler değildir.',
+      title: 'Bildirimler ve Live Activities (iPhone ve iPad)',
+      body: 'iPhone ve iPad’de isteğe bağlı yerel bildirimler ve Live Activities, bir seans bittiğinde görmenize veya aktif bir seansı Kilit Ekranı’nda ve Dynamic Island’da görünür tutmanıza yardımcı olur. iOS 1.17’den itibaren uygulama, uygun bir ücretsiz deneme bitmeden önce yerel bir hatırlatıcı da zamanlayabilir; seans bitiş uyarıları ve deneme hatırlatıcıları yerel bildirimlerdir, sunucularımızdan anlık iletiler değildir. İzin, ilgili özellikleri etkinleştirmeyi seçtiğinizde istenir. iOS 1.21’den itibaren birden fazla iPhone veya iPad’de giriş yaptığınızda, bir cihazda başlatılan, duraklatılan veya durdurulan bir seansın diğerlerine yansıması için sunucularımız Apple Push Notification service aracılığıyla sessiz arka plan anlık iletileri ve Live Activity güncellemeleri gönderir. Bu anlık iletiler yalnızca zamanlayıcı bilgilerini (aşama, başlangıç ve bitiş zamanları, duraklatılan süre ve bugünün seans sayısı ile odak süresi) içerir; e-postanızı, etiket adlarınızı veya seans notlarınızı içermez. Teslim Apple tarafından yapılır ve garanti edilmez. Uygulamanın Live Activities özelliğini iOS Ayarlar’ından kapatabilirsiniz.',
     },
     whatWeDoNotDo: {
       title: 'Yapmadıklarımız',
