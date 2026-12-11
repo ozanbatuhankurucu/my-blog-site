@@ -421,11 +421,11 @@ export const deMessages: PulseMessages = {
     metaTitle: `${PULSE_APP_NAME} Datenschutzrichtlinie`,
     metaDescription: `Datenschutzrichtlinie für ${PULSE_APP_NAME}, einschließlich Anmeldung mit Apple und Google, Cloud-Sync, dem iOS-1.17-Pomodoro-Pro-Abonnement über RevenueCat, Focus Protection, TelemetryDeck-Analysen, iPhone-Werbemessung, Kontolöschung und Datenschutzrechten.`,
     title: 'Datenschutzrichtlinie',
-    subtitle: `${PULSE_APP_NAME} — Pomodoro-Timer für Mac und iPhone`,
-    lastUpdated: 'Zuletzt aktualisiert: 4. Dezember 2026',
+    subtitle: `${PULSE_APP_NAME} — Pomodoro-Timer für Mac, iPhone und iPad`,
+    lastUpdated: 'Zuletzt aktualisiert: 11. Dezember 2026',
     summary: {
       title: 'Zusammenfassung',
-      body: `Wenn Sie sich mit Apple oder Google anmelden, hält Ihr Konto Ihren Fokusverlauf, Tagesziele und Timer-Einstellungen zwischen Mac und iPhone synchron. Wir speichern nur, was die App dafür braucht: Ihre E-Mail-Adresse, eine Konto-ID und die von Ihnen erstellten Fokusdaten. Wir verkaufen Ihre Konto- oder Fokusdaten nie. Ab iOS 1.17 ist Pomodoro Pro auf dem iPhone erforderlich, um die Haupt-App zu nutzen; Apple verarbeitet App-Store-Zahlungen, und RevenueCat hält Kauf- und Berechtigungsstatus mit Ihrem Konto verknüpft, damit Pro überall funktioniert, wo Sie sich anmelden. Die App-Auswahl von Focus Protection verlässt Ihr iPhone nie. Sie können Ihre Daten jederzeit aus den Einstellungen oder dem Kontomenü auf der iPhone-Paywall exportieren oder Ihr Konto löschen. Separat kann die App datenschutzschonende Produktanalysen über TelemetryDeck senden. Ab iOS 1.17 kann die iPhone-App auch messen, ob unsere eigenen Anzeigen zu Installationen und Abonnements führen, wie unter Werbemessung beschrieben. Die Mac-App enthält diese Werbemessungs-Kits nicht.`,
+      body: `Wenn Sie sich mit Apple oder Google anmelden, hält Ihr Konto Ihren Fokusverlauf, Tagesziele und Timer-Einstellungen zwischen Mac und iPhone synchron. Wir speichern nur, was die App dafür braucht: Ihre E-Mail-Adresse, eine Konto-ID und die von Ihnen erstellten Fokusdaten. Wir verkaufen Ihre Konto- oder Fokusdaten nie. Ab iOS 1.17 ist Pomodoro Pro auf dem iPhone erforderlich, um die Haupt-App zu nutzen; Apple verarbeitet App-Store-Zahlungen, und RevenueCat hält Kauf- und Berechtigungsstatus mit Ihrem Konto verknüpft, damit Pro überall funktioniert, wo Sie sich anmelden. Die App-Auswahl von Focus Protection verlässt Ihr iPhone nie. Sie können Ihre Daten jederzeit aus den Einstellungen oder dem Kontomenü auf der iPhone-Paywall exportieren oder Ihr Konto löschen. Separat kann die App datenschutzschonende Produktanalysen über TelemetryDeck senden. Ab iOS 1.17 kann die iPhone-App auch messen, ob unsere eigenen Anzeigen zu Installationen und Abonnements führen, wie unter Werbemessung beschrieben. Die Mac-App enthält diese Werbemessungs-Kits nicht. Ab iOS 1.21 kann ein laufender Timer außerdem live zwischen Ihrem angemeldeten iPhone und iPad geteilt werden, mithilfe von Push-Nachrichten, die Apple zustellt, wie unter Geteilter Timer beschrieben.`,
     },
     localData: {
       title: 'Auf Ihrem Gerät gespeicherte Daten',
@@ -438,8 +438,9 @@ export const deMessages: PulseMessages = {
       intro: 'Wenn Sie sich anmelden, verarbeiten wir:',
       items: [
         'Kontaktinfo: die von Sign in with Apple (ggf. private Relay-Adresse über Hide My Email) oder Google geteilte E-Mail-Adresse. Wir fragen nicht nach Ihrem Namen.',
-        'Kennungen: eine bei der Anmeldung erstellte Konto-ID und eine zufällige ID pro Installation, nur zum Synchronisieren und zur Identifikation, welches Gerät eine Änderung vorgenommen hat.',
+        'Kennungen: eine bei der Anmeldung erstellte Konto-ID und eine zufällige ID pro Installation, nur zum Synchronisieren, zur Identifikation, welches Gerät eine Änderung vorgenommen hat, und (auf iPhone und iPad) zur Zustellung von Updates des geteilten Timers an das richtige Gerät.',
         'Fokusdaten: abgeschlossene und gelöschte Fokus- und Pausensitzungen (Zeiten, Dauern, lokaler Tag und Zeitzone, gewählter Tag und etwaige Sitzungsnotizen), von Ihnen erstellte Tags (Name und Farbe), Tageszielwerte, Ihre beste Serie und die synchronisierten Einstellungen (Sitzungsdauern, Tagesziel, Sound, Animationen, Abschlussklang, Feiertier).',
+        'Geteilter Timer (iPhone und iPad, ab iOS 1.21): der Status der aktuell in Ihrem Konto laufenden Sitzung (Phase, Startzeit, geplante oder verstrichene Zeit, die ID des gewählten Tags und welches Gerät sie zuletzt geändert hat), gespeichert als einzelner Datensatz, den jede neue Sitzung überschreibt. Um den Timer und seine Live Activity auf Ihrem anderen iPhone oder iPad aktuell zu halten, speichern wir außerdem pro Gerät die von Apple ausgegebenen Push-Token für Hintergrund-Updates und Live Activities, die Bundle-ID und Build-Umgebung der App, die App-Sprache sowie technische Zustellergebnisse (Zeit, Status und Apples Nachrichten-ID). Die Mac-App nimmt nicht am geteilten Timer teil.',
       ],
       closing:
         'Diese Daten werden nur zur Bereitstellung von Sync, Verlauf und Kontofunktionen verwendet. Sie sind mit Ihrem Konto verknüpft, werden nicht für Werbe-Tracking genutzt und nicht an Dritte weitergegeben außer den unten genannten Auftragsverarbeitern für diese Zwecke.',
@@ -457,7 +458,7 @@ export const deMessages: PulseMessages = {
       bodyAfterProviders:
         'übernommen, je nach gewählter Option. Pomodoro-Pro-Käufe und -Berechtigungen auf dem iPhone werden mit',
       bodyAfterRevenueCat:
-        'verwaltet (siehe Käufe unten). Auf dem iPhone genutzte Werbemessungs-Auftragsverarbeiter werden unter Werbemessung beschrieben. Daten werden bei der Übertragung verschlüsselt, und der Zugriff ist so eingeschränkt, dass jedes Konto nur seine eigenen Daten lesen kann.',
+        'verwaltet (siehe Käufe unten). Updates des geteilten Timers für iPhone und iPad werden von unseren Supabase-Servern über den Apple Push Notification service gesendet. Auf dem iPhone genutzte Werbemessungs-Auftragsverarbeiter werden unter Werbemessung beschrieben. Daten werden bei der Übertragung verschlüsselt, und der Zugriff ist so eingeschränkt, dass jedes Konto nur seine eigenen Daten lesen kann.',
     },
     purchases: {
       title: 'Käufe und Abonnements (iPhone)',
@@ -474,16 +475,17 @@ export const deMessages: PulseMessages = {
       title: 'Aufbewahrung, Backups und Löschung',
       items: [
         'Ihre synchronisierten Daten werden so lange aufbewahrt, wie Ihr Konto existiert.',
+        'Push-Token des geteilten Timers werden entfernt, wenn Sie sich auf diesem Gerät abmelden, wenn Apple sie als nicht mehr gültig meldet oder nach 60 Tagen ohne Aktualisierung. Der Datensatz des geteilten Timers wird aufbewahrt, solange Ihr Konto existiert, und enthält nur die neueste Sitzung.',
         'Konto löschen löscht Ihr Konto und alle synchronisierten Daten dauerhaft aus unserer Live-Datenbank, widerruft die Sign-in-with-Apple-Autorisierung der App wenn gespeichert, bittet RevenueCat, den mit Ihrem Konto verknüpften Kaufdatensatz zu löschen, und entfernt die Daten dieses Kontos vom Gerät, auf dem Sie löschen. Unter iOS 1.17 erreichen Sie Konto löschen über Einstellungen → Konto oder über das Kontomenü auf der Paywall auch ohne aktives Abonnement. Lokale Kopien auf Ihren anderen Geräten können nicht mehr synchronisieren und bleiben dort, bis Sie die App auf diesen Geräten löschen oder sie vom Anmeldebildschirm entfernen, wenn er das anbietet.',
         'Unser Datenbankanbieter speichert tägliche Backups für 7 Tage. Gelöschte Daten können in diesen Backups verbleiben, bis sie ablaufen; Backups dienen nur der Notfallwiederherstellung. Wir können auch ein verschlüsseltes wöchentliches Backup bis zu 90 Tage für denselben Zweck behalten.',
         'Das Löschen Ihres Kontos kündigt kein App-Store-Abonnement; verwalten oder kündigen Sie es in Ihren Apple-Account-Einstellungen. Apple behält eigene Aufzeichnungen Ihrer App-Store-Transaktionen.',
-        'Abmelden löscht nichts. Noch nicht synchronisierte Änderungen bleiben auf dem Gerät, bis dasselbe Konto sich wieder anmeldet.',
+        'Abmelden löscht Ihre synchronisierten Daten nicht; es entfernt nur die Push-Token des geteilten Timers auf diesem Gerät. Noch nicht synchronisierte Änderungen bleiben auf dem Gerät, bis dasselbe Konto sich wieder anmeldet.',
         'Produktanalyse-Datensätze werden von TelemetryDeck nach dessen Aufbewahrungspraktiken behandelt und nicht zur Wiederherstellung Ihres Fokusverlaufs verwendet. Werbemessungspartner behalten Ereignisdaten nach ihren eigenen Richtlinien.',
       ],
     },
     export: {
       title: 'Export',
-      body: 'Einstellungen → Konto → Meine Daten exportieren speichert eine JSON-Datei mit Ihren Sitzungen, Tageszielwerten, synchronisierten Einstellungen und Kontoprofil. Daten, die noch nicht in ein Konto verschoben wurden, können auch vom Anmeldebildschirm exportiert werden.',
+      body: 'Einstellungen → Konto → Meine Daten exportieren speichert eine JSON-Datei mit Ihren Sitzungen, Tageszielwerten, synchronisierten Einstellungen und Kontoprofil. Daten, die noch nicht in ein Konto verschoben wurden, können auch vom Anmeldebildschirm exportiert werden. Der temporäre Datensatz des geteilten Timers und die Push-Token sind nicht enthalten.',
     },
     analytics: {
       title: 'Produktanalysen',
@@ -535,8 +537,8 @@ export const deMessages: PulseMessages = {
       body: 'Wenn Sie Bei Anmeldung starten in den Mac-Einstellungen aktivieren, nutzt die App macOS-System-APIs, um sich als Anmeldeobjekt zu registrieren. Diese Einstellung steuern Sie und können sie jederzeit deaktivieren.',
     },
     notifications: {
-      title: 'Benachrichtigungen und Live Activities (iPhone)',
-      body: 'Auf dem iPhone helfen optionale lokale Benachrichtigungen und Live Activities, das Sitzungsende zu sehen oder eine aktive Sitzung auf Sperrbildschirm und Dynamic Island sichtbar zu halten. Ab iOS 1.17 kann die App auch eine lokale Erinnerung vor Ende einer berechtigten kostenlosen Testphase planen. Die Berechtigung wird angefordert, wenn Sie verwandte Funktionen aktivieren. Inhalt von Benachrichtigungen und Live Activities bleibt auf Ihrem Gerät und wird nicht an unsere Server gesendet. Diese Erinnerungen sind lokale Benachrichtigungen, keine Push-Nachrichten von unseren Servern.',
+      title: 'Benachrichtigungen und Live Activities (iPhone und iPad)',
+      body: 'Auf iPhone und iPad helfen optionale lokale Benachrichtigungen und Live Activities, das Sitzungsende zu sehen oder eine aktive Sitzung auf Sperrbildschirm und Dynamic Island sichtbar zu halten. Ab iOS 1.17 kann die App auch eine lokale Erinnerung vor Ende einer berechtigten kostenlosen Testphase planen; Hinweise zum Sitzungsende und Testphasen-Erinnerungen sind lokale Benachrichtigungen, keine Push-Nachrichten von unseren Servern. Die Berechtigung wird angefordert, wenn Sie verwandte Funktionen aktivieren. Ab iOS 1.21 senden unsere Server, wenn Sie auf mehr als einem iPhone oder iPad angemeldet sind, stille Hintergrund-Pushes und Live-Activity-Updates über den Apple Push Notification service, damit eine auf einem Gerät gestartete, pausierte oder gestoppte Sitzung auf den anderen übernommen wird. Diese Pushes enthalten nur Timer-Informationen (Phase, Start- und Endzeit, pausierte Zeit sowie die heutige Sitzungsanzahl und Fokuszeit), nicht Ihre E-Mail, Tagnamen oder Sitzungsnotizen. Die Zustellung erfolgt durch Apple und ist nicht garantiert. Sie können Live Activities für die App in den iOS-Einstellungen ausschalten.',
     },
     whatWeDoNotDo: {
       title: 'Was wir nicht tun',
