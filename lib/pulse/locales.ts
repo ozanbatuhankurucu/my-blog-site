@@ -1,11 +1,25 @@
 import { PULSE_APP_PATH, SITE_URL } from '../constants'
 
 /**
- * App Store / iOS localizations for Pomodoro: Work & Study Timer (iOS 1.13).
- * Source of truth: PulseIOS CFBundleLocalizations + Localizable.xcstrings (7 languages).
+ * App Store / iOS localizations for Pomodoro: Work & Study Timer (iOS 1.25).
+ * Source of truth: PulseIOS CFBundleLocalizations + Localizable.xcstrings (13 languages).
  * English is unprefixed; other locales use /{locale}/pomodoro-work-study-timer/...
  */
-export const PULSE_LOCALES = ['en', 'tr', 'de', 'ja', 'ko', 'zh-Hans', 'zh-Hant'] as const
+export const PULSE_LOCALES = [
+  'en',
+  'tr',
+  'de',
+  'ja',
+  'ko',
+  'zh-Hans',
+  'zh-Hant',
+  'es',
+  'pt-PT',
+  'it',
+  'pl',
+  'th',
+  'vi',
+] as const
 
 export type PulseLocale = (typeof PULSE_LOCALES)[number]
 
@@ -85,6 +99,54 @@ export const PULSE_LOCALE_CONFIG: Record<PulseLocale, PulseLocaleConfig> = {
     shortName: '繁中',
     dir: 'ltr',
   },
+  es: {
+    pathPrefix: '/es',
+    languageTag: 'es',
+    openGraphLocale: 'es_ES',
+    nativeName: 'Español',
+    shortName: 'ES',
+    dir: 'ltr',
+  },
+  'pt-PT': {
+    pathPrefix: '/pt-PT',
+    languageTag: 'pt-PT',
+    openGraphLocale: 'pt_PT',
+    nativeName: 'Português (Portugal)',
+    shortName: 'PT',
+    dir: 'ltr',
+  },
+  it: {
+    pathPrefix: '/it',
+    languageTag: 'it-IT',
+    openGraphLocale: 'it_IT',
+    nativeName: 'Italiano',
+    shortName: 'IT',
+    dir: 'ltr',
+  },
+  pl: {
+    pathPrefix: '/pl',
+    languageTag: 'pl-PL',
+    openGraphLocale: 'pl_PL',
+    nativeName: 'Polski',
+    shortName: 'PL',
+    dir: 'ltr',
+  },
+  th: {
+    pathPrefix: '/th',
+    languageTag: 'th-TH',
+    openGraphLocale: 'th_TH',
+    nativeName: 'ไทย',
+    shortName: 'TH',
+    dir: 'ltr',
+  },
+  vi: {
+    pathPrefix: '/vi',
+    languageTag: 'vi-VN',
+    openGraphLocale: 'vi_VN',
+    nativeName: 'Tiếng Việt',
+    shortName: 'VI',
+    dir: 'ltr',
+  },
 }
 
 /** Locales that have dedicated screenshot assets under /images/pulse-pomodoro/{locale}. */
@@ -105,6 +167,12 @@ export const PULSE_LANGUAGE_SELECTOR_LABELS: Record<PulseLocale, string> = {
   ko: '페이지 언어',
   'zh-Hans': '页面语言',
   'zh-Hant': '頁面語言',
+  es: 'Idioma de la página',
+  'pt-PT': 'Idioma da página',
+  it: 'Lingua della pagina',
+  pl: 'Język strony',
+  th: 'ภาษาของหน้า',
+  vi: 'Ngôn ngữ trang',
 }
 
 /**
@@ -117,23 +185,18 @@ export const PULSE_RETIRED_LOCALES = [
   'ca',
   'cs',
   'da',
-  'es',
   'fr',
   'hr',
-  'it',
   'lt',
   'hu',
   'nl',
   'nb',
-  'pl',
   'pt-BR',
-  'pt-PT',
   'ro',
   'sk',
   'sl',
   'fi',
   'sv',
-  'vi',
   'el',
   'bg',
   'kk',
@@ -152,7 +215,6 @@ export const PULSE_RETIRED_LOCALES = [
   'te',
   'kn',
   'ml',
-  'th',
 ] as const
 
 export type PulseRetiredLocale = (typeof PULSE_RETIRED_LOCALES)[number]
@@ -206,6 +268,31 @@ export function normalizePulseLocale(value: string | null | undefined): PulseLoc
 
   if (lower.startsWith('ko')) {
     return 'ko'
+  }
+
+  if (lower.startsWith('es')) {
+    return 'es'
+  }
+
+  // Mirrors iOS language matching, which serves the pt-PT localization to every Portuguese variant.
+  if (lower === 'pt' || lower.startsWith('pt-')) {
+    return 'pt-PT'
+  }
+
+  if (lower.startsWith('it')) {
+    return 'it'
+  }
+
+  if (lower.startsWith('pl')) {
+    return 'pl'
+  }
+
+  if (lower.startsWith('th')) {
+    return 'th'
+  }
+
+  if (lower.startsWith('vi')) {
+    return 'vi'
   }
 
   return null

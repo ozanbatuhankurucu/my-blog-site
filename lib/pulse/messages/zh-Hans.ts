@@ -25,7 +25,7 @@ export const zhHansMessages: PulseMessages = {
       platformLabel: '平台',
       platformValue: 'iPhone 与 Mac',
       languagesLabel: '语言',
-      languagesValue: '7 种语言',
+      languagesValue: '13 种语言',
       dataLabel: '同步',
       dataValue: '离线优先',
       builtWithLabel: '技术栈',
@@ -36,7 +36,7 @@ export const zhHansMessages: PulseMessages = {
       title: '需要时在身旁，不需要时就退场。',
       description: `在 Mac 上从菜单栏打开 ${PULSE_APP_NAME}，选择一次会话，然后关闭弹出窗口。在 iPhone 上从主屏幕开始专注，并在支持的设备上通过 Live Activities 继续。你工作的同时，计时器也在运行。`,
       caption:
-        '专注与休息计时器、Daily Focus Goals、Focus History、连续记录、7 种语言本地化，以及可选的完成提醒。',
+        '专注与休息计时器、Daily Focus Goals、Focus History、连续记录、13 种语言本地化，以及可选的完成提醒。',
     },
     rhythm: {
       eyebrow: '由你掌控的节奏',
@@ -64,7 +64,7 @@ export const zhHansMessages: PulseMessages = {
         title: '自定义',
         badge: '你的规则',
         description:
-          '灵活时长、Daily Focus Goals、完成音效与动画、7 种界面语言，以及外观偏好。',
+          '灵活时长、Daily Focus Goals、完成音效与动画、13 种界面语言，以及外观偏好。',
         imageFile: 'settings.png',
         alt: `${PULSE_APP_NAME} 关于时长、完成提醒、语言和目标的设置`,
       },
@@ -83,7 +83,7 @@ export const zhHansMessages: PulseMessages = {
       description: `可从六种平静完成音效和六种动物庆祝动画中选择，也可全部关闭。当专注、短休息或长休息会话结束时，${PULSE_APP_NAME} 会显示相应消息。`,
       items: [
         '针对会话的完成标题与副标题',
-        '支持 7 种语言的界面，默认跟随系统语言',
+        '支持 13 种语言的界面，默认跟随系统语言',
         '每台设备上的语言与外观偏好',
         'iPhone 上可选的通知与 Live Activities',
       ],
@@ -114,7 +114,7 @@ export const zhHansMessages: PulseMessages = {
         {
           title: '说你的语言',
           description:
-            '完整界面支持英语、土耳其语、德语、日语、韩语、简体中文与繁体中文，默认跟随系统语言，也可在设置中手动覆盖。',
+            '完整界面支持英语、土耳其语、德语、日语、韩语、简体中文、繁体中文、西班牙语、葡萄牙语（葡萄牙）、意大利语、波兰语、泰语与越南语，默认跟随系统语言，也可在设置中手动覆盖。',
         },
       ],
     },
@@ -173,7 +173,7 @@ export const zhHansMessages: PulseMessages = {
         {
           question: '如何更改语言与外观？',
           answer:
-            '在设置中选择语言（系统或受支持语言）与外观（系统、浅色或深色）。这些偏好保留在每台设备上，不会同步。受支持语言为英语、土耳其语、德语、日语、韩语、简体中文与繁体中文。',
+            '在设置中选择语言（系统或受支持语言）与外观（系统、浅色或深色）。这些偏好保留在每台设备上，不会同步。受支持语言为英语、土耳其语、德语、日语、韩语、简体中文、繁体中文、西班牙语、葡萄牙语（葡萄牙）、意大利语、波兰语、泰语与越南语。',
         },
       ],
     },
@@ -393,7 +393,7 @@ export const zhHansMessages: PulseMessages = {
         {
           question: '删除账户会影响什么？',
           answer:
-            '该账户的已同步云数据会被移除；若已存储，Sign in with Apple 授权会被撤销；会请求购买提供方删除与账户关联的购买记录；并在你执行删除的设备上移除该账户数据。其他设备上的本地副本无法再同步；如需可在那些设备上移除应用或清除。提供方备份可能在有限恢复窗口内保留已删数据。Apple 保留其自有的 App Store 交易记录。删除 Pomodoro 账户不会取消 App Store 订阅。',
+            '该账户的已同步云数据会被移除；若已存储，Sign in with Apple 授权会被撤销；会请求购买提供方删除与账户关联的购买记录（包括与之一同存储的任何 Apple Ads 归因）；并在你执行删除的设备上移除该账户数据。其他设备上的本地副本无法再同步；如需可在那些设备上移除应用或清除。提供方备份可能在有限恢复窗口内保留已删数据。Apple 保留其自有的 App Store 交易记录。删除 Pomodoro 账户不会取消 App Store 订阅。',
         },
         {
           question: '如何导出我的数据？',
@@ -419,13 +419,13 @@ export const zhHansMessages: PulseMessages = {
   },
   privacy: {
     metaTitle: `${PULSE_APP_NAME} 隐私政策`,
-    metaDescription: `${PULSE_APP_NAME} 隐私政策，涵盖 Apple 与 Google 登录、云同步、通过 RevenueCat 提供的 iOS 1.17 Pomodoro Pro 订阅、Focus Protection、TelemetryDeck 分析、iPhone 广告衡量、账户删除与隐私权利。`,
+    metaDescription: `${PULSE_APP_NAME} 隐私政策，涵盖 Apple 与 Google 登录、云同步、通过 RevenueCat 提供的 iOS 1.17 Pomodoro Pro 订阅、Focus Protection、TelemetryDeck 分析、iPhone 广告衡量、通过 RevenueCat 进行的 Apple Ads 归因、账户删除与隐私权利。`,
     title: '隐私政策',
     subtitle: `${PULSE_APP_NAME} — 适用于 Mac、iPhone 与 iPad 的 Pomodoro 计时器`,
-    lastUpdated: '最后更新：2026 年 12 月 11 日',
+    lastUpdated: '最后更新：2026 年 12 月 27 日',
     summary: {
       title: '摘要',
-      body: `当你使用 Apple 或 Google 登录时，账户会在 Mac 与 iPhone 之间同步专注历史、每日目标与计时器设置。我们只存储应用为此所需的内容：你的电子邮件地址、账户标识符，以及你创建的专注数据。我们从不出售你的账户或专注数据。自 iOS 1.17 起，使用主应用需要在 iPhone 上使用 Pomodoro Pro；Apple 处理 App Store 付款，RevenueCat 将购买与权益状态关联到你的账户，以便你在任何登录处都能使用 Pro。Focus Protection 的应用选择永不离开你的 iPhone。你可以随时从设置或 iPhone 付费墙的账户菜单导出数据或删除账户。另外，应用可能通过 TelemetryDeck 发送注重隐私的产品分析。自 iOS 1.17 起，iPhone 应用也可能按下方广告衡量所述，衡量我们自己的广告是否带来安装与订阅。Mac 应用不包含这些广告衡量套件。自 iOS 1.21 起，正在运行的计时器还可通过 Apple 投递的推送消息，在你已登录的 iPhone 与 iPad 之间实时共享，详见下方共享计时器。`,
+      body: `当你使用 Apple 或 Google 登录时，账户会在 Mac 与 iPhone 之间同步专注历史、每日目标与计时器设置。我们只存储应用为此所需的内容：你的电子邮件地址、账户标识符，以及你创建的专注数据。我们从不出售你的账户或专注数据。自 iOS 1.17 起，使用主应用需要在 iPhone 上使用 Pomodoro Pro；Apple 处理 App Store 付款，RevenueCat 将购买与权益状态关联到你的账户，以便你在任何登录处都能使用 Pro。Focus Protection 的应用选择永不离开你的 iPhone。你可以随时从设置或 iPhone 付费墙的账户菜单导出数据或删除账户。另外，应用可能通过 TelemetryDeck 发送注重隐私的产品分析。自 iOS 1.17 起，iPhone 应用也可能按下方广告衡量所述，衡量我们自己的广告是否带来安装与订阅。Mac 应用不包含这些广告衡量套件。自 iOS 1.25 起，你在 iPhone 上登录后，应用还会将 Apple 生成的 Apple Ads 归因令牌连同你的账户 ID 发送给 RevenueCat，以便我们了解某次安装是否来自我们的某个 Apple Ads 广告系列，详见下方 Apple Ads 归因。自 iOS 1.21 起，正在运行的计时器还可通过 Apple 投递的推送消息，在你已登录的 iPhone 与 iPad 之间实时共享，详见下方共享计时器。`,
     },
     localData: {
       title: '存储在设备上的数据',
@@ -456,16 +456,16 @@ export const zhHansMessages: PulseMessages = {
         '（数据库与身份验证），位于欧盟。登录由',
       orWord: '或',
       bodyAfterProviders:
-        '处理，取决于你选择的选项。iPhone 上的 Pomodoro Pro 购买与权益由',
+        '处理，取决于你选择的选项。iPhone 上的 Pomodoro Pro 购买与权益，以及自 iOS 1.25 起的 Apple Ads 归因，由',
       bodyAfterRevenueCat:
-        '管理（见下方购买）。iPhone 与 iPad 的共享计时器更新由我们的 Supabase 服务器通过 Apple Push Notification service 发送。iPhone 上使用的广告衡量处理者在广告衡量中说明。数据在传输中加密，访问受限，使每个账户只能读取自己的数据。',
+        '管理（见下方购买与 Apple Ads 归因）。iPhone 与 iPad 的共享计时器更新由我们的 Supabase 服务器通过 Apple Push Notification service 发送。iPhone 上使用的广告衡量处理者在广告衡量中说明。数据在传输中加密，访问受限，使每个账户只能读取自己的数据。',
     },
     purchases: {
       title: '购买与订阅（iPhone）',
       bodyBeforeRevenueCat:
         '自 iOS 1.17 起，iPhone 上的 Pomodoro Pro 通过 App Store 以月度与年度自动续订订阅销售。符合条件的 Apple 账户可能仅在年度获得简短介绍性免费试用；月度没有试用。Lifetime 与 Limited Annual 不再面向新购买提供，但现有 Lifetime 与 Limited Annual 权益继续解锁 Pro。Apple 的 StoreKit 处理 App Store 付款与试用资格，我们从不接收你的支付卡详情。为验证订阅状态、管理权益、恢复以往购买，并在支持设备间为已登录账户同步符合条件的购买权利，应用会将你的账户 ID 分享给',
       bodyAfterRevenueCat:
-        '，其将购买与权益历史（产品、购买与续订日期、试用或订阅状态以及终身解锁）关联到该 ID。此购买记录用于授予与恢复 Pro 访问。另外，当 iPhone 上广告衡量处于活动状态时，可能按广告衡量所述发送与购买相关的转化事件。登录前不会向 RevenueCat 发送任何内容。',
+        '，其将购买与权益历史（产品、购买与续订日期、试用或订阅状态以及终身解锁）关联到该 ID。此购买记录用于授予与恢复 Pro 访问。另外，当 iPhone 上广告衡量处于活动状态时，可能按广告衡量所述发送与购买相关的转化事件。自 iOS 1.25 起，RevenueCat 还会接收 Apple Ads 归因令牌，并将由此得到的广告系列归因与同一购买记录一同保存，详见 Apple Ads 归因。登录前不会向 RevenueCat 发送任何内容。',
     },
     focusProtection: {
       title: 'Focus Protection（iPhone）',
@@ -476,11 +476,12 @@ export const zhHansMessages: PulseMessages = {
       items: [
         '只要账户存在，就会保留已同步数据。',
         '共享计时器推送令牌会在你于该设备退出登录、Apple 报告其不再有效，或 60 天未刷新后移除。共享计时器记录在账户存在期间保留，且仅包含最新的时段。',
-        '删除账户会永久从我们的实时数据库删除你的账户与所有已同步数据，撤销应用已存储的 Sign in with Apple 授权，请求 RevenueCat 删除与账户关联的购买记录，并从你执行删除的设备上移除该账户数据。在 iOS 1.17 上，即使没有有效订阅，也可从设置 → 账户或付费墙账户菜单进入删除账户。其他设备上的本地副本无法再同步，并会保留到你在那些设备上删除应用，或在登录屏幕提供时移除。',
+        '删除账户会永久从我们的实时数据库删除你的账户与所有已同步数据，撤销应用已存储的 Sign in with Apple 授权，请求 RevenueCat 删除与账户关联的购买记录（包括与之一同存储的任何 Apple Ads 归因），并从你执行删除的设备上移除该账户数据。在 iOS 1.17 上，即使没有有效订阅，也可从设置 → 账户或付费墙账户菜单进入删除账户。其他设备上的本地副本无法再同步，并会保留到你在那些设备上删除应用，或在登录屏幕提供时移除。',
         '我们的数据库提供方保留 7 天的每日备份。已删数据可能在这些备份过期前仍留存；备份仅用于灾难恢复。我们也可能为同一目的保留最多 90 天的加密每周备份。',
         '删除账户不会取消 App Store 订阅；请在 Apple 账户设置中管理或取消。Apple 保留其自有的 App Store 交易记录。',
         '退出登录不会删除你的已同步数据，只会移除该设备的共享计时器推送令牌。尚未同步的更改会保留在设备上，直到同一账户再次登录。',
         '产品分析记录由 TelemetryDeck 按其保留实践处理，不用于恢复你的专注历史。广告衡量合作伙伴按其自身政策保留事件数据。',
+        'Apple Ads 归因（iPhone，自 iOS 1.25 起）由 RevenueCat 与关联到你账户的购买记录一同保存，只要该记录存在就会保留。退出登录不会将其移除。当你删除账户时，我们会请求 RevenueCat 永久删除该记录，包括其中的归因；RevenueCat 以异步方式处理删除请求。归因令牌本身会在 Apple 生成后 24 小时过期。',
       ],
     },
     export: {
@@ -500,7 +501,7 @@ export const zhHansMessages: PulseMessages = {
     advertising: {
       title: '广告衡量（iPhone，自 iOS 1.17 起）',
       intro:
-        '我们在 Google、Instagram 与 TikTok 等平台上为 Pomodoro 投放广告。应用不显示广告。自 iOS 1.17 起，iPhone 应用包含 Google Analytics for Firebase、Meta SDK 与 TikTok Events SDK，以便衡量我们自己的广告是否带来安装、引导完成、付费墙浏览、试用与订阅。这些套件仅关联到 iPhone 应用，不关联到 Mac。',
+        '我们在 Google、Instagram 与 TikTok 等平台上为 Pomodoro 投放广告。应用不显示广告。自 iOS 1.17 起，iPhone 应用包含 Google Analytics for Firebase、Meta SDK 与 TikTok Events SDK，以便衡量我们自己的广告是否带来安装、引导完成、付费墙浏览、试用与订阅。这些套件仅关联到 iPhone 应用，不关联到 Mac。在 iOS 1.25 中加入的、通过 RevenueCat 进行的 Apple Ads 归因以不同方式运作，并在下方单独章节中说明。',
       items: [
         {
           label: '对所有人（不跟踪）：',
@@ -508,7 +509,7 @@ export const zhHansMessages: PulseMessages = {
         },
         {
           label: '仅当你允许跟踪时：',
-          body: '在完成首次专注或 Stopwatch 时段后，应用会请求 App Tracking Transparency。在 iOS 17 至 iOS 25 上，会直接显示 ATT 提示。在 iOS 26 或更高版本上，会先显示 Apple 的 Declared Age Range 表单，并且仅当你分享你已满 18 岁时，才会随后显示 ATT 提示。若你允许跟踪，下方应用内时刻也可能发送给 Meta、TikTok 与 Google。允许跟踪时使用的数据包括 Device ID（IDFA）、Product Interaction、Coarse Location 与 Purchase History，以及应用范围设备标识符（例如 identifier for vendor）和基本设备信息（例如型号、操作系统版本、语言、时区与 IP 地址），以便这些合作伙伴将其匹配到与我们广告的互动。此版本未新增数据类型。你可稍后在 iOS 设置 → 隐私与安全性 → 跟踪中更改选择。无论你如何选择，应用的所有功能都同样可用。我们的 Firebase 配置中广告个性化始终关闭。',
+          body: '在完成首次专注或 Stopwatch 时段后，应用会请求 App Tracking Transparency。在 iOS 17 至 iOS 25 上，会直接显示 ATT 提示。在 iOS 26 或更高版本上，会先显示 Apple 的 Declared Age Range 表单，并且仅当你分享你已满 18 岁时，才会随后显示 ATT 提示。若你允许跟踪，下方应用内时刻也可能发送给 Meta、TikTok 与 Google。允许跟踪时使用的数据包括 Device ID（IDFA）、Product Interaction、Coarse Location 与 Purchase History，以及应用范围设备标识符（例如 identifier for vendor）和基本设备信息（例如型号、操作系统版本、语言、时区与 IP 地址），以便这些合作伙伴将其匹配到与我们广告的互动。此版本未新增数据类型。你可稍后在 iOS 设置 → 隐私与安全性 → 跟踪中更改选择。无论你如何选择，应用的所有功能都同样可用。我们的 Firebase 配置中广告个性化始终关闭。自 iOS 1.25 起，允许跟踪还可能使 Apple Ads 归因成为详细归因，详见 Apple Ads 归因。',
         },
         {
           label: '应用内事件：',
@@ -516,17 +517,51 @@ export const zhHansMessages: PulseMessages = {
         },
         {
           label: '绝不会发送的内容：',
-          body: '永不发送给广告衡量合作伙伴的内容：你的电子邮件地址、姓名、Pomodoro 账户 ID、专注历史内容、标签名称、时段备注或 Focus Protection 选择。',
+          body: '永不发送给广告衡量合作伙伴的内容：你的电子邮件地址、姓名、Pomodoro 账户 ID、专注历史内容、标签名称、时段备注或 Focus Protection 选择。管理 Pomodoro Pro 购买的 RevenueCat 会收到你的账户 ID 以及 Apple Ads 归因令牌，详见 Apple Ads 归因。',
         },
         {
           label: '不进行衡量的情况：',
-          body: 'Meta 与 TikTok 不会从分享未满 18 岁的人、拒绝年龄或 ATT 提示的人、来自 TestFlight 或 App Review 的安装，以及欧洲经济区、英国与瑞士的 App Store 账户接收数据。对于这些用户，Google Analytics for Firebase 在所有广告同意均被拒绝的情况下运行。所有用户的安装归因仍可通过 Apple 的隐私保护型 SKAdNetwork 进行：Apple 向广告网络（包括 TikTok 与 Meta）发送聚合、匿名化的安装回传。Google Analytics for Firebase 设置 SKAdNetwork 转化值。',
+          body: 'Meta 与 TikTok 不会从分享未满 18 岁的人、拒绝年龄或 ATT 提示的人、来自 TestFlight 或 App Review 的安装，以及欧洲经济区、英国与瑞士的 App Store 账户接收数据。对于这些用户，Google Analytics for Firebase 在所有广告同意均被拒绝的情况下运行。所有用户的安装归因仍可通过 Apple 的隐私保护型 SKAdNetwork 进行：Apple 向广告网络（包括 TikTok 与 Meta）发送聚合、匿名化的安装回传。Google Analytics for Firebase 设置 SKAdNetwork 转化值。通过 RevenueCat 进行的标准 Apple Ads 归因不受这些排除情况限制；见下方 Apple Ads 归因。',
         },
       ],
       learnMore: '了解更多：',
       googleLinkLabel: 'Google 如何使用来自使用其服务的应用的信息',
       metaLinkLabel: 'Meta Privacy Policy',
       tiktokLinkLabel: 'TikTok Privacy Policy',
+    },
+    appleAdsAttribution: {
+      title: 'Apple Ads 归因（iPhone，自 iOS 1.25 起）',
+      intro:
+        '我们还在 App Store 上通过 Apple Ads 为 Pomodoro 投放广告。自 iOS 1.25 起，iPhone 应用使用已负责管理 Pomodoro Pro 购买的 RevenueCat，了解某次安装是否来自我们的某个 Apple Ads 广告系列，以便我们查看哪些广告系列带来试用与订阅。此功能通过 RevenueCat SDK（版本 5.98.0）使用 Apple 的 AdServices 框架。Mac 应用不使用 Apple Ads 归因。',
+      items: [
+        {
+          label: '发送的内容与时机：',
+          body: '在你于 iPhone 上登录后，Apple 的 AdServices 框架会在你的设备上生成一个有效期为 24 小时的归因令牌。应用会将此令牌连同你的 Pomodoro 账户 ID（即 RevenueCat 已用于你的购买的同一标识符）发送给 RevenueCat。登录前不会发送任何内容，且在一台设备上每个账户最多只发送一次该令牌。',
+        },
+        {
+          label: 'RevenueCat 从 Apple 接收的内容：',
+          body: 'RevenueCat 使用该令牌向 Apple 请求归因记录。若安装来自我们的某个 Apple Ads 广告系列，RevenueCat 会将 Apple 返回的值（例如广告系列、广告组、关键词、广告，以及广告系列的国家或地区）与关联到你账户的客户记录一同存储，以便将试用、订阅与续订归因于该广告系列。若安装并非来自 Apple Ads，或 Apple 无法匹配，则不会记录任何广告系列。',
+        },
+        {
+          label: '标准归因（无需跟踪权限）：',
+          body: '标准归因不需要 App Tracking Transparency（ATT）权限。无论你的跟踪选择如何都会使用，包括你拒绝跟踪或从未被询问的情况，并且不受广告衡量中所述的年龄、地区或 TestFlight 排除情况限制。由于令牌在登录后立即发送，而跟踪询问仅在你完成首个时段后才会出现，因此归因通常为标准归因。',
+        },
+        {
+          label: '详细归因（仅当你允许跟踪时）：',
+          body: '在 Apple 提供时，详细归因还可能包括你点按或查看广告的日期与时间。仅当你在广告衡量中所述的现有 ATT 提示中允许跟踪，且你的账户尚未发送过令牌（例如因为之前的尝试未完成）时，才可能使用详细归因。允许跟踪不会显示任何额外提示。分享未满 18 岁的人不会被询问是否允许跟踪，因此只有标准归因可适用于他们。',
+        },
+        {
+          label: '不会使用的内容：',
+          body: 'Apple Ads 归因不使用 Identifier for Advertisers（IDFA），也不会新增任何权限。它不会发送你的电子邮件地址、姓名、专注历史、标签名称、时段备注或 Focus Protection 选择。',
+        },
+        {
+          label: '保留与删除：',
+          body: 'RevenueCat 会将归因与关联到你账户的购买记录一同保存，只要该记录存在就会保留。当你删除账户时，我们会请求 RevenueCat 永久删除该记录，包括其中的归因。Apple 依据 Apple 的隐私政策处理其自有的 Apple Ads 数据。',
+        },
+      ],
+      learnMore: '了解更多：',
+      revenueCatLinkLabel: 'RevenueCat 隐私政策',
+      appleLinkLabel: 'Apple 广告与隐私',
     },
     appStoreUpdates: {
       title: 'App Store 更新',
@@ -552,7 +587,7 @@ export const zhHansMessages: PulseMessages = {
     },
     children: {
       title: '儿童',
-      body: `${PULSE_APP_NAME} 不会在账户同步所需范围之外故意收集儿童的个人信息，如上所述。产品分析信号是匿名的，不包含个人内容。自 iOS 1.17 起，通过 Apple 的 Declared Age Range 表单分享未满 18 岁的人不会被用于广告衡量，且 App Tracking Transparency 提示仅向分享已满 18 岁的人显示。`,
+      body: `${PULSE_APP_NAME} 不会在账户同步所需范围之外故意收集儿童的个人信息，如上所述。产品分析信号是匿名的，不包含个人内容。自 iOS 1.17 起，通过 Apple 的 Declared Age Range 表单分享未满 18 岁的人不会被 Meta、TikTok 或 Google 用于广告衡量，且 App Tracking Transparency 提示仅向分享已满 18 岁的人显示。自 iOS 1.25 起，无需跟踪权限的标准 Apple Ads 归因适用于每位已登录的 iPhone 用户，包括未满 18 岁的人；由于分享未满 18 岁的人不会被询问是否允许跟踪，因此不会对他们使用详细归因。`,
     },
     privacyRights: {
       title: '你的隐私权利（包括 GDPR 与 KVKK）',

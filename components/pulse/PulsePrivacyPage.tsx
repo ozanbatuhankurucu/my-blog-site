@@ -5,6 +5,7 @@ import { PulseLocaleSwitcher } from '../PulseLocaleSwitcher'
 import { PULSE_APP_NAME } from '../../lib/constants'
 import { getPulseAppPath, PULSE_LOCALE_CONFIG, type PulseLocale } from '../../lib/pulse/locales'
 import { getPulseMessages } from '../../lib/pulse/messages'
+import type { PulseLabeledItem } from '../../lib/pulse/messages/types'
 import { PulseDocumentLang } from './PulseDocumentLang'
 
 interface PulsePrivacyPageProps {
@@ -26,6 +27,13 @@ export function PulsePrivacyPage({ locale }: PulsePrivacyPageProps) {
     {
       href: 'https://www.tiktok.com/legal/page/global/privacy-policy/en',
       label: messages.advertising.tiktokLinkLabel,
+    },
+  ]
+  const appleAdsAttributionLinks = [
+    { href: 'https://www.revenuecat.com/privacy', label: messages.appleAdsAttribution.revenueCatLinkLabel },
+    {
+      href: 'https://www.apple.com/legal/privacy/data/en/apple-advertising/',
+      label: messages.appleAdsAttribution.appleLinkLabel,
     },
   ]
 
@@ -51,7 +59,7 @@ export function PulsePrivacyPage({ locale }: PulsePrivacyPageProps) {
       </div>
 
       <header className='mb-10'>
-        <h1 className='font-mono text-3xl md:text-4xl font-medium text-text-primary mb-4'>{messages.title}</h1>
+        <h1 className='font-mono text-3xl md:text-4xl font-medium text-text-primary mb-4 break-words'>{messages.title}</h1>
         <p className='text-text-secondary text-lg leading-relaxed mb-2'>{messages.subtitle}</p>
         <p className='text-text-muted text-sm'>{messages.lastUpdated}</p>
       </header>
@@ -191,28 +199,17 @@ export function PulsePrivacyPage({ locale }: PulsePrivacyPageProps) {
         <section>
           <h2 className='font-mono text-xl font-medium text-text-primary mb-4'>{messages.advertising.title}</h2>
           <p className='mb-4'>{messages.advertising.intro}</p>
-          <ul className='list-disc list-inside space-y-2 mb-4'>
-            {messages.advertising.items.map((item) => (
-              <li key={item.label}>
-                <strong className='font-medium text-text-primary'>{item.label}</strong> {item.body}
-              </li>
-            ))}
-          </ul>
-          <p>
-            {messages.advertising.learnMore}{' '}
-            {advertisingLinks.map((link, index) => (
-              <Fragment key={link.href}>
-                {index > 0 && ' · '}
-                <a
-                  href={link.href}
-                  className='text-accent hover:text-accent-hover transition-colors'
-                  target='_blank'
-                  rel='noopener noreferrer'>
-                  {link.label}
-                </a>
-              </Fragment>
-            ))}
-          </p>
+          <LabeledItemList items={messages.advertising.items} />
+          <ExternalLinks label={messages.advertising.learnMore} links={advertisingLinks} />
+        </section>
+
+        <section>
+          <h2 className='font-mono text-xl font-medium text-text-primary mb-4'>
+            {messages.appleAdsAttribution.title}
+          </h2>
+          <p className='mb-4'>{messages.appleAdsAttribution.intro}</p>
+          <LabeledItemList items={messages.appleAdsAttribution.items} />
+          <ExternalLinks label={messages.appleAdsAttribution.learnMore} links={appleAdsAttributionLinks} />
         </section>
 
         <section>
@@ -288,5 +285,42 @@ export function PulsePrivacyPage({ locale }: PulsePrivacyPageProps) {
         </section>
       </div>
     </article>
+  )
+}
+
+interface ExternalLink {
+  href: string
+  label: string
+}
+
+function LabeledItemList({ items }: { items: PulseLabeledItem[] }) {
+  return (
+    <ul className='list-disc list-inside space-y-2 mb-4'>
+      {items.map((item) => (
+        <li key={item.label}>
+          <strong className='font-medium text-text-primary'>{item.label}</strong> {item.body}
+        </li>
+      ))}
+    </ul>
+  )
+}
+
+function ExternalLinks({ label, links }: { label: string; links: ExternalLink[] }) {
+  return (
+    <p>
+      {label}{' '}
+      {links.map((link, index) => (
+        <Fragment key={link.href}>
+          {index > 0 && ' · '}
+          <a
+            href={link.href}
+            className='text-accent hover:text-accent-hover transition-colors'
+            target='_blank'
+            rel='noopener noreferrer'>
+            {link.label}
+          </a>
+        </Fragment>
+      ))}
+    </p>
   )
 }

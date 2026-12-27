@@ -6,6 +6,12 @@ import { jaMessages } from './ja'
 import { koMessages } from './ko'
 import { zhHansMessages } from './zh-Hans'
 import { zhHantMessages } from './zh-Hant'
+import { esMessages } from './es'
+import { ptPTMessages } from './pt-PT'
+import { itMessages } from './it'
+import { plMessages } from './pl'
+import { thMessages } from './th'
+import { viMessages } from './vi'
 import type { PulseMessages } from './types'
 
 const messages: Record<PulseLocale, PulseMessages> = {
@@ -16,6 +22,12 @@ const messages: Record<PulseLocale, PulseMessages> = {
   ko: koMessages,
   'zh-Hans': zhHansMessages,
   'zh-Hant': zhHantMessages,
+  es: esMessages,
+  'pt-PT': ptPTMessages,
+  it: itMessages,
+  pl: plMessages,
+  th: thMessages,
+  vi: viMessages,
 }
 
 export function getPulseMessages(locale: PulseLocale): PulseMessages {

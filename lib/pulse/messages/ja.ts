@@ -25,7 +25,7 @@ export const jaMessages: PulseMessages = {
       platformLabel: 'プラットフォーム',
       platformValue: 'iPhone & Mac',
       languagesLabel: '言語',
-      languagesValue: '7言語',
+      languagesValue: '13言語',
       dataLabel: '同期',
       dataValue: 'オフライン優先',
       builtWithLabel: '技術',
@@ -36,7 +36,7 @@ export const jaMessages: PulseMessages = {
       title: '必要なときにそこにあり、不要なときは姿を消すタイマー。',
       description: `Macではメニューバーから${PULSE_APP_NAME}を開き、セッションを選んでポップオーバーを閉じます。iPhoneではホームからフォーカスを開始し、対応デバイスではLive Activitiesで続けられます。作業中もタイマーは動き続けます。`,
       caption:
-        'フォーカスと休憩タイマー、Daily Focus Goals、Focus History、連続記録、7言語対応、任意の完了アラート。',
+        'フォーカスと休憩タイマー、Daily Focus Goals、Focus History、連続記録、13言語対応、任意の完了アラート。',
     },
     rhythm: {
       eyebrow: '自分でコントロールするリズム',
@@ -64,7 +64,7 @@ export const jaMessages: PulseMessages = {
         title: 'カスタマイズ',
         badge: '自分のルール',
         description:
-          '柔軟な時間設定、Daily Focus Goals、完了サウンドとアニメーション、7つのUI言語、外観の設定。',
+          '柔軟な時間設定、Daily Focus Goals、完了サウンドとアニメーション、13のUI言語、外観の設定。',
         imageFile: 'settings.png',
         alt: `${PULSE_APP_NAME}の時間、完了アラート、言語、目標の設定`,
       },
@@ -83,7 +83,7 @@ export const jaMessages: PulseMessages = {
       description: `6種類の穏やかな完了サウンドと6種類のアニマルセレブレーションから選べます。どちらもオフにもできます。${PULSE_APP_NAME}はフォーカス、短い休憩、長い休憩の終了時に適切なメッセージを表示します。`,
       items: [
         'セッションに応じた完了タイトルとサブタイトル',
-        'システム言語を既定とする7言語のUI',
+        'システム言語を既定とする13言語のUI',
         '各デバイスの言語と外観の設定',
         'iPhoneの任意の通知とLive Activities',
       ],
@@ -114,7 +114,7 @@ export const jaMessages: PulseMessages = {
         {
           title: 'あなたの言語で',
           description:
-            '英語、トルコ語、ドイツ語、日本語、韓国語、簡体字中国語、繁体字中国語の完全UI。システム言語を既定とし、設定で手動変更も可能です。',
+            '英語、トルコ語、ドイツ語、日本語、韓国語、簡体字中国語、繁体字中国語、スペイン語、ポルトガル語（ポルトガル）、イタリア語、ポーランド語、タイ語、ベトナム語の完全UI。システム言語を既定とし、設定で手動変更も可能です。',
         },
       ],
     },
@@ -173,7 +173,7 @@ export const jaMessages: PulseMessages = {
         {
           question: '言語と外観を変更するには？',
           answer:
-            '設定で言語（システムまたは対応言語）と外観（システム、ライト、ダーク）を選びます。これらの設定は各デバイスに残り、同期されません。対応言語は英語、トルコ語、ドイツ語、日本語、韓国語、簡体字中国語、繁体字中国語です。',
+            '設定で言語（システムまたは対応言語）と外観（システム、ライト、ダーク）を選びます。これらの設定は各デバイスに残り、同期されません。対応言語は英語、トルコ語、ドイツ語、日本語、韓国語、簡体字中国語、繁体字中国語、スペイン語、ポルトガル語（ポルトガル）、イタリア語、ポーランド語、タイ語、ベトナム語です。',
         },
       ],
     },
@@ -393,7 +393,7 @@ export const jaMessages: PulseMessages = {
         {
           question: 'アカウント削除の影響は？',
           answer:
-            'そのアカウントの同期済みクラウドデータが削除され、保存されている場合はSign in with Appleの認可が取り消され、アカウントに紐づく購入記録の削除が購入プロバイダーに依頼され、削除したデバイスからそのアカウントのデータが削除されます。他のデバイス上のローカルコピーは同期できなくなります。必要ならそこでアプリを削除するか消去してください。プロバイダーのバックアップは、限られた復旧期間、削除済みデータを保持する場合があります。Appleは独自のApp Store取引記録を保持します。Pomodoroアカウントの削除はApp Storeサブスクリプションをキャンセルしません。',
+            'そのアカウントの同期済みクラウドデータが削除され、保存されている場合はSign in with Appleの認可が取り消され、アカウントに紐づく購入記録（それとともに保存されたApple Ads帰属を含む）の削除が購入プロバイダーに依頼され、削除したデバイスからそのアカウントのデータが削除されます。他のデバイス上のローカルコピーは同期できなくなります。必要ならそこでアプリを削除するか消去してください。プロバイダーのバックアップは、限られた復旧期間、削除済みデータを保持する場合があります。Appleは独自のApp Store取引記録を保持します。Pomodoroアカウントの削除はApp Storeサブスクリプションをキャンセルしません。',
         },
         {
           question: 'データをエクスポートするには？',
@@ -419,13 +419,13 @@ export const jaMessages: PulseMessages = {
   },
   privacy: {
     metaTitle: `${PULSE_APP_NAME} プライバシーポリシー`,
-    metaDescription: `${PULSE_APP_NAME}のプライバシーポリシー。AppleとGoogleでのサインイン、クラウド同期、RevenueCat経由のiOS 1.17 Pomodoro Proサブスクリプション、Focus Protection、TelemetryDeck分析、iPhoneの広告測定、アカウント削除、プライバシーの権利を扱います。`,
+    metaDescription: `${PULSE_APP_NAME}のプライバシーポリシー。AppleとGoogleでのサインイン、クラウド同期、RevenueCat経由のiOS 1.17 Pomodoro Proサブスクリプション、Focus Protection、TelemetryDeck分析、iPhoneの広告測定、RevenueCat経由のApple Ads帰属、アカウント削除、プライバシーの権利を扱います。`,
     title: 'プライバシーポリシー',
     subtitle: `${PULSE_APP_NAME} — Mac、iPhone、iPad向けPomodoroタイマー`,
-    lastUpdated: '最終更新: 2026年12月11日',
+    lastUpdated: '最終更新: 2026年12月27日',
     summary: {
       title: '概要',
-      body: `AppleまたはGoogleでサインインすると、アカウントはフォーカス履歴、日次目標、タイマー設定をMacとiPhone間で同期します。そのために必要なものだけを保存します。メールアドレス、アカウント識別子、作成したフォーカスデータです。アカウントやフォーカスデータを販売することはありません。iOS 1.17以降、メインアプリを使うにはiPhoneでPomodoro Proが必要です。AppleがApp Storeの支払いを処理し、RevenueCatが購入と権利の状態をアカウントに紐づけて、どこでサインインしてもProが機能するようにします。Focus Protectionのアプリ選択はiPhoneから離れません。設定から、またはiPhoneペイウォールのアカウントメニューから、いつでもデータのエクスポートやアカウント削除ができます。別途、アプリはTelemetryDeck経由でプライバシーを保護する製品分析を送信する場合があります。iOS 1.17以降、iPhoneアプリは下記の広告測定で説明するとおり、自社広告がインストールやサブスクリプションにつながったかも測定する場合があります。Macアプリにはこれらの広告測定キットは含まれません。iOS 1.21以降、実行中のタイマーは、Appleが配信するプッシュメッセージを使って、サインイン済みのiPhoneとiPadの間でライブ共有することもできます。詳しくは下記の共有タイマーをご覧ください。`,
+      body: `AppleまたはGoogleでサインインすると、アカウントはフォーカス履歴、日次目標、タイマー設定をMacとiPhone間で同期します。そのために必要なものだけを保存します。メールアドレス、アカウント識別子、作成したフォーカスデータです。アカウントやフォーカスデータを販売することはありません。iOS 1.17以降、メインアプリを使うにはiPhoneでPomodoro Proが必要です。AppleがApp Storeの支払いを処理し、RevenueCatが購入と権利の状態をアカウントに紐づけて、どこでサインインしてもProが機能するようにします。Focus Protectionのアプリ選択はiPhoneから離れません。設定から、またはiPhoneペイウォールのアカウントメニューから、いつでもデータのエクスポートやアカウント削除ができます。別途、アプリはTelemetryDeck経由でプライバシーを保護する製品分析を送信する場合があります。iOS 1.17以降、iPhoneアプリは下記の広告測定で説明するとおり、自社広告がインストールやサブスクリプションにつながったかも測定する場合があります。Macアプリにはこれらの広告測定キットは含まれません。iOS 1.25以降、iPhoneでサインインした後、アプリはAppleが生成したApple Ads帰属トークンをアカウントIDとともにRevenueCatにも送信し、インストールが当社のApple Adsキャンペーンのいずれかによるものかを確認できるようにします。詳しくは下記のApple Ads帰属をご覧ください。iOS 1.21以降、実行中のタイマーは、Appleが配信するプッシュメッセージを使って、サインイン済みのiPhoneとiPadの間でライブ共有することもできます。詳しくは下記の共有タイマーをご覧ください。`,
     },
     localData: {
       title: 'デバイスに保存されるデータ',
@@ -456,16 +456,16 @@ export const jaMessages: PulseMessages = {
         '（データベースと認証）に欧州連合で保管されます。サインインは、選んだオプションに応じて',
       orWord: 'または',
       bodyAfterProviders:
-        'が処理します。iPhoneのPomodoro Pro購入と権利は',
+        'が処理します。iPhoneのPomodoro Pro購入と権利、およびiOS 1.25以降のApple Ads帰属は',
       bodyAfterRevenueCat:
-        'で管理されます（下記の購入を参照）。iPhoneとiPadの共有タイマーの更新は、当社のSupabaseサーバーからApple Push Notification service経由で送信されます。iPhoneで使う広告測定の処理者は広告測定で説明します。データは転送時に暗号化され、各アカウントが自分のデータのみ読めるようアクセスは制限されます。',
+        'で管理されます（下記の購入とApple Ads帰属を参照）。iPhoneとiPadの共有タイマーの更新は、当社のSupabaseサーバーからApple Push Notification service経由で送信されます。iPhoneで使う広告測定の処理者は広告測定で説明します。データは転送時に暗号化され、各アカウントが自分のデータのみ読めるようアクセスは制限されます。',
     },
     purchases: {
       title: '購入とサブスクリプション（iPhone）',
       bodyBeforeRevenueCat:
         'iOS 1.17以降、iPhoneのPomodoro ProはApp Store経由で月間および年間の自動更新サブスクリプションとして販売されます。対象のApple Accountは年間のみ短い導入無料トライアルを受けられる場合があり、月間にトライアルはありません。LifetimeとLimited Annualは新規購入では提供されませんが、既存のLifetimeおよびLimited Annual権利は引き続きProを解除します。AppleのStoreKitがApp Storeの支払いとトライアル対象可否を処理し、支払いカード情報を受け取ることはありません。サブスクリプション状態の確認、権利の管理、過去の購入の復元、サインイン中アカウント向けの対応デバイス間での対象購入権の同期のため、アプリはアカウントIDを',
       bodyAfterRevenueCat:
-        'と共有し、購入と権利の履歴（製品、購入と更新日、トライアルまたはサブスクリプション状態、lifetime解除）をそのIDに紐づけて保持します。この購入記録はProアクセスの付与と復元に使われます。別途、iPhoneで広告測定が有効な場合、購入関連のコンバージョンイベントが広告測定の説明どおり送信されることがあります。サインイン前にRevenueCatへ何も送信されません。',
+        'と共有し、購入と権利の履歴（製品、購入と更新日、トライアルまたはサブスクリプション状態、lifetime解除）をそのIDに紐づけて保持します。この購入記録はProアクセスの付与と復元に使われます。別途、iPhoneで広告測定が有効な場合、購入関連のコンバージョンイベントが広告測定の説明どおり送信されることがあります。iOS 1.25以降、RevenueCatはApple Ads帰属トークンも受け取り、Apple Ads帰属の説明どおり、その結果得られるキャンペーン帰属を同じ購入記録とともに保持します。サインイン前にRevenueCatへ何も送信されません。',
     },
     focusProtection: {
       title: 'Focus Protection（iPhone）',
@@ -476,11 +476,12 @@ export const jaMessages: PulseMessages = {
       items: [
         '同期データはアカウントが存在する限り保持されます。',
         '共有タイマーのプッシュトークンは、そのデバイスでサインアウトしたとき、Appleが無効になったと報告したとき、または60日間更新されなかったときに削除されます。共有タイマーのレコードはアカウントが存在する限り保持され、最新のセッションのみを含みます。',
-        'アカウントを削除は、アカウントとすべての同期データをライブデータベースから完全に削除し、保存されている場合はアプリのSign in with Apple認可を取り消し、アカウントに紐づく購入記録の削除をRevenueCatに依頼し、削除したデバイスからそのアカウントのデータを削除します。iOS 1.17では、設定 → アカウント、または有効なサブスクリプションがなくてもペイウォールのアカウントメニューからアカウントを削除に到達できます。他のデバイス上のローカルコピーは同期できなくなり、それらのデバイスでアプリを削除するか、サインイン画面が提示する場合に削除するまで残ります。',
+        'アカウントを削除は、アカウントとすべての同期データをライブデータベースから完全に削除し、保存されている場合はアプリのSign in with Apple認可を取り消し、アカウントに紐づく購入記録（それとともに保存されたApple Ads帰属を含む）の削除をRevenueCatに依頼し、削除したデバイスからそのアカウントのデータを削除します。iOS 1.17では、設定 → アカウント、または有効なサブスクリプションがなくてもペイウォールのアカウントメニューからアカウントを削除に到達できます。他のデバイス上のローカルコピーは同期できなくなり、それらのデバイスでアプリを削除するか、サインイン画面が提示する場合に削除するまで残ります。',
         'データベースプロバイダーは7日間の日次バックアップを保持します。削除済みデータは期限までそれらのバックアップに残る場合があり、バックアップは災害復旧のみに使われます。同じ目的で最大90日間の暗号化された週次バックアップを保持する場合もあります。',
         'アカウント削除はApp Storeサブスクリプションをキャンセルしません。Apple Account設定で管理またはキャンセルしてください。Appleは独自のApp Store取引記録を保持します。',
         'サインアウトしても同期データは削除されず、そのデバイスの共有タイマーのプッシュトークンのみが削除されます。まだ同期されていない変更は、同じアカウントが再びサインインするまでデバイスに残ります。',
         '製品分析レコードはTelemetryDeckの保持慣行に従い処理され、フォーカス履歴の復元には使われません。広告測定パートナーは自社ポリシーに従いイベントデータを保持します。',
+        'Apple Ads帰属（iPhone、iOS 1.25以降）は、アカウントに紐づく購入記録とともに、その記録が存在する限りRevenueCatが保持します。サインアウトしても削除されません。アカウントを削除すると、帰属を含むその記録を完全に削除するようRevenueCatに依頼します。RevenueCatは削除依頼を非同期で処理します。帰属トークン自体は、Appleが生成してから24時間で失効します。',
       ],
     },
     export: {
@@ -500,7 +501,7 @@ export const jaMessages: PulseMessages = {
     advertising: {
       title: '広告測定（iPhone、iOS 1.17以降）',
       intro:
-        'Google、Instagram、TikTokなどのプラットフォームでPomodoroを広告します。アプリは広告を表示しません。iOS 1.17以降、iPhoneアプリにはGoogle Analytics for Firebase、Meta SDK、TikTok Events SDKが含まれ、自社広告がインストール、オンボーディング完了、ペイウォール表示、トライアル、サブスクリプションにつながったかを測定できます。これらのキットはiPhoneアプリにのみ紐づき、Macにはありません。',
+        'Google、Instagram、TikTokなどのプラットフォームでPomodoroを広告します。アプリは広告を表示しません。iOS 1.17以降、iPhoneアプリにはGoogle Analytics for Firebase、Meta SDK、TikTok Events SDKが含まれ、自社広告がインストール、オンボーディング完了、ペイウォール表示、トライアル、サブスクリプションにつながったかを測定できます。これらのキットはiPhoneアプリにのみ紐づき、Macにはありません。iOS 1.25で追加されたRevenueCat経由のApple Ads帰属は仕組みが異なり、下記の専用セクションで説明します。',
       items: [
         {
           label: 'すべてのユーザー（トラッキングなし）:',
@@ -508,7 +509,7 @@ export const jaMessages: PulseMessages = {
         },
         {
           label: 'トラッキングを許可した場合のみ:',
-          body: '最初のフォーカスまたはStopwatchセッション完了後、アプリはApp Tracking Transparencyを求めます。iOS 17からiOS 25ではATTプロンプトが直接表示されます。iOS 26以降では、まずAppleのDeclared Age Rangeシートが表示され、18歳以上であることを共有した場合にのみATTプロンプトが続きます。トラッキングを許可すると、下記のアプリ内モーメントがMeta、TikTok、Googleへも送信される場合があります。許可時にトラッキングに使われるデータには、Device ID（IDFA）、Product Interaction、Coarse Location、Purchase Historyに加え、アプリ範囲のデバイス識別子（identifier for vendorなど）と基本的なデバイス情報（モデル、OSバージョン、言語、タイムゾーン、IPアドレスなど）が含まれ、パートナーが自社広告とのやり取りに照合できるようになります。このバージョンで新しいデータ種類は追加されていません。後からiOS設定 → プライバシーとセキュリティ → トラッキングで変更できます。どの選択でもアプリのすべての機能は同じように動作します。Firebase設定では広告のパーソナライズは常にオフです。',
+          body: '最初のフォーカスまたはStopwatchセッション完了後、アプリはApp Tracking Transparencyを求めます。iOS 17からiOS 25ではATTプロンプトが直接表示されます。iOS 26以降では、まずAppleのDeclared Age Rangeシートが表示され、18歳以上であることを共有した場合にのみATTプロンプトが続きます。トラッキングを許可すると、下記のアプリ内モーメントがMeta、TikTok、Googleへも送信される場合があります。許可時にトラッキングに使われるデータには、Device ID（IDFA）、Product Interaction、Coarse Location、Purchase Historyに加え、アプリ範囲のデバイス識別子（identifier for vendorなど）と基本的なデバイス情報（モデル、OSバージョン、言語、タイムゾーン、IPアドレスなど）が含まれ、パートナーが自社広告とのやり取りに照合できるようになります。このバージョンで新しいデータ種類は追加されていません。後からiOS設定 → プライバシーとセキュリティ → トラッキングで変更できます。どの選択でもアプリのすべての機能は同じように動作します。Firebase設定では広告のパーソナライズは常にオフです。iOS 1.25以降、トラッキングを許可すると、Apple Ads帰属で説明するとおり、Apple Ads帰属が詳細な帰属になる場合もあります。',
         },
         {
           label: 'アプリ内の出来事:',
@@ -516,17 +517,51 @@ export const jaMessages: PulseMessages = {
         },
         {
           label: '送信されないもの:',
-          body: '広告測定パートナーに決して送られないもの: メールアドレス、名前、PomodoroアカウントID、フォーカス履歴の内容、タグ名、セッションメモ、Focus Protectionの選択。',
+          body: '広告測定パートナーに決して送られないもの: メールアドレス、名前、PomodoroアカウントID、フォーカス履歴の内容、タグ名、セッションメモ、Focus Protectionの選択。Pomodoro Proの購入を管理するRevenueCatは、Apple Ads帰属で説明するとおり、アカウントIDをApple Ads帰属トークンとともに受け取ります。',
         },
         {
           label: '測定を行わない対象:',
-          body: 'MetaとTikTokは、18歳未満の年齢を共有した人、年齢またはATTプロンプトを拒否した人、TestFlightまたはApp Reviewからのインストール、欧州経済領域・英国・スイスのApp Storeアカウントからはデータを受け取りません。これらのユーザーでは、Google Analytics for Firebaseはすべての広告同意を拒否した状態で動作します。すべてのユーザーについて、インストール帰属は引き続きAppleのプライバシー保護型SKAdNetworkを通じて行われる場合があります。Appleは集約・匿名化されたインストールポストバックを広告ネットワーク（TikTokとMetaを含む）へ送信します。Google Analytics for FirebaseがSKAdNetworkコンバージョン値を設定します。',
+          body: 'MetaとTikTokは、18歳未満の年齢を共有した人、年齢またはATTプロンプトを拒否した人、TestFlightまたはApp Reviewからのインストール、欧州経済領域・英国・スイスのApp Storeアカウントからはデータを受け取りません。これらのユーザーでは、Google Analytics for Firebaseはすべての広告同意を拒否した状態で動作します。すべてのユーザーについて、インストール帰属は引き続きAppleのプライバシー保護型SKAdNetworkを通じて行われる場合があります。Appleは集約・匿名化されたインストールポストバックを広告ネットワーク（TikTokとMetaを含む）へ送信します。Google Analytics for FirebaseがSKAdNetworkコンバージョン値を設定します。RevenueCat経由の標準のApple Ads帰属は、これらの除外による制限を受けません。下記のApple Ads帰属をご覧ください。',
         },
       ],
       learnMore: '詳細:',
       googleLinkLabel: 'Googleがそのサービスを使うアプリからの情報をどう利用するか',
       metaLinkLabel: 'Meta Privacy Policy',
       tiktokLinkLabel: 'TikTok Privacy Policy',
+    },
+    appleAdsAttribution: {
+      title: 'Apple Ads帰属（iPhone、iOS 1.25以降）',
+      intro:
+        'App Store上のApple AdsでもPomodoroを広告しています。iOS 1.25以降、iPhoneアプリは、すでにPomodoro Proの購入を管理しているRevenueCatを使って、インストールが当社のApple Adsキャンペーンのいずれかによるものかを把握し、どのキャンペーンがトライアルやサブスクリプションにつながったかを確認できるようにします。これはRevenueCat SDK（バージョン5.98.0）を通じてAppleのAdServicesフレームワークを使用します。MacアプリはApple Ads帰属を使用しません。',
+      items: [
+        {
+          label: '送信される内容とタイミング:',
+          body: 'iPhoneでサインインした後、AppleのAdServicesフレームワークがデバイス上で24時間有効な帰属トークンを生成します。アプリはこのトークンを、RevenueCatがすでに購入に使っているのと同じ識別子であるPomodoroアカウントIDとともにRevenueCatに送信します。サインイン前には何も送信されず、トークンはデバイス上のアカウントごとに最大1回だけ送信されます。',
+        },
+        {
+          label: 'RevenueCatがAppleから受け取るもの:',
+          body: 'RevenueCatはトークンを使ってAppleに帰属レコードを要求します。インストールが当社のApple Adsキャンペーンのいずれかによるものだった場合、RevenueCatはAppleが返す値（キャンペーン、広告グループ、キーワード、広告、キャンペーンの国または地域など）をアカウントに紐づく顧客レコードとともに保存し、トライアル、サブスクリプション、更新をそのキャンペーンに帰属させられるようにします。インストールがApple Adsによるものでない場合、またはAppleが照合できない場合、キャンペーンは記録されません。',
+        },
+        {
+          label: '標準の帰属（トラッキングの許可は不要）:',
+          body: '標準の帰属にはApp Tracking Transparency（ATT）の許可は必要ありません。トラッキングを拒否した場合や一度も尋ねられない場合を含め、トラッキングの選択にかかわらず使用され、広告測定で説明する年齢、地域、TestFlightの除外による制限も受けません。トークンはサインイン直後に送信され、トラッキングの確認は最初のセッション完了後にのみ行われるため、帰属は通常、標準の帰属になります。',
+        },
+        {
+          label: '詳細な帰属（トラッキングを許可した場合のみ）:',
+          body: '詳細な帰属には、Appleが提供する場合、広告をタップまたは表示した日時も含まれることがあります。これは、広告測定で説明する既存のATTプロンプトでトラッキングを許可し、かつアカウントについてまだトークンが送信されていない場合（以前の試行が完了しなかった場合など）にのみ可能です。トラッキングを許可しても追加のプロンプトは表示されません。18歳未満の年齢を共有した人にはトラッキングの許可を求めないため、その人たちには標準の帰属のみが適用され得ます。',
+        },
+        {
+          label: '使用されないもの:',
+          body: 'Apple Ads帰属はIdentifier for Advertisers（IDFA）を使用せず、新しい許可も追加しません。メールアドレス、名前、フォーカス履歴、タグ名、セッションメモ、Focus Protectionの選択は送信しません。',
+        },
+        {
+          label: '保持と削除:',
+          body: 'RevenueCatは、アカウントに紐づく購入記録とともに、その記録が存在する限り帰属を保持します。アカウントを削除すると、帰属を含むその記録を完全に削除するようRevenueCatに依頼します。Appleは自社のApple AdsデータをAppleのプライバシーポリシーに従って取り扱います。',
+        },
+      ],
+      learnMore: '詳細:',
+      revenueCatLinkLabel: 'RevenueCat Privacy Policy',
+      appleLinkLabel: 'Appleの広告とプライバシー',
     },
     appStoreUpdates: {
       title: 'App Storeのアップデート',
@@ -552,7 +587,7 @@ export const jaMessages: PulseMessages = {
     },
     children: {
       title: 'お子様',
-      body: `${PULSE_APP_NAME}は、上記のとおりアカウントが同期に必要な範囲を超えて、お子様から故意に個人情報を収集しません。製品分析シグナルは匿名で、個人的な内容を含みません。iOS 1.17以降、AppleのDeclared Age Rangeシートで18歳未満の年齢を共有した人は広告測定の対象にならず、App Tracking Transparencyプロンプトは18歳以上であることを共有した人にのみ表示されます。`,
+      body: `${PULSE_APP_NAME}は、上記のとおりアカウントが同期に必要な範囲を超えて、お子様から故意に個人情報を収集しません。製品分析シグナルは匿名で、個人的な内容を含みません。iOS 1.17以降、AppleのDeclared Age Rangeシートで18歳未満の年齢を共有した人はMeta、TikTok、Googleによる広告測定の対象にならず、App Tracking Transparencyプロンプトは18歳以上であることを共有した人にのみ表示されます。iOS 1.25以降、トラッキングの許可を必要としない標準のApple Ads帰属は、18歳未満の人を含むサインイン済みのすべてのiPhoneユーザーに適用されます。18歳未満の年齢を共有した人にはトラッキングの許可を求めないため、その人たちには詳細な帰属は使われません。`,
     },
     privacyRights: {
       title: 'プライバシーの権利（GDPRおよびKVKKを含む）',
