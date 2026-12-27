@@ -12,7 +12,7 @@ export const PROJECTS: Project[] = [
 		description:
 			'A calm Pomodoro timer for iPhone and Mac — Focus History, Daily Focus Goals, Apple and Google sign-in, and offline-first sync across your devices.',
 		outcome:
-			'A native focus experience on iPhone and Mac with synced history, Daily Focus Goals, streak tracking, and 12-language support.',
+			'A native focus experience on iPhone and Mac with synced history, Daily Focus Goals, streak tracking, and 13-language support.',
 		img: `${PULSE_IMAGE_DIR}/hero.png`,
 		imgAlt: 'Pomodoro: Work & Study Timer focus session with weekly history overview',
 		imgAspectRatio: '1024 / 640',
@@ -23,7 +23,7 @@ export const PROJECTS: Project[] = [
 			'Daily Focus Goals, Focus History, and streak tracking',
 			'Apple and Google sign-in with offline-first sync',
 			'Live Activities and motivation reminders on iPhone',
-			'Full UI in 12 languages',
+			'Full UI in 13 languages',
 		],
 		createdAt: '2026-08-20',
 		status: 'progress',
@@ -44,7 +44,7 @@ export const PROJECTS: Project[] = [
 			{ text: 'Full focus history with total time, session count, current streak, and best streak' },
 			{ text: 'Apple and Google sign-in with offline-first cloud sync across iPhone and Mac' },
 			{ text: 'Mac menu bar countdown and iPhone Live Activities on supported devices' },
-			{ text: 'UI in 12 languages with system-language default and manual override' },
+			{ text: 'UI in 13 languages with system-language default and manual override' },
 			{ text: 'Six completion sounds and six optional animal celebration animations' },
 			{ text: 'Optional motivation reminders and notifications on iPhone' },
 			{ text: 'Privacy-conscious analytics via TelemetryDeck; account deletion in Settings' },

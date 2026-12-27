@@ -25,7 +25,7 @@ export const trMessages: PulseMessages = {
       platformLabel: 'Platformlar',
       platformValue: 'iPhone ve Mac',
       languagesLabel: 'Diller',
-      languagesValue: '7 dil',
+      languagesValue: '13 dil',
       dataLabel: 'Senkronizasyon',
       dataValue: 'Çevrimdışı öncelikli',
       builtWithLabel: 'Geliştirme',
@@ -36,7 +36,7 @@ export const trMessages: PulseMessages = {
       title: 'Zamanlayıcınız ihtiyaç duyduğunuzda orada — ihtiyaç duymadığınızda ise kaybolur.',
       description: `Mac’te ${PULSE_APP_NAME} uygulamasını menü çubuğundan açın, bir seans seçin ve açılır pencereyi kapatın. iPhone’da Ana sayfadan Odak’ı başlatın; desteklenen cihazlarda Live Activities ile devam edin. Siz çalışırken zamanlayıcı da çalışmaya devam eder.`,
       caption:
-        'Odak ve mola zamanlayıcıları, Daily Focus Goals, Focus History, seri takibi, 7 dilde yerelleştirme ve isteğe bağlı tamamlanma uyarıları.',
+        'Odak ve mola zamanlayıcıları, Daily Focus Goals, Focus History, seri takibi, 13 dilde yerelleştirme ve isteğe bağlı tamamlanma uyarıları.',
     },
     rhythm: {
       eyebrow: 'Kontrol sizde olan bir ritim',
@@ -64,7 +64,7 @@ export const trMessages: PulseMessages = {
         title: 'Özelleştirme',
         badge: 'Sizin kurallarınız',
         description:
-          'Esnek süreler, Daily Focus Goals, tamamlanma sesleri ve animasyonları, 7 arayüz dili ve görünüm tercihleri.',
+          'Esnek süreler, Daily Focus Goals, tamamlanma sesleri ve animasyonları, 13 arayüz dili ve görünüm tercihleri.',
         imageFile: 'settings.png',
         alt: `${PULSE_APP_NAME} süreler, tamamlanma uyarıları, dil ve hedefler için ayarlar`,
       },
@@ -83,7 +83,7 @@ export const trMessages: PulseMessages = {
       description: `Altı sakin tamamlanma sesi ve altı hayvan kutlaması arasından seçin ya da ikisini de kapatın. ${PULSE_APP_NAME}, Odak, Kısa Mola veya Uzun Mola seansı bittiğinde doğru mesajı gösterir.`,
       items: [
         'Seansa özel tamamlanma başlığı ve alt başlığı',
-        'Sistem dili varsayılanıyla 7 dilde arayüz',
+        'Sistem dili varsayılanıyla 13 dilde arayüz',
         'Her cihazda dil ve görünüm tercihleri',
         'iPhone’da isteğe bağlı bildirimler ve Live Activities',
       ],
@@ -114,7 +114,7 @@ export const trMessages: PulseMessages = {
         {
           title: 'Sizin dilinizi konuşur',
           description:
-            'İngilizce, Türkçe, Almanca, Japonca, Korece, Basitleştirilmiş Çince ve Geleneksel Çince tam arayüz; sistem dili varsayılanı ve Ayarlar’da manuel seçim.',
+            'İngilizce, Türkçe, Almanca, Japonca, Korece, Basitleştirilmiş Çince, Geleneksel Çince, İspanyolca, Portekizce (Portekiz), İtalyanca, Lehçe, Tayca ve Vietnamca tam arayüz; sistem dili varsayılanı ve Ayarlar’da manuel seçim.',
         },
       ],
     },
@@ -173,7 +173,7 @@ export const trMessages: PulseMessages = {
         {
           question: 'Dil ve görünümü nasıl değiştiririm?',
           answer:
-            'Ayarlar’da Dil (Sistem veya desteklenen bir dil) ve Görünüm (Sistem, Açık veya Koyu) seçin. Bu tercihler her cihazda kalır ve senkronize edilmez. Desteklenen diller İngilizce, Türkçe, Almanca, Japonca, Korece, Basitleştirilmiş Çince ve Geleneksel Çince’dir.',
+            'Ayarlar’da Dil (Sistem veya desteklenen bir dil) ve Görünüm (Sistem, Açık veya Koyu) seçin. Bu tercihler her cihazda kalır ve senkronize edilmez. Desteklenen diller İngilizce, Türkçe, Almanca, Japonca, Korece, Basitleştirilmiş Çince, Geleneksel Çince, İspanyolca, Portekizce (Portekiz), İtalyanca, Lehçe, Tayca ve Vietnamca’dır.',
         },
       ],
     },
@@ -393,7 +393,7 @@ export const trMessages: PulseMessages = {
         {
           question: 'Hesap silme neleri etkiler?',
           answer:
-            'O hesaba ait senkronize bulut verileri kaldırılır, saklanmışsa Sign in with Apple yetkisi iptal edilir, hesabınıza bağlı satın alma kaydının satın alma sağlayıcımızdan silinmesi istenir ve hesabın verileri sildiğiniz cihazdan kaldırılır. Diğer cihazlardaki yerel kopyalar artık senkronize olamaz; gerekirse uygulamayı kaldırın veya orada temizleyin. Sağlayıcı yedekleri silinen verileri sınırlı bir kurtarma penceresi boyunca tutabilir. Apple kendi App Store işlem kayıtlarını saklar. Pomodoro hesabınızı silmek App Store aboneliğini iptal etmez.',
+            'O hesaba ait senkronize bulut verileri kaldırılır, saklanmışsa Sign in with Apple yetkisi iptal edilir, hesabınıza bağlı satın alma kaydının (onunla birlikte saklanan Apple Ads atfı dahil) satın alma sağlayıcımızdan silinmesi istenir ve hesabın verileri sildiğiniz cihazdan kaldırılır. Diğer cihazlardaki yerel kopyalar artık senkronize olamaz; gerekirse uygulamayı kaldırın veya orada temizleyin. Sağlayıcı yedekleri silinen verileri sınırlı bir kurtarma penceresi boyunca tutabilir. Apple kendi App Store işlem kayıtlarını saklar. Pomodoro hesabınızı silmek App Store aboneliğini iptal etmez.',
         },
         {
           question: 'Verilerimi nasıl dışa aktarırım?',
@@ -419,13 +419,13 @@ export const trMessages: PulseMessages = {
   },
   privacy: {
     metaTitle: `${PULSE_APP_NAME} Gizlilik Politikası`,
-    metaDescription: `${PULSE_APP_NAME} gizlilik politikası: Apple ve Google ile giriş, bulut senkronizasyonu, RevenueCat üzerinden iOS 1.17 Pomodoro Pro aboneliği, Focus Protection, TelemetryDeck analitiği, iPhone reklam ölçümü, hesap silme ve gizlilik hakları.`,
+    metaDescription: `${PULSE_APP_NAME} gizlilik politikası: Apple ve Google ile giriş, bulut senkronizasyonu, RevenueCat üzerinden iOS 1.17 Pomodoro Pro aboneliği, Focus Protection, TelemetryDeck analitiği, iPhone reklam ölçümü, RevenueCat üzerinden Apple Ads atfı, hesap silme ve gizlilik hakları.`,
     title: 'Gizlilik Politikası',
     subtitle: `${PULSE_APP_NAME} — Mac, iPhone ve iPad için Pomodoro zamanlayıcısı`,
-    lastUpdated: 'Son güncelleme: 11 Aralık 2026',
+    lastUpdated: 'Son güncelleme: 27 Aralık 2026',
     summary: {
       title: 'Özet',
-      body: `Apple veya Google ile giriş yaptığınızda hesabınız odak geçmişinizi, günlük hedeflerinizi ve zamanlayıcı ayarlarınızı Mac ile iPhone arasında senkronize tutar. Yalnızca bunun için ihtiyacı olanı saklarız: e-posta adresiniz, bir hesap tanımlayıcısı ve oluşturduğunuz odak verileri. Hesap veya odak verilerinizi asla satmayız. iOS 1.17’den itibaren ana uygulamayı kullanmak için iPhone’da Pomodoro Pro gerekir; Apple App Store ödemelerini işler ve RevenueCat, Pro’nun nerede giriş yaparsanız çalışması için satın alma ve hak durumunu hesabınıza bağlı tutar. Focus Protection’ın uygulama seçimleri iPhone’unuzdan asla ayrılmaz. Verilerinizi istediğiniz zaman Ayarlar’dan veya iPhone ödeme duvarındaki hesap menüsünden dışa aktarabilir ya da hesabınızı silebilirsiniz. Ayrı olarak uygulama, TelemetryDeck üzerinden gizliliği koruyan ürün analitiği gönderebilir. iOS 1.17’den itibaren iPhone uygulaması, aşağıda Reklam ölçümü bölümünde açıklandığı gibi kendi reklamlarımızın yükleme ve aboneliklere yol açıp açmadığını da ölçebilir. Mac uygulaması bu reklam ölçüm kitlerini içermez. iOS 1.21’den itibaren çalışan bir zamanlayıcı, aşağıda Paylaşılan zamanlayıcı bölümünde açıklandığı gibi Apple tarafından iletilen anlık iletiler kullanılarak giriş yapılmış iPhone ve iPad’iniz arasında canlı olarak da paylaşılabilir.`,
+      body: `Apple veya Google ile giriş yaptığınızda hesabınız odak geçmişinizi, günlük hedeflerinizi ve zamanlayıcı ayarlarınızı Mac ile iPhone arasında senkronize tutar. Yalnızca bunun için ihtiyacı olanı saklarız: e-posta adresiniz, bir hesap tanımlayıcısı ve oluşturduğunuz odak verileri. Hesap veya odak verilerinizi asla satmayız. iOS 1.17’den itibaren ana uygulamayı kullanmak için iPhone’da Pomodoro Pro gerekir; Apple App Store ödemelerini işler ve RevenueCat, Pro’nun nerede giriş yaparsanız çalışması için satın alma ve hak durumunu hesabınıza bağlı tutar. Focus Protection’ın uygulama seçimleri iPhone’unuzdan asla ayrılmaz. Verilerinizi istediğiniz zaman Ayarlar’dan veya iPhone ödeme duvarındaki hesap menüsünden dışa aktarabilir ya da hesabınızı silebilirsiniz. Ayrı olarak uygulama, TelemetryDeck üzerinden gizliliği koruyan ürün analitiği gönderebilir. iOS 1.17’den itibaren iPhone uygulaması, aşağıda Reklam ölçümü bölümünde açıklandığı gibi kendi reklamlarımızın yükleme ve aboneliklere yol açıp açmadığını da ölçebilir. Mac uygulaması bu reklam ölçüm kitlerini içermez. iOS 1.25’ten itibaren iPhone’da giriş yaptıktan sonra uygulama, aşağıda Apple Ads atfı bölümünde açıklandığı gibi bir yüklemenin Apple Ads kampanyalarımızdan birinden gelip gelmediğini görebilmemiz için Apple tarafından oluşturulan bir Apple Ads atıf belirtecini hesap kimliğinizle birlikte RevenueCat’e de gönderir. iOS 1.21’den itibaren çalışan bir zamanlayıcı, aşağıda Paylaşılan zamanlayıcı bölümünde açıklandığı gibi Apple tarafından iletilen anlık iletiler kullanılarak giriş yapılmış iPhone ve iPad’iniz arasında canlı olarak da paylaşılabilir.`,
     },
     localData: {
       title: 'Cihazınızda saklanan veriler',
@@ -456,16 +456,16 @@ export const trMessages: PulseMessages = {
         'ile (veritabanı ve kimlik doğrulama) Avrupa Birliği’nde saklanır. Giriş,',
       orWord: 'veya',
       bodyAfterProviders:
-        'tarafından, seçtiğiniz seçeneğe göre yönetilir. iPhone’daki Pomodoro Pro satın alımları ve hakları',
+        'tarafından, seçtiğiniz seçeneğe göre yönetilir. iPhone’daki Pomodoro Pro satın alımları ve hakları, iOS 1.25’ten itibaren de Apple Ads atfı',
       bodyAfterRevenueCat:
-        'ile yönetilir (aşağıda Satın alımlar’a bakın). iPhone ve iPad için paylaşılan zamanlayıcı güncellemeleri Supabase sunucularımızdan Apple Push Notification service aracılığıyla gönderilir. iPhone’da kullanılan reklam ölçüm işleyicileri Reklam ölçümü altında açıklanır. Veriler aktarım sırasında şifrelenir ve erişim, her hesabın yalnızca kendi verilerini okuyabileceği şekilde kısıtlanır.',
+        'ile yönetilir (aşağıda Satın alımlar ve Apple Ads atfı bölümlerine bakın). iPhone ve iPad için paylaşılan zamanlayıcı güncellemeleri Supabase sunucularımızdan Apple Push Notification service aracılığıyla gönderilir. iPhone’da kullanılan reklam ölçüm işleyicileri Reklam ölçümü altında açıklanır. Veriler aktarım sırasında şifrelenir ve erişim, her hesabın yalnızca kendi verilerini okuyabileceği şekilde kısıtlanır.',
     },
     purchases: {
       title: 'Satın alımlar ve abonelikler (iPhone)',
       bodyBeforeRevenueCat:
         'iOS 1.17’den itibaren iPhone’da Pomodoro Pro, App Store üzerinden Aylık ve Yıllık otomatik yenilenen abonelikler olarak satılır. Uygun Apple Hesapları yalnızca Yıllık’ta kısa bir tanıtıcı ücretsiz deneme alabilir; Aylık’ta deneme yoktur. Lifetime ve Limited Annual artık yeni satın alma için sunulmaz, ancak mevcut Lifetime ve Limited Annual hakları Pro’yu açmaya devam eder. Apple’ın StoreKit’i App Store ödemelerini ve deneme uygunluğunu işler; ödeme kartı bilgilerinizi asla almayız. Abonelik durumunu doğrulamak, hakları yönetmek, önceki satın alımları geri yüklemek ve giriş yaptığınız hesap için desteklenen cihazlar arasında uygun satın alma haklarını senkronize etmek üzere uygulama hesap kimliğinizi',
       bodyAfterRevenueCat:
-        'ile paylaşır; bu sağlayıcı satın alma ve hak geçmişini (ürünler, satın alma ve yenileme tarihleri, deneme veya abonelik durumu ve lifetime kilidi) o kimliğe bağlı tutar. Bu satın alma kaydı Pro erişimini vermek ve geri yüklemek için kullanılır. Ayrı olarak, iPhone’da reklam ölçümü aktifken satın alma ile ilgili dönüşüm olayları Reklam ölçümü altında açıklandığı gibi gönderilebilir. Giriş yapmadan önce RevenueCat’e hiçbir şey gönderilmez.',
+        'ile paylaşır; bu sağlayıcı satın alma ve hak geçmişini (ürünler, satın alma ve yenileme tarihleri, deneme veya abonelik durumu ve lifetime kilidi) o kimliğe bağlı tutar. Bu satın alma kaydı Pro erişimini vermek ve geri yüklemek için kullanılır. Ayrı olarak, iPhone’da reklam ölçümü aktifken satın alma ile ilgili dönüşüm olayları Reklam ölçümü altında açıklandığı gibi gönderilebilir. iOS 1.25’ten itibaren RevenueCat, Apple Ads atıf belirtecini de alır ve ortaya çıkan kampanya atfını Apple Ads atfı altında açıklandığı gibi aynı satın alma kaydıyla birlikte tutar. Giriş yapmadan önce RevenueCat’e hiçbir şey gönderilmez.',
     },
     focusProtection: {
       title: 'Focus Protection (iPhone)',
@@ -476,11 +476,12 @@ export const trMessages: PulseMessages = {
       items: [
         'Senkronize verileriniz hesabınız var olduğu sürece tutulur.',
         'Paylaşılan zamanlayıcı anlık ileti belirteçleri, o cihazda çıkış yaptığınızda, Apple bunların artık geçerli olmadığını bildirdiğinde veya 60 gün boyunca yenilenmediğinde kaldırılır. Paylaşılan zamanlayıcı kaydı hesabınız var olduğu sürece tutulur ve yalnızca en son seansı içerir.',
-        'Hesabı sil, hesabınızı ve tüm senkronize verileri canlı veritabanımızdan kalıcı olarak siler, saklanmışsa uygulamanın Sign in with Apple yetkisini iptal eder, hesabınıza bağlı satın alma kaydını silmesi için RevenueCat’ten ister ve o hesabın verilerini sildiğiniz cihazdan kaldırır. iOS 1.17’de Hesabı Sil’e Ayarlar → Hesap’tan veya aktif abonelik olmasa bile ödeme duvarındaki hesap menüsünden ulaşabilirsiniz. Diğer cihazlarınızdaki yerel kopyalar artık senkronize olamaz ve o cihazlarda uygulamayı silene veya giriş ekranı sunduğunda kaldırana kadar orada kalır.',
+        'Hesabı sil, hesabınızı ve tüm senkronize verileri canlı veritabanımızdan kalıcı olarak siler, saklanmışsa uygulamanın Sign in with Apple yetkisini iptal eder, hesabınıza bağlı satın alma kaydını (onunla birlikte saklanan Apple Ads atfı dahil) silmesi için RevenueCat’ten ister ve o hesabın verilerini sildiğiniz cihazdan kaldırır. iOS 1.17’de Hesabı Sil’e Ayarlar → Hesap’tan veya aktif abonelik olmasa bile ödeme duvarındaki hesap menüsünden ulaşabilirsiniz. Diğer cihazlarınızdaki yerel kopyalar artık senkronize olamaz ve o cihazlarda uygulamayı silene veya giriş ekranı sunduğunda kaldırana kadar orada kalır.',
         'Veritabanı sağlayıcımız 7 gün boyunca günlük yedek tutar. Silinen veriler bu yedeklerde süreleri dolana kadar kalabilir; yedekler yalnızca felaket kurtarma için kullanılır. Aynı amaçla en fazla 90 gün şifreli haftalık yedek de tutabiliriz.',
         'Hesabınızı silmek App Store aboneliğini iptal etmez; Apple Hesabı ayarlarınızdan yönetin veya iptal edin. Apple kendi App Store işlem kaydını tutar.',
         'Çıkış yapmak senkronize verilerinizi silmez; yalnızca o cihazın paylaşılan zamanlayıcı anlık ileti belirteçlerini kaldırır. Henüz senkronize edilmemiş değişiklikler, aynı hesap yeniden giriş yapana kadar cihazda kalır.',
         'Ürün analitiği kayıtları TelemetryDeck tarafından kendi saklama uygulamalarına göre işlenir ve odak geçmişinizi geri yüklemek için kullanılmaz. Reklam ölçüm ortakları olay verilerini kendi politikalarına göre saklar.',
+        'Apple Ads atfı (iPhone, iOS 1.25’ten itibaren), hesabınıza bağlı satın alma kaydıyla birlikte o kayıt var olduğu sürece RevenueCat tarafından tutulur. Çıkış yapmak onu kaldırmaz. Hesabınızı sildiğinizde RevenueCat’ten atıf dahil o kaydı kalıcı olarak silmesini isteriz; RevenueCat silme taleplerini eşzamansız olarak işler. Atıf belirtecinin kendisinin süresi, Apple onu oluşturduktan 24 saat sonra dolar.',
       ],
     },
     export: {
@@ -500,7 +501,7 @@ export const trMessages: PulseMessages = {
     advertising: {
       title: 'Reklam ölçümü (iPhone, iOS 1.17’den itibaren)',
       intro:
-        'Pomodoro’yu Google, Instagram ve TikTok gibi platformlarda reklam ederiz. Uygulama reklam göstermez. iOS 1.17’den itibaren iPhone uygulaması, kendi reklamlarımızın yükleme, tanıtım tamamlama, ödeme duvarı görüntüleme, deneme ve aboneliklere yol açıp açmadığını ölçmek için Google Analytics for Firebase, Meta SDK ve TikTok Events SDK içerir. Bu kitler yalnızca iPhone uygulamasına bağlıdır, Mac’e değil.',
+        'Pomodoro’yu Google, Instagram ve TikTok gibi platformlarda reklam ederiz. Uygulama reklam göstermez. iOS 1.17’den itibaren iPhone uygulaması, kendi reklamlarımızın yükleme, tanıtım tamamlama, ödeme duvarı görüntüleme, deneme ve aboneliklere yol açıp açmadığını ölçmek için Google Analytics for Firebase, Meta SDK ve TikTok Events SDK içerir. Bu kitler yalnızca iPhone uygulamasına bağlıdır, Mac’e değil. iOS 1.25’te eklenen RevenueCat üzerinden Apple Ads atfı farklı çalışır ve aşağıda kendi bölümünde açıklanır.',
       items: [
         {
           label: 'Herkes için (izleme yok):',
@@ -508,7 +509,7 @@ export const trMessages: PulseMessages = {
         },
         {
           label: 'Yalnızca izlemeye izin verirseniz:',
-          body: 'İlk tamamlanan Odak veya Stopwatch seansınızdan sonra uygulama App Tracking Transparency ister. iOS 17 ile iOS 25 arasında ATT istemi doğrudan gösterilir. iOS 26 veya sonrasında önce Apple’ın Declared Age Range sayfası gösterilir ve ATT istemi yalnızca 18 yaşında veya daha büyük olduğunuzu paylaşırsanız gelir. Takibe izin verirseniz, aşağıdaki uygulama içi anlar Meta, TikTok ve Google’a da gönderilebilir. İzin verdiğinizde takip için kullanılan veriler Device ID (IDFA), Product Interaction, Coarse Location ve Purchase History ile birlikte uygulama kapsamlı cihaz tanımlayıcılarını (örneğin identifier for vendor) ve temel cihaz bilgilerini (model, işletim sistemi sürümü, dil, saat dilimi ve IP adresi gibi) içerir; böylece bu ortaklar bunları reklamlarımızla etkileşimlere eşleştirebilir. Bu sürümde yeni veri türleri eklenmedi. Seçiminizi daha sonra iOS Ayarları → Gizlilik ve Güvenlik → Takip’ten değiştirebilirsiniz. Ne seçerseniz seçin uygulamanın tüm özellikleri aynı şekilde çalışır. Firebase yapılandırmamızda reklam kişiselleştirme her zaman kapalıdır.',
+          body: 'İlk tamamlanan Odak veya Stopwatch seansınızdan sonra uygulama App Tracking Transparency ister. iOS 17 ile iOS 25 arasında ATT istemi doğrudan gösterilir. iOS 26 veya sonrasında önce Apple’ın Declared Age Range sayfası gösterilir ve ATT istemi yalnızca 18 yaşında veya daha büyük olduğunuzu paylaşırsanız gelir. Takibe izin verirseniz, aşağıdaki uygulama içi anlar Meta, TikTok ve Google’a da gönderilebilir. İzin verdiğinizde takip için kullanılan veriler Device ID (IDFA), Product Interaction, Coarse Location ve Purchase History ile birlikte uygulama kapsamlı cihaz tanımlayıcılarını (örneğin identifier for vendor) ve temel cihaz bilgilerini (model, işletim sistemi sürümü, dil, saat dilimi ve IP adresi gibi) içerir; böylece bu ortaklar bunları reklamlarımızla etkileşimlere eşleştirebilir. Bu sürümde yeni veri türleri eklenmedi. Seçiminizi daha sonra iOS Ayarları → Gizlilik ve Güvenlik → Takip’ten değiştirebilirsiniz. Ne seçerseniz seçin uygulamanın tüm özellikleri aynı şekilde çalışır. Firebase yapılandırmamızda reklam kişiselleştirme her zaman kapalıdır. iOS 1.25’ten itibaren takibe izin vermek, Apple Ads atfı altında açıklandığı gibi Apple Ads atfını Ayrıntılı hale de getirebilir.',
         },
         {
           label: 'Uygulama içi anlar:',
@@ -516,17 +517,51 @@ export const trMessages: PulseMessages = {
         },
         {
           label: 'Asla gönderilmeyenler:',
-          body: 'Reklam ölçüm ortaklarına asla gönderilmeyenler: e-posta adresiniz, adınız, Pomodoro hesap kimliğiniz, odak geçmişi içeriği, etiket adları, seans notları veya Focus Protection seçimleri.',
+          body: 'Reklam ölçüm ortaklarına asla gönderilmeyenler: e-posta adresiniz, adınız, Pomodoro hesap kimliğiniz, odak geçmişi içeriği, etiket adları, seans notları veya Focus Protection seçimleri. Pomodoro Pro satın alımlarını yöneten RevenueCat, Apple Ads atfı altında açıklandığı gibi hesap kimliğinizi Apple Ads atıf belirteciyle birlikte alır.',
         },
         {
           label: 'Ölçümün kapalı olduğu durumlar:',
-          body: 'Meta ve TikTok, 18 yaşın altında bir yaş paylaşan kişilerden, yaş veya ATT istemini reddedenlerden, TestFlight veya App Review yüklemelerinden ve Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre’deki App Store hesaplarından veri almaz. Bu kullanıcılar için Google Analytics for Firebase tüm reklam onayları reddedilmiş halde çalışır. Tüm kullanıcılar için yükleme atfı yine de Apple’ın gizliliği koruyan SKAdNetwork’ü üzerinden olabilir: Apple, reklam ağlarına (TikTok ve Meta dahil) toplu, anonimleştirilmiş yükleme postback’leri gönderir. Google Analytics for Firebase SKAdNetwork dönüşüm değerlerini ayarlar.',
+          body: 'Meta ve TikTok, 18 yaşın altında bir yaş paylaşan kişilerden, yaş veya ATT istemini reddedenlerden, TestFlight veya App Review yüklemelerinden ve Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre’deki App Store hesaplarından veri almaz. Bu kullanıcılar için Google Analytics for Firebase tüm reklam onayları reddedilmiş halde çalışır. Tüm kullanıcılar için yükleme atfı yine de Apple’ın gizliliği koruyan SKAdNetwork’ü üzerinden olabilir: Apple, reklam ağlarına (TikTok ve Meta dahil) toplu, anonimleştirilmiş yükleme postback’leri gönderir. Google Analytics for Firebase SKAdNetwork dönüşüm değerlerini ayarlar. RevenueCat üzerinden Standart Apple Ads atfı bu hariç tutmalarla sınırlı değildir; aşağıda Apple Ads atfı bölümüne bakın.',
         },
       ],
       learnMore: 'Daha fazla bilgi:',
       googleLinkLabel: 'Google’ın hizmetlerini kullanan uygulamalardan gelen bilgileri nasıl kullandığı',
       metaLinkLabel: 'Meta Privacy Policy',
       tiktokLinkLabel: 'TikTok Privacy Policy',
+    },
+    appleAdsAttribution: {
+      title: 'Apple Ads atfı (iPhone, iOS 1.25’ten itibaren)',
+      intro:
+        'Pomodoro’yu App Store’da Apple Ads ile de reklam ederiz. iOS 1.25’ten itibaren iPhone uygulaması, bir yüklemenin Apple Ads kampanyalarımızdan birinden gelip gelmediğini öğrenmek için Pomodoro Pro satın alımlarını zaten yöneten RevenueCat’i kullanır; böylece hangi kampanyaların deneme ve aboneliklere yol açtığını görebiliriz. Bu, RevenueCat SDK’sı (sürüm 5.98.0) aracılığıyla Apple’ın AdServices çerçevesini kullanır. Mac uygulaması Apple Ads atfını kullanmaz.',
+      items: [
+        {
+          label: 'Ne gönderilir ve ne zaman:',
+          body: 'iPhone’da giriş yaptıktan sonra Apple’ın AdServices çerçevesi cihazınızda 24 saat geçerli bir atıf belirteci oluşturur. Uygulama bu belirteci, RevenueCat’in satın alımlarınız için zaten kullandığı tanımlayıcıyla aynı olan Pomodoro hesap kimliğinizle birlikte RevenueCat’e gönderir. RevenueCat SDK’sından gelen her istek gibi bu istek de uygulamanın identifier for vendor (IDFV) tanımlayıcısını ve temel cihaz bilgilerini (model ve işletim sistemi sürümü gibi) içerir. Giriş yapmadan önce hiçbir şey gönderilmez. iOS 1.25’e güncellediğinizde zaten giriş yapmışsanız belirteç, güncellenen uygulamayı ilk açtığınızda gönderilir. Belirteç, uygulamanın her kurulumunda her hesap için en fazla bir kez gönderilir.',
+        },
+        {
+          label: 'RevenueCat’in Apple’dan aldıkları:',
+          body: 'RevenueCat, belirteci Apple’dan atıf kaydını istemek için kullanır. Yükleme Apple Ads kampanyalarımızdan birinden geldiyse RevenueCat, Apple’ın döndürdüğü değerleri (kampanya, reklam grubu, anahtar kelime, reklam ve kampanyanın ülkesi veya bölgesi gibi) hesabınıza bağlı müşteri kaydıyla birlikte saklar; böylece denemeler, abonelikler ve yenilemeler o kampanyaya atfedilebilir. Yükleme Apple Ads’ten gelmediyse veya Apple onu eşleştiremezse hiçbir kampanya kaydedilmez.',
+        },
+        {
+          label: 'Standart atıf (izleme izni gerekmez):',
+          body: 'Standart atıf, App Tracking Transparency (ATT) izni gerektirmez. Takibi reddettiğiniz veya size hiç sorulmadığı durumlar dahil takip seçiminiz ne olursa olsun kullanılır ve Reklam ölçümü altında açıklanan yaş, bölge veya TestFlight hariç tutmalarıyla sınırlı değildir. Yeni bir girişte belirteç, girişten hemen sonra, ilk tamamlanan seansınızdan sonra gelen takip sorusundan önce gönderilir; bu nedenle atıf genellikle Standart olur.',
+        },
+        {
+          label: 'Ayrıntılı atıf (yalnızca izlemeye izin verirseniz):',
+          body: 'Ayrıntılı atıf, Apple sağladığında reklama dokunduğunuz veya reklamı görüntülediğiniz tarih ve saati de içerebilir. Bu yalnızca belirteç oluşturulduğunda uygulama için takibe zaten izin verilmişse mümkündür: örneğin belirteç gönderilmeden önce Reklam ölçümü altında açıklanan mevcut ATT isteminde takibe izin verdiyseniz (uygulamanın önceki bir sürümünde verdiğiniz izin dahil) veya önceki bir girişim tamamlanmadığı için hesabınız için henüz bir belirteç gönderilmemişken takibe daha sonra izin verirseniz. Takibe izin vermek ek bir istem göstermez. Uygulama, 18 yaşın altında bir yaş paylaşan kişilere takip sormaz; bu nedenle Ayrıntılı atıf onlar için yalnızca yaşlarını paylaşmadan önce uygulama için takibe zaten izin verilmişse geçerli olabilir.',
+        },
+        {
+          label: 'Kullanılmayanlar:',
+          body: 'Apple Ads atfı Identifier for Advertisers (IDFA) kullanmaz ve yeni bir izin eklemez. E-posta adresinizi, adınızı, odak geçmişinizi, etiket adlarını, seans notlarını veya Focus Protection seçimlerini göndermez.',
+        },
+        {
+          label: 'Saklama ve silme:',
+          body: 'RevenueCat, atfı hesabınıza bağlı satın alma kaydıyla birlikte o kayıt var olduğu sürece tutar. Hesabınızı sildiğinizde RevenueCat’ten atıf dahil o kaydı kalıcı olarak silmesini isteriz. Apple, kendi Apple Ads verilerini Apple’ın gizlilik politikasına göre işler.',
+        },
+      ],
+      learnMore: 'Daha fazla bilgi:',
+      revenueCatLinkLabel: 'RevenueCat Privacy Policy',
+      appleLinkLabel: 'Apple Reklamcılığı ve Gizlilik',
     },
     appStoreUpdates: {
       title: 'App Store güncellemeleri',
@@ -552,7 +587,7 @@ export const trMessages: PulseMessages = {
     },
     children: {
       title: 'Çocuklar',
-      body: `${PULSE_APP_NAME}, yukarıda açıklandığı gibi bir hesabın senkronize olmak için ihtiyaç duyduğunun ötesinde çocuklardan bilerek kişisel bilgi toplamaz. Ürün analitiği sinyalleri anonimdir ve kişisel içerik içermez. iOS 1.17’den itibaren Apple’ın Declared Age Range sayfası üzerinden 18 yaşın altında bir yaş paylaşan kişiler reklam için asla ölçülmez ve App Tracking Transparency istemi yalnızca 18 yaşında veya daha büyük olduklarını paylaşan kişilere gösterilir.`,
+      body: `${PULSE_APP_NAME}, yukarıda açıklandığı gibi bir hesabın senkronize olmak için ihtiyaç duyduğunun ötesinde çocuklardan bilerek kişisel bilgi toplamaz. Ürün analitiği sinyalleri anonimdir ve kişisel içerik içermez. iOS 1.17’den itibaren Apple’ın Declared Age Range sayfası üzerinden 18 yaşın altında bir yaş paylaşan kişiler Meta, TikTok veya Google tarafından reklam için asla ölçülmez ve iOS 26 veya sonrasında App Tracking Transparency istemi yalnızca 18 yaşında veya daha büyük olduklarını paylaşan kişilere gösterilir. iOS 1.25’ten itibaren takip izni gerektirmeyen Standart Apple Ads atfı, 18 yaşın altındaki kişiler dahil giriş yapmış her iPhone kullanıcısı için geçerlidir. Uygulama 18 yaşın altında bir yaş paylaşan kişilere takip sormadığından, Ayrıntılı atıf onlar için yalnızca yaşlarını paylaşmadan önce uygulama için takibe zaten izin verilmişse geçerlidir.`,
     },
     privacyRights: {
       title: 'Gizlilik haklarınız (GDPR ve KVKK dahil)',

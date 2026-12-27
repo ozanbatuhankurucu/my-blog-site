@@ -1,27 +1,22 @@
-/** Former Pomodoro marketing locales redirected to English pages (iOS 1.13 keeps 7 languages). */
+/** Former Pomodoro marketing locales redirected to English pages (iOS 1.25 ships 13 languages). */
 const PULSE_RETIRED_LOCALES = [
   'id',
   'ms',
   'ca',
   'cs',
   'da',
-  'es',
   'fr',
   'hr',
-  'it',
   'lt',
   'hu',
   'nl',
   'nb',
-  'pl',
   'pt-BR',
-  'pt-PT',
   'ro',
   'sk',
   'sl',
   'fi',
   'sv',
-  'vi',
   'el',
   'bg',
   'kk',
@@ -40,10 +35,22 @@ const PULSE_RETIRED_LOCALES = [
   'te',
   'kn',
   'ml',
-  'th',
 ]
 
-const PULSE_SUPPORTED_LOCALES_WITH_PREFIX = ['tr', 'de', 'ja', 'ko', 'zh-Hans', 'zh-Hant']
+const PULSE_SUPPORTED_LOCALES_WITH_PREFIX = [
+  'tr',
+  'de',
+  'ja',
+  'ko',
+  'zh-Hans',
+  'zh-Hant',
+  'es',
+  'pt-PT',
+  'it',
+  'pl',
+  'th',
+  'vi',
+]
 
 const PULSE_PATH_SUFFIXES = ['', '/support', '/privacy']
 

@@ -12,12 +12,39 @@ import {
 } from './locales'
 import { getPulseMessages } from './messages'
 
+function getPulseHeroImage(locale: PulseLocale) {
+  return `${getPulseImageDir(locale)}/hero.png`
+}
+
+function createPulseOpenGraph(
+  locale: PulseLocale,
+  pathSuffix: PulsePathSuffix,
+  title: string,
+  description: string,
+): Metadata['openGraph'] {
+  return {
+    title,
+    description,
+    url: `${SITE_URL}${getPulseAppPath(locale, pathSuffix)}`,
+    type: 'website',
+    locale: PULSE_LOCALE_CONFIG[locale].openGraphLocale,
+    alternateLocale: getPulseAlternateOpenGraphLocales(locale),
+    siteName: `${SITE_CONFIG.name} Blog`,
+    images: [
+      {
+        url: getPulseHeroImage(locale),
+        width: 1024,
+        height: 640,
+        alt: getPulseMessages(locale).landing.heroImageAlt,
+      },
+    ],
+  }
+}
+
 export function createPulseLandingMetadata(locale: PulseLocale): Metadata {
   const messages = getPulseMessages(locale).landing
-  const config = PULSE_LOCALE_CONFIG[locale]
   const path = getPulseAppPath(locale)
-  const imageDir = getPulseImageDir(locale)
-  const heroImage = `${imageDir}/hero.png`
+  const heroImage = getPulseHeroImage(locale)
 
   return {
     title: messages.metaTitle,
@@ -26,23 +53,7 @@ export function createPulseLandingMetadata(locale: PulseLocale): Metadata {
       canonical: `${SITE_URL}${path}`,
       languages: getPulseLanguageAlternates(),
     },
-    openGraph: {
-      title: messages.metaTitle,
-      description: messages.metaDescription,
-      url: `${SITE_URL}${path}`,
-      type: 'website',
-      locale: config.openGraphLocale,
-      alternateLocale: getPulseAlternateOpenGraphLocales(locale),
-      siteName: `${SITE_CONFIG.name} Blog`,
-      images: [
-        {
-          url: heroImage,
-          width: 1024,
-          height: 640,
-          alt: messages.heroImageAlt,
-        },
-      ],
-    },
+    openGraph: createPulseOpenGraph(locale, '', messages.metaTitle, messages.metaDescription),
     twitter: {
       card: 'summary_large_image',
       title: messages.metaTitle,
@@ -63,6 +74,7 @@ export function createPulseSupportMetadata(locale: PulseLocale): Metadata {
       canonical: `${SITE_URL}${path}`,
       languages: getPulseLanguageAlternates('support'),
     },
+    openGraph: createPulseOpenGraph(locale, 'support', messages.metaTitle, messages.metaDescription),
     robots: {
       index: true,
       follow: true,
@@ -81,6 +93,7 @@ export function createPulsePrivacyMetadata(locale: PulseLocale): Metadata {
       canonical: `${SITE_URL}${path}`,
       languages: getPulseLanguageAlternates('privacy'),
     },
+    openGraph: createPulseOpenGraph(locale, 'privacy', messages.metaTitle, messages.metaDescription),
     robots: {
       index: true,
       follow: true,
@@ -91,7 +104,6 @@ export function createPulsePrivacyMetadata(locale: PulseLocale): Metadata {
 export function createPulseSoftwareJsonLd(locale: PulseLocale, featureList?: string[]) {
   const messages = getPulseMessages(locale).landing
   const path = getPulseAppPath(locale)
-  const imageDir = getPulseImageDir(locale)
 
   return {
     '@context': 'https://schema.org',
@@ -110,7 +122,7 @@ export function createPulseSoftwareJsonLd(locale: PulseLocale, featureList?: str
       url: SITE_URL,
     },
     featureList,
-    screenshot: `${SITE_URL}${imageDir}/hero.png`,
+    screenshot: `${SITE_URL}${getPulseHeroImage(locale)}`,
   }
 }
 

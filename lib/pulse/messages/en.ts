@@ -25,7 +25,7 @@ export const enMessages: PulseMessages = {
       platformLabel: 'Platforms',
       platformValue: 'iPhone & Mac',
       languagesLabel: 'Languages',
-      languagesValue: '7 languages',
+      languagesValue: '13 languages',
       dataLabel: 'Sync',
       dataValue: 'Offline-first',
       builtWithLabel: 'Built with',
@@ -36,7 +36,7 @@ export const enMessages: PulseMessages = {
       title: 'Your timer is there when you need it—and gone when you do not.',
       description: `On Mac, open ${PULSE_APP_NAME} from the menu bar, choose a session, and close the popover. On iPhone, start Focus from Home and keep going with Live Activities on supported devices. The timer keeps working while you do.`,
       caption:
-        'Focus and break timers, Daily Focus Goals, Focus History, streak tracking, 7-language localization, and optional completion alerts.',
+        'Focus and break timers, Daily Focus Goals, Focus History, streak tracking, 13-language localization, and optional completion alerts.',
     },
     rhythm: {
       eyebrow: 'A rhythm you control',
@@ -64,7 +64,7 @@ export const enMessages: PulseMessages = {
         title: 'Customisation',
         badge: 'Your rules',
         description:
-          'Flexible durations, Daily Focus Goals, completion sounds and animations, 7 UI languages, and appearance preferences.',
+          'Flexible durations, Daily Focus Goals, completion sounds and animations, 13 UI languages, and appearance preferences.',
         imageFile: 'settings.png',
         alt: `${PULSE_APP_NAME} settings for durations, completion alerts, language, and goals`,
       },
@@ -83,7 +83,7 @@ export const enMessages: PulseMessages = {
       description: `Choose from six calm completion sounds and six animal celebrations, or turn either one off. ${PULSE_APP_NAME} shows the right message when a Focus, Short Break, or Long Break session ends.`,
       items: [
         'Session-aware completion title and subtitle',
-        'UI in 7 languages with system-language default',
+        'UI in 13 languages with system-language default',
         'Language and appearance preferences on each device',
         'Optional notifications and Live Activities on iPhone',
       ],
@@ -114,7 +114,7 @@ export const enMessages: PulseMessages = {
         {
           title: 'Speaks your language',
           description:
-            'Full UI in English, Turkish, German, Japanese, Korean, Simplified Chinese, and Traditional Chinese, with system-language default and manual override in Settings.',
+            'Full UI in English, Turkish, German, Japanese, Korean, Simplified Chinese, Traditional Chinese, Spanish, Portuguese (Portugal), Italian, Polish, Thai, and Vietnamese, with system-language default and manual override in Settings.',
         },
       ],
     },
@@ -173,7 +173,7 @@ export const enMessages: PulseMessages = {
         {
           question: 'How do I change language and appearance?',
           answer:
-            'In Settings, choose Language (System or a supported language) and Appearance (System, Light, or Dark). These preferences stay on each device and are not synced. Supported languages are English, Turkish, German, Japanese, Korean, Simplified Chinese, and Traditional Chinese.',
+            'In Settings, choose Language (System or a supported language) and Appearance (System, Light, or Dark). These preferences stay on each device and are not synced. Supported languages are English, Turkish, German, Japanese, Korean, Simplified Chinese, Traditional Chinese, Spanish, Portuguese (Portugal), Italian, Polish, Thai, and Vietnamese.',
         },
       ],
     },
@@ -393,7 +393,7 @@ export const enMessages: PulseMessages = {
         {
           question: 'What does account deletion affect?',
           answer:
-            'Synced cloud data for that account is removed, Sign in with Apple authorization is revoked when stored, the purchase record linked to your account is asked to be deleted from our purchase provider, and the account’s data is removed from the device where you delete it. Local copies on other devices can no longer sync; remove the app or clear them there if needed. Provider backups may retain deleted data for a limited recovery window. Apple keeps its own App Store transaction records. Deleting your Pomodoro account does not cancel an App Store subscription.',
+            'Synced cloud data for that account is removed, Sign in with Apple authorization is revoked when stored, the purchase record linked to your account (including any Apple Ads attribution stored with it) is asked to be deleted from our purchase provider, and the account’s data is removed from the device where you delete it. Local copies on other devices can no longer sync; remove the app or clear them there if needed. Provider backups may retain deleted data for a limited recovery window. Apple keeps its own App Store transaction records. Deleting your Pomodoro account does not cancel an App Store subscription.',
         },
         {
           question: 'How do I export my data?',
@@ -419,13 +419,13 @@ export const enMessages: PulseMessages = {
   },
   privacy: {
     metaTitle: `${PULSE_APP_NAME} Privacy Policy`,
-    metaDescription: `Privacy policy for ${PULSE_APP_NAME}, covering Apple and Google sign-in, cloud sync, the iOS 1.17 Pomodoro Pro subscription via RevenueCat, Focus Protection, TelemetryDeck analytics, iPhone advertising measurement, account deletion, and privacy rights.`,
+    metaDescription: `Privacy policy for ${PULSE_APP_NAME}, covering Apple and Google sign-in, cloud sync, the iOS 1.17 Pomodoro Pro subscription via RevenueCat, Focus Protection, TelemetryDeck analytics, iPhone advertising measurement, Apple Ads attribution via RevenueCat, account deletion, and privacy rights.`,
     title: 'Privacy Policy',
     subtitle: `${PULSE_APP_NAME} — Pomodoro timer for Mac, iPhone, and iPad`,
-    lastUpdated: 'Last updated: 11 December 2026',
+    lastUpdated: 'Last updated: 27 December 2026',
     summary: {
       title: 'Summary',
-      body: `When you sign in with Apple or Google, your account keeps your focus history, daily goals, and timer settings in sync between your Mac and iPhone. We store only what the app needs for that: your email address, an account identifier, and the focus data you create. We never sell your account or focus data. Starting with iOS 1.17, Pomodoro Pro on iPhone is required to use the main app; Apple processes App Store payments, and RevenueCat keeps purchase and entitlement status linked to your account so Pro works wherever you sign in. Focus Protection’s app choices never leave your iPhone. You can export your data or delete your account at any time from Settings, or from the account menu on the iPhone paywall. Separately, the app may send privacy-preserving product analytics through TelemetryDeck. Starting with iOS 1.17, the iPhone app may also measure whether our own ads lead to installs and subscriptions, as described in Advertising measurement below. The Mac app does not include those advertising measurement kits. Starting with iOS 1.21, a running timer can also be shared live between your signed-in iPhone and iPad, using push messages delivered by Apple, as described under Shared timer below.`,
+      body: `When you sign in with Apple or Google, your account keeps your focus history, daily goals, and timer settings in sync between your Mac and iPhone. We store only what the app needs for that: your email address, an account identifier, and the focus data you create. We never sell your account or focus data. Starting with iOS 1.17, Pomodoro Pro on iPhone is required to use the main app; Apple processes App Store payments, and RevenueCat keeps purchase and entitlement status linked to your account so Pro works wherever you sign in. Focus Protection’s app choices never leave your iPhone. You can export your data or delete your account at any time from Settings, or from the account menu on the iPhone paywall. Separately, the app may send privacy-preserving product analytics through TelemetryDeck. Starting with iOS 1.17, the iPhone app may also measure whether our own ads lead to installs and subscriptions, as described in Advertising measurement below. The Mac app does not include those advertising measurement kits. Starting with iOS 1.25, after you sign in on iPhone, the app also sends an Apple Ads attribution token generated by Apple, together with your account ID, to RevenueCat so we can see whether an install came from one of our Apple Ads campaigns, as described in Apple Ads attribution below. Starting with iOS 1.21, a running timer can also be shared live between your signed-in iPhone and iPad, using push messages delivered by Apple, as described under Shared timer below.`,
     },
     localData: {
       title: 'Data stored on your device',
@@ -456,16 +456,16 @@ export const enMessages: PulseMessages = {
         '(database and authentication) in the European Union. Sign-in is handled by',
       orWord: 'or',
       bodyAfterProviders:
-        ', depending on the option you choose. Pomodoro Pro purchases and entitlements on iPhone are managed with',
+        ', depending on the option you choose. Pomodoro Pro purchases and entitlements on iPhone, and starting with iOS 1.25 Apple Ads attribution, are managed with',
       bodyAfterRevenueCat:
-        '(see Purchases below). Shared-timer updates for iPhone and iPad are sent from our Supabase servers through the Apple Push Notification service. Advertising measurement processors used on iPhone are described under Advertising measurement. Data is encrypted in transit, and access is restricted so each account can read only its own data.',
+        '(see Purchases and Apple Ads attribution below). Shared-timer updates for iPhone and iPad are sent from our Supabase servers through the Apple Push Notification service. Advertising measurement processors used on iPhone are described under Advertising measurement. Data is encrypted in transit, and access is restricted so each account can read only its own data.',
     },
     purchases: {
       title: 'Purchases and subscriptions (iPhone)',
       bodyBeforeRevenueCat:
         'Starting with iOS 1.17, Pomodoro Pro on iPhone is sold through the App Store as Monthly and Annual auto-renewable subscriptions. Eligible Apple Accounts may receive a short introductory free trial on Annual only; Monthly has no trial. Lifetime and Limited Annual are no longer offered for new purchase, but existing Lifetime and Limited Annual entitlements continue to unlock Pro. Apple’s StoreKit processes App Store payments and trial eligibility, and we never receive your payment card details. To verify subscription status, manage entitlements, restore previous purchases, and sync eligible purchase rights across supported devices for your signed-in account, the app shares your account ID with',
       bodyAfterRevenueCat:
-        ', which keeps purchase and entitlement history (products, purchase and renewal dates, trial or subscription status, and lifetime unlock) linked to that ID. This purchase record is used to grant and restore Pro access. Separately, when advertising measurement is active on iPhone, purchase-related conversion events may be sent as described under Advertising measurement. Nothing is sent to RevenueCat before you sign in.',
+        ', which keeps purchase and entitlement history (products, purchase and renewal dates, trial or subscription status, and lifetime unlock) linked to that ID. This purchase record is used to grant and restore Pro access. Separately, when advertising measurement is active on iPhone, purchase-related conversion events may be sent as described under Advertising measurement. Starting with iOS 1.25, RevenueCat also receives the Apple Ads attribution token and keeps the resulting campaign attribution with the same purchase record, as described under Apple Ads attribution. Nothing is sent to RevenueCat before you sign in.',
     },
     focusProtection: {
       title: 'Focus Protection (iPhone)',
@@ -476,11 +476,12 @@ export const enMessages: PulseMessages = {
       items: [
         'Your synced data is kept for as long as your account exists.',
         'Shared-timer push tokens are removed when you sign out on that device, when Apple reports them as no longer valid, or after 60 days without being refreshed. The shared timer record is kept while your account exists and holds only the latest session.',
-        'Delete account permanently deletes your account and all synced data from our live database, revokes the app’s Sign in with Apple authorization when one is stored, asks RevenueCat to delete the purchase record linked to your account, and removes that account’s data from the device you delete it on. On iOS 1.17 you can reach Delete Account from Settings → Account, or from the account menu on the paywall even without an active subscription. Local copies on your other devices can no longer sync and stay there until you delete the app on those devices, or remove them from the sign-in screen when it offers to.',
+        'Delete account permanently deletes your account and all synced data from our live database, revokes the app’s Sign in with Apple authorization when one is stored, asks RevenueCat to delete the purchase record linked to your account (including any Apple Ads attribution stored with it), and removes that account’s data from the device you delete it on. On iOS 1.17 you can reach Delete Account from Settings → Account, or from the account menu on the paywall even without an active subscription. Local copies on your other devices can no longer sync and stay there until you delete the app on those devices, or remove them from the sign-in screen when it offers to.',
         'Our database provider keeps daily backups for 7 days. Deleted data may remain in those backups until they expire; backups are used only for disaster recovery. We may also keep an encrypted weekly backup for up to 90 days for the same purpose.',
         'Deleting your account does not cancel an App Store subscription; manage or cancel it in your Apple Account settings. Apple keeps its own record of your App Store transactions.',
         'Signing out does not delete your synced data; it only removes that device’s shared-timer push tokens. Changes that have not synced yet stay on the device until the same account signs in again.',
         'Product analytics records are handled by TelemetryDeck under its retention practices and are not used to restore your focus history. Advertising measurement partners retain event data under their own policies.',
+        'Apple Ads attribution (iPhone, starting with iOS 1.25) is kept by RevenueCat with the purchase record linked to your account for as long as that record exists. Signing out does not remove it. When you delete your account, we ask RevenueCat to permanently delete that record, including the attribution; RevenueCat processes deletion requests asynchronously. The attribution token itself expires 24 hours after Apple generates it.',
       ],
     },
     export: {
@@ -500,7 +501,7 @@ export const enMessages: PulseMessages = {
     advertising: {
       title: 'Advertising measurement (iPhone, starting with iOS 1.17)',
       intro:
-        'We advertise Pomodoro on platforms such as Google, Instagram, and TikTok. The app does not show ads. Starting with iOS 1.17, the iPhone app includes Google Analytics for Firebase, the Meta SDK, and the TikTok Events SDK so we can measure whether our own ads lead to installs, onboarding completion, paywall views, trials, and subscriptions. These kits are linked only to the iPhone app, not to Mac.',
+        'We advertise Pomodoro on platforms such as Google, Instagram, and TikTok. The app does not show ads. Starting with iOS 1.17, the iPhone app includes Google Analytics for Firebase, the Meta SDK, and the TikTok Events SDK so we can measure whether our own ads lead to installs, onboarding completion, paywall views, trials, and subscriptions. These kits are linked only to the iPhone app, not to Mac. Apple Ads attribution through RevenueCat, added in iOS 1.25, works differently and is described in its own section below.',
       items: [
         {
           label: 'For everyone (no tracking):',
@@ -508,7 +509,7 @@ export const enMessages: PulseMessages = {
         },
         {
           label: 'Only if you allow tracking:',
-          body: 'After your first completed Focus or Stopwatch session, the app asks for App Tracking Transparency. On iOS 17 through iOS 25, the ATT prompt is shown directly. On iOS 26 or later, Apple’s Declared Age Range sheet is shown first, and the ATT prompt follows only if you share that you are 18 or older. If you allow tracking, the in-app moments below may also be sent to Meta, TikTok, and Google. Data used for tracking when you allow it includes Device ID (IDFA), Product Interaction, Coarse Location, and Purchase History, along with app-scoped device identifiers (such as the identifier for vendor) and basic device information (such as model, OS version, language, time zone, and IP address) so those partners can match them to interactions with our ads. No new data types were added in this version. You can change your choice later in iOS Settings → Privacy & Security → Tracking. Every feature of the app works the same whatever you choose. Ad personalization is always turned off in our Firebase configuration.',
+          body: 'After your first completed Focus or Stopwatch session, the app asks for App Tracking Transparency. On iOS 17 through iOS 25, the ATT prompt is shown directly. On iOS 26 or later, Apple’s Declared Age Range sheet is shown first, and the ATT prompt follows only if you share that you are 18 or older. If you allow tracking, the in-app moments below may also be sent to Meta, TikTok, and Google. Data used for tracking when you allow it includes Device ID (IDFA), Product Interaction, Coarse Location, and Purchase History, along with app-scoped device identifiers (such as the identifier for vendor) and basic device information (such as model, OS version, language, time zone, and IP address) so those partners can match them to interactions with our ads. No new data types were added in this version. You can change your choice later in iOS Settings → Privacy & Security → Tracking. Every feature of the app works the same whatever you choose. Ad personalization is always turned off in our Firebase configuration. Starting with iOS 1.25, allowing tracking can also make Apple Ads attribution Detailed, as described under Apple Ads attribution.',
         },
         {
           label: 'The in-app moments:',
@@ -516,17 +517,51 @@ export const enMessages: PulseMessages = {
         },
         {
           label: 'What is never sent:',
-          body: 'What is never sent to advertising measurement partners: your email address, name, Pomodoro account ID, focus history contents, tag names, session notes, or Focus Protection choices.',
+          body: 'What is never sent to advertising measurement partners: your email address, name, Pomodoro account ID, focus history contents, tag names, session notes, or Focus Protection choices. RevenueCat, which manages Pomodoro Pro purchases, receives your account ID together with the Apple Ads attribution token, as described under Apple Ads attribution.',
         },
         {
           label: 'Where measurement is off:',
-          body: 'Meta and TikTok receive no data from people who share an age under 18, who decline the age or ATT prompt, installs from TestFlight or App Review, and App Store accounts from the European Economic Area, the United Kingdom, and Switzerland. For those users, Google Analytics for Firebase runs with all advertising consents denied. Install attribution for all users can still happen through Apple’s SKAdNetwork, which is privacy-preserving: Apple sends aggregated, anonymized install postbacks to ad networks (including TikTok and Meta). Google Analytics for Firebase sets the SKAdNetwork conversion values.',
+          body: 'Meta and TikTok receive no data from people who share an age under 18, who decline the age or ATT prompt, installs from TestFlight or App Review, and App Store accounts from the European Economic Area, the United Kingdom, and Switzerland. For those users, Google Analytics for Firebase runs with all advertising consents denied. Install attribution for all users can still happen through Apple’s SKAdNetwork, which is privacy-preserving: Apple sends aggregated, anonymized install postbacks to ad networks (including TikTok and Meta). Google Analytics for Firebase sets the SKAdNetwork conversion values. Standard Apple Ads attribution through RevenueCat is not limited by these exclusions; see Apple Ads attribution below.',
         },
       ],
       learnMore: 'Learn more:',
       googleLinkLabel: 'How Google uses information from apps that use its services',
       metaLinkLabel: 'Meta Privacy Policy',
       tiktokLinkLabel: 'TikTok Privacy Policy',
+    },
+    appleAdsAttribution: {
+      title: 'Apple Ads attribution (iPhone, starting with iOS 1.25)',
+      intro:
+        'We also advertise Pomodoro with Apple Ads on the App Store. Starting with iOS 1.25, the iPhone app uses RevenueCat, which already manages Pomodoro Pro purchases, to learn whether an install came from one of our Apple Ads campaigns, so we can see which campaigns lead to trials and subscriptions. This uses Apple’s AdServices framework through the RevenueCat SDK (version 5.98.0). The Mac app does not use Apple Ads attribution.',
+      items: [
+        {
+          label: 'What is sent, and when:',
+          body: 'After you sign in on iPhone, Apple’s AdServices framework generates an attribution token on your device that is valid for 24 hours. The app sends this token to RevenueCat together with your Pomodoro account ID, the same identifier RevenueCat already uses for your purchases. Like every request from the RevenueCat SDK, this request also includes the app’s identifier for vendor (IDFV) and basic device information (such as model and OS version). Nothing is sent before you sign in. If you are already signed in when you update to iOS 1.25, the token is sent the first time you open the updated app. The token is sent at most once for each account on each installation of the app.',
+        },
+        {
+          label: 'What RevenueCat receives from Apple:',
+          body: 'RevenueCat uses the token to request the attribution record from Apple. If the install came from one of our Apple Ads campaigns, RevenueCat stores the values Apple returns, such as the campaign, ad group, keyword, ad, and the campaign’s country or region, with the customer record linked to your account, so trials, subscriptions, and renewals can be attributed to that campaign. If the install did not come from Apple Ads, or Apple cannot match it, no campaign is recorded.',
+        },
+        {
+          label: 'Standard attribution (no tracking permission needed):',
+          body: 'Standard attribution does not require App Tracking Transparency (ATT) permission. It is used whatever your tracking choice, including when you decline tracking or are never asked, and it is not limited by the age, region, or TestFlight exclusions described under Advertising measurement. For a new sign-in, the token is sent right after sign-in, before the tracking question that follows your first completed session, so the attribution is usually Standard.',
+        },
+        {
+          label: 'Detailed attribution (only if you allow tracking):',
+          body: 'Detailed attribution can also include the date and time you tapped or viewed the ad, when Apple provides it. It is possible only if tracking is already allowed for the app when the token is generated: for example, if you allowed tracking in the existing ATT prompt described under Advertising measurement before the token is sent (including in an earlier version of the app), or if you allow it later while no token has been sent for your account yet because an earlier attempt did not complete. Allowing tracking does not show any additional prompt. The app does not ask people who share an age under 18 for tracking, so Detailed attribution can apply to them only if tracking was already allowed for the app before they shared their age.',
+        },
+        {
+          label: 'What is not used:',
+          body: 'Apple Ads attribution does not use the Identifier for Advertisers (IDFA) and does not add any new permission. It does not send your email address, name, focus history, tag names, session notes, or Focus Protection choices.',
+        },
+        {
+          label: 'Retention and deletion:',
+          body: 'RevenueCat keeps the attribution with the purchase record linked to your account for as long as that record exists. When you delete your account, we ask RevenueCat to permanently delete that record, including the attribution. Apple handles its own Apple Ads data under Apple’s privacy policy.',
+        },
+      ],
+      learnMore: 'Learn more:',
+      revenueCatLinkLabel: 'RevenueCat Privacy Policy',
+      appleLinkLabel: 'Apple Advertising & Privacy',
     },
     appStoreUpdates: {
       title: 'App Store updates',
@@ -552,7 +587,7 @@ export const enMessages: PulseMessages = {
     },
     children: {
       title: 'Children',
-      body: `${PULSE_APP_NAME} does not knowingly collect personal information from children beyond what an account needs to sync, as described above. Product analytics signals are anonymous and do not include personal content. Starting with iOS 1.17, people who share an age under 18 through Apple’s Declared Age Range sheet are never measured for advertising, and the App Tracking Transparency prompt is only shown to people who share that they are 18 or older.`,
+      body: `${PULSE_APP_NAME} does not knowingly collect personal information from children beyond what an account needs to sync, as described above. Product analytics signals are anonymous and do not include personal content. Starting with iOS 1.17, people who share an age under 18 through Apple’s Declared Age Range sheet are never measured for advertising by Meta, TikTok, or Google, and on iOS 26 or later the App Tracking Transparency prompt is only shown to people who share that they are 18 or older. Starting with iOS 1.25, Standard Apple Ads attribution, which does not require tracking permission, applies to every signed-in iPhone user, including people under 18. Because the app does not ask people who share an age under 18 for tracking, Detailed attribution applies to them only if tracking was already allowed for the app before they shared their age.`,
     },
     privacyRights: {
       title: 'Your privacy rights (including GDPR and KVKK)',

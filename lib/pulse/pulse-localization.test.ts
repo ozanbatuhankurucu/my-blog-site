@@ -30,12 +30,15 @@ const SUPPORT_SECTIONS = [
   'accountPrivacy',
 ] as const
 
-const EXPECTED_LOCALE_COUNT = 7
+const EXPECTED_LOCALE_COUNT = 13
 const EXPECTED_ROUTE_COUNT = EXPECTED_LOCALE_COUNT * PAGES.length
 
 describe('Pulse locales', () => {
-  it(`supports exactly ${EXPECTED_LOCALE_COUNT} locales matching iOS 1.13`, () => {
-    assert.deepEqual([...PULSE_LOCALES], ['en', 'tr', 'de', 'ja', 'ko', 'zh-Hans', 'zh-Hant'])
+  it(`supports exactly ${EXPECTED_LOCALE_COUNT} locales matching iOS 1.25`, () => {
+    assert.deepEqual(
+      [...PULSE_LOCALES],
+      ['en', 'tr', 'de', 'ja', 'ko', 'zh-Hans', 'zh-Hant', 'es', 'pt-PT', 'it', 'pl', 'th', 'vi']
+    )
     assert.equal(PULSE_LOCALES.length, EXPECTED_LOCALE_COUNT)
   })
 
@@ -52,6 +55,12 @@ describe('Pulse locales', () => {
     assert.equal(getPulseAppPath('ko'), '/ko/pomodoro-work-study-timer')
     assert.equal(getPulseAppPath('zh-Hans'), '/zh-Hans/pomodoro-work-study-timer')
     assert.equal(getPulseAppPath('zh-Hant', 'privacy'), '/zh-Hant/pomodoro-work-study-timer/privacy')
+    assert.equal(getPulseAppPath('es', 'privacy'), '/es/pomodoro-work-study-timer/privacy')
+    assert.equal(getPulseAppPath('pt-PT', 'support'), '/pt-PT/pomodoro-work-study-timer/support')
+    assert.equal(getPulseAppPath('it'), '/it/pomodoro-work-study-timer')
+    assert.equal(getPulseAppPath('pl', 'privacy'), '/pl/pomodoro-work-study-timer/privacy')
+    assert.equal(getPulseAppPath('th', 'support'), '/th/pomodoro-work-study-timer/support')
+    assert.equal(getPulseAppPath('vi', 'privacy'), '/vi/pomodoro-work-study-timer/privacy')
   })
 
   it(`resolves all ${EXPECTED_ROUTE_COUNT} page/locale route combinations`, () => {
@@ -80,6 +89,9 @@ describe('Pulse locales', () => {
         assert.equal(alternates[tag], `${SITE_URL}${getPulseAppPath(locale, suffix)}`)
       }
 
+      assert.equal(alternates.es, `${SITE_URL}${getPulseAppPath('es', suffix)}`)
+      assert.equal(alternates['pt-PT'], `${SITE_URL}${getPulseAppPath('pt-PT', suffix)}`)
+      assert.equal(Object.keys(alternates).length, EXPECTED_LOCALE_COUNT + 1)
       assert.equal(Object.keys(alternates).includes('fr-FR'), false)
       assert.equal(Object.keys(alternates).includes('ar'), false)
     }
@@ -91,6 +103,17 @@ describe('Pulse locales', () => {
     assert.equal(getPulseImageDir('ja'), '/images/pulse-pomodoro')
     assert.equal(getPulseImageDir('de'), '/images/pulse-pomodoro')
     assert.equal(getPulseImageDir('ko'), '/images/pulse-pomodoro')
+    assert.equal(getPulseImageDir('th'), '/images/pulse-pomodoro')
+  })
+
+  it('keeps the six iOS 1.25 languages out of the retired redirect list', () => {
+    for (const locale of ['es', 'pt-PT', 'it', 'pl', 'th', 'vi']) {
+      assert.equal(isPulseLocale(locale), true, locale)
+      assert.equal(isPulseRetiredLocale(locale), false, locale)
+    }
+    for (const locale of PULSE_LOCALES) {
+      assert.equal(isPulseRetiredLocale(locale), false, locale)
+    }
   })
 
   it('normalizes and negotiates locales with graceful English fallback', () => {
@@ -110,12 +133,23 @@ describe('Pulse locales', () => {
     assert.equal(normalizePulseLocale('tr-TR'), 'tr')
     assert.equal(normalizePulseLocale('ja-JP'), 'ja')
     assert.equal(normalizePulseLocale('ko-KR'), 'ko')
+    assert.equal(normalizePulseLocale('es-ES'), 'es')
+    assert.equal(normalizePulseLocale('es-MX'), 'es')
+    assert.equal(normalizePulseLocale('es-419'), 'es')
+    assert.equal(normalizePulseLocale('pt'), 'pt-PT')
+    assert.equal(normalizePulseLocale('pt-PT'), 'pt-PT')
+    assert.equal(normalizePulseLocale('pt-BR'), 'pt-PT')
+    assert.equal(normalizePulseLocale('it-IT'), 'it')
+    assert.equal(normalizePulseLocale('pl-PL'), 'pl')
+    assert.equal(normalizePulseLocale('th-TH'), 'th')
+    assert.equal(normalizePulseLocale('vi-VN'), 'vi')
     assert.equal(normalizePulseLocale('fr'), null)
-    assert.equal(normalizePulseLocale('pt-BR'), null)
     assert.equal(normalizePulseLocale('xx'), null)
     assert.equal(negotiatePulseLocale('de-DE,de;q=0.9,en;q=0.8'), 'de')
     assert.equal(negotiatePulseLocale('fr-FR,fr;q=0.9,en;q=0.8'), 'en')
     assert.equal(negotiatePulseLocale('ja-JP,ja;q=0.9'), 'ja')
+    assert.equal(negotiatePulseLocale('es-AR,es;q=0.9,en;q=0.8'), 'es')
+    assert.equal(negotiatePulseLocale('vi-VN,vi;q=0.9'), 'vi')
     assert.equal(negotiatePulseLocale('xx-YY'), 'en')
     assert.equal(negotiatePulseLocale(null), 'en')
   })
@@ -135,7 +169,7 @@ describe('Pulse message catalogs', () => {
       assert.equal(messages.landing.featureShowcases.length, 3)
       assert.equal(messages.landing.native.features.length, 4)
       assert.equal(messages.landing.history.items.length, 5)
-      assert.match(messages.landing.stats.languagesValue, /7/)
+      assert.match(messages.landing.stats.languagesValue, /13/)
       assert.ok(messages.privacy.lastUpdated.length > 0)
       assert.ok(messages.privacy.summary.body.length > 0)
       assert.ok(messages.privacy.localData.migrationSafety.length > 0)
@@ -148,6 +182,12 @@ describe('Pulse message catalogs', () => {
       assert.ok(messages.privacy.advertising.title.length > 0)
       assert.ok(messages.privacy.advertising.intro.length > 0)
       assert.equal(messages.privacy.advertising.items.length, 5)
+      assert.ok(messages.privacy.appleAdsAttribution.title.length > 0)
+      assert.ok(messages.privacy.appleAdsAttribution.intro.length > 0)
+      assert.equal(messages.privacy.appleAdsAttribution.items.length, 6)
+      assert.ok(messages.privacy.appleAdsAttribution.learnMore.length > 0)
+      assert.ok(messages.privacy.appleAdsAttribution.revenueCatLinkLabel.length > 0)
+      assert.ok(messages.privacy.appleAdsAttribution.appleLinkLabel.length > 0)
       assert.ok(messages.privacy.advertising.googleLinkLabel.length > 0)
       assert.ok(messages.privacy.advertising.metaLinkLabel.length > 0)
       assert.ok(messages.privacy.advertising.tiktokLinkLabel.length > 0)
@@ -199,20 +239,20 @@ describe('Pulse message catalogs', () => {
       )
       assert.match(
         privacy.purchases.bodyBeforeRevenueCat,
-        /Lifetime|Limited Annual|Limited-Annual|期間限定|한정|限时|限時|Sınırlı Yıllık|Lebenszeit|買い切り/i
+        /Lifetime|Limited Annual|Limited-Annual|期間限定|한정|限时|限時|Sınırlı Yıllık|Lebenszeit|買い切り|De por vida|Vitalício|A vita|Na zawsze|ตลอดชีพ|Trọn đời/i
       )
       assert.ok(privacy.contact.body.length > 0)
       assert.ok(privacy.children.body.length > 0)
       assert.ok(privacy.export.body.length > 0)
       assert.ok(privacy.onboarding.body.length > 0)
-      assert.match(privacy.privacyRights.title, /GDPR|KVKK|DSGVO|개인정보|隐私|隱私|プライバシー|Gizlilik|Datenschutz/i)
-      assert.match(privacy.focusProtection.body, /Screen Time|Bildschirmzeit|スクリーンタイム|스크린 타임|屏幕使用时间|螢幕使用時間|Ekran Süresi/i)
+      assert.match(privacy.privacyRights.title, /GDPR|KVKK|DSGVO|RGPD|RODO|개인정보|隐私|隱私|プライバシー|Gizlilik|Datenschutz/i)
+      assert.match(privacy.focusProtection.body, /Screen Time|Bildschirmzeit|スクリーンタイム|스크린 타임|屏幕使用时间|螢幕使用時間|Ekran Süresi|Tiempo de uso|Tempo de ecrã|Tempo di utilizzo|Czas przed ekranem|เวลาหน้าจอ|Thời gian sử dụng/i)
       assert.ok(support.pomodoroPro.items.length >= 7, `missing Pomodoro Pro FAQ in ${locale}`)
       assert.ok(support.purchases.items.length >= 6, `missing purchases FAQ in ${locale}`)
       assert.ok(support.focusProtection.items.length >= 3, `missing Focus Protection FAQ in ${locale}`)
       assert.ok(
         support.pomodoroPro.items.some((item) =>
-          /1\.17|subscription|Abonnement|abonelik|サブスクリプション|구독|订阅|訂閱/i.test(
+          /1\.17|subscription|Abonnement|abonelik|サブスクリプション|구독|订阅|訂閱|suscripción|assinatura|abbonamento|subskrypcj|การสมัครรับ|gói đăng ký/i.test(
             `${item.question} ${item.answer}`
           )
         ),
@@ -220,7 +260,7 @@ describe('Pulse message catalogs', () => {
       )
       assert.ok(
         support.pomodoroPro.items.some((item) =>
-          /Lifetime|Limited Annual|Limited-Annual|期間限定年間|한정 연간|限时年|限時年|Sınırlı Yıllık|Lebenszeit/i.test(
+          /Lifetime|Limited Annual|Limited-Annual|期間限定年間|한정 연간|限时年|限時年|Sınırlı Yıllık|Lebenszeit|De por vida|Vitalício|A vita|Na zawsze|ตลอดชีพ|Trọn đời/i.test(
             `${item.question} ${item.answer}`
           )
         ),
@@ -228,7 +268,7 @@ describe('Pulse message catalogs', () => {
       )
       assert.ok(
         support.pomodoroPro.items.some((item) =>
-          /free trial|ücretsiz deneme|kostenlose Testphase|kostenlose Testversion|無料トライアル|무료 체험|免费试用|免費試用|3-day|3.?g[uü]n|3.?Tage|3.?日|3.?일|3.?天/i.test(
+          /free trial|ücretsiz deneme|kostenlose Testphase|kostenlose Testversion|無料トライアル|무료 체험|免费试用|免費試用|prueba gratuita|avaliação gratuita|período experimental gratuito|prova gratuita|okres próbny|ทดลองใช้ฟรี|dùng thử miễn phí|3-day|3.?g[uü]n|3.?Tage|3.?日|3.?일|3.?天|3 días|3 dias|3 giorni|3 dni|3 วัน|3 ngày/i.test(
             `${item.question} ${item.answer}`
           )
         ),
@@ -243,7 +283,7 @@ describe('Pulse message catalogs', () => {
       assert.ok(
         support.accountPrivacy.items.some((item) => {
           const text = `${item.question} ${item.answer}`
-          return /Delete account|Hesabı sil|Konto löschen|アカウントを削除|계정 삭제|删除账户|删除帐户|刪除帳戶|刪除帳號|Delete Account/i.test(
+          return /Delete account|Hesabı sil|Konto löschen|アカウントを削除|계정 삭제|删除账户|删除帐户|刪除帳戶|刪除帳號|Delete Account|Eliminar cuenta|Apagar conta|Elimina account|Usuń konto|ลบบัญชี|Xóa tài khoản/i.test(
             text
           )
         }),
@@ -316,6 +356,115 @@ describe('Pulse message catalogs', () => {
         false,
         `obsolete optional Pro or 7-day trial copy in ${locale}`
       )
+    }
+  })
+})
+
+function collectCatalogShape(value: unknown, path: string, shape: Map<string, string>) {
+  if (typeof value === 'string') {
+    shape.set(path, 'string')
+    return
+  }
+  if (Array.isArray(value)) {
+    shape.set(path, `array:${value.length}`)
+    value.forEach((item, index) => collectCatalogShape(item, `${path}[${index}]`, shape))
+    return
+  }
+  if (value && typeof value === 'object') {
+    shape.set(path, 'object')
+    for (const [key, child] of Object.entries(value)) {
+      collectCatalogShape(child, path ? `${path}.${key}` : key, shape)
+    }
+  }
+}
+
+function collectStrings(value: unknown, path: string, strings: Map<string, string>) {
+  if (typeof value === 'string') {
+    strings.set(path, value)
+  } else if (Array.isArray(value)) {
+    value.forEach((item, index) => collectStrings(item, `${path}[${index}]`, strings))
+  } else if (value && typeof value === 'object') {
+    for (const [key, child] of Object.entries(value)) {
+      collectStrings(child, path ? `${path}.${key}` : key, strings)
+    }
+  }
+}
+
+describe('Pulse catalog parity across 13 languages', () => {
+  const englishShape = new Map<string, string>()
+  collectCatalogShape(getPulseMessages('en'), '', englishShape)
+  const englishStrings = new Map<string, string>()
+  collectStrings(getPulseMessages('en'), '', englishStrings)
+
+  it('gives every locale the same keys and list lengths as English, with no empty strings', () => {
+    for (const locale of PULSE_LOCALES) {
+      const shape = new Map<string, string>()
+      collectCatalogShape(getPulseMessages(locale), '', shape)
+      assert.deepEqual(Array.from(shape.entries()), Array.from(englishShape.entries()), `catalog shape differs for ${locale}`)
+
+      const strings = new Map<string, string>()
+      collectStrings(getPulseMessages(locale), '', strings)
+      for (const [path, text] of Array.from(strings)) {
+        assert.ok(text.trim().length > 0, `${locale} ${path} is empty`)
+        assert.equal(text.includes('\uFFFD'), false, `${locale} ${path} has a replacement character`)
+      }
+    }
+  })
+
+  it('does not fall back to English sentences in non-English catalogs', () => {
+    for (const locale of PULSE_LOCALES) {
+      if (locale === 'en') {
+        continue
+      }
+      const strings = new Map<string, string>()
+      collectStrings(getPulseMessages(locale), '', strings)
+      for (const [path, text] of Array.from(strings)) {
+        const english = englishStrings.get(path) ?? ''
+        if (english.length >= 40) {
+          assert.notEqual(text, english, `${locale} ${path} is still English`)
+        }
+      }
+    }
+  })
+
+  it('uses native scripts for Thai and Vietnamese', () => {
+    const thai = JSON.stringify(getPulseMessages('th'))
+    const vietnamese = JSON.stringify(getPulseMessages('vi'))
+    assert.ok((thai.match(/[\u0E00-\u0E7F]/g) ?? []).length > 5000, 'Thai catalog is missing Thai script')
+    assert.ok(
+      (vietnamese.match(/[ăâđêôơưạảấầẩẫậắằẳẵặẹẻẽếềểễệỉịọỏốồổỗộớờởỡợụủứừửữựỳỵỷỹ]/gi) ?? []).length > 2000,
+      'Vietnamese catalog is missing Vietnamese diacritics'
+    )
+    assert.equal(thai.normalize('NFC'), thai, 'Thai catalog is not NFC-normalized')
+    assert.equal(vietnamese.normalize('NFC'), vietnamese, 'Vietnamese catalog is not NFC-normalized')
+  })
+
+  it('discloses iOS 1.25 Apple Ads attribution consistently in every language', () => {
+    for (const locale of PULSE_LOCALES) {
+      const privacy = getPulseMessages(locale).privacy
+      const section = privacy.appleAdsAttribution
+      const sectionText = `${section.title} ${section.intro} ${section.items.map((item) => `${item.label} ${item.body}`).join(' ')}`
+
+      assert.match(privacy.lastUpdated, /27/, `${locale} revision date`)
+      assert.match(section.title, /1\.25/, `${locale} section title version`)
+      assert.match(section.title, /Apple Ads/, `${locale} section title`)
+      assert.match(section.intro, /RevenueCat/, `${locale} RevenueCat role`)
+      assert.match(section.intro, /5\.98\.0/, `${locale} SDK version`)
+      assert.match(section.intro, /AdServices/, `${locale} AdServices`)
+      assert.match(sectionText, /IDFA/, `${locale} IDFA statement`)
+      assert.match(sectionText, /ATT/, `${locale} ATT statement`)
+      assert.match(sectionText, /18/, `${locale} under-18 statement`)
+      assert.match(sectionText, /24/, `${locale} token lifetime or retention`)
+      assert.match(privacy.summary.body, /1\.25/, `${locale} summary mentions 1.25`)
+      assert.match(privacy.summary.body, /Apple Ads/, `${locale} summary mentions Apple Ads`)
+      assert.match(privacy.children.body, /1\.25/, `${locale} children section mentions 1.25`)
+      assert.match(privacy.purchases.bodyAfterRevenueCat, /Apple Ads/, `${locale} purchases mention attribution`)
+      assert.match(privacy.processors.bodyAfterProviders, /Apple Ads/, `${locale} processors mention attribution`)
+      assert.ok(
+        privacy.retention.items.some((item) => /Apple Ads/.test(item) && /RevenueCat/.test(item)),
+        `${locale} retention covers attribution`
+      )
+      assert.match(privacy.metaDescription, /Apple Ads/, `${locale} meta description`)
     }
   })
 })

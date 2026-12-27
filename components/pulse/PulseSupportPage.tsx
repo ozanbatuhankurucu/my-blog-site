@@ -51,7 +51,7 @@ export function PulseSupportPage({ locale }: PulseSupportPageProps) {
       </div>
 
       <header className='mb-10'>
-        <h1 className='font-mono text-3xl md:text-4xl font-medium text-text-primary mb-4'>{messages.title}</h1>
+        <h1 className='font-mono text-3xl md:text-4xl font-medium text-text-primary mb-4 break-words'>{messages.title}</h1>
         <p className='text-text-secondary text-lg leading-relaxed'>{renderAppNameEmphasis(messages.intro)}</p>
       </header>
 

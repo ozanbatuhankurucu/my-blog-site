@@ -25,7 +25,7 @@ export const koMessages: PulseMessages = {
       platformLabel: '플랫폼',
       platformValue: 'iPhone & Mac',
       languagesLabel: '언어',
-      languagesValue: '7개 언어',
+      languagesValue: '13개 언어',
       dataLabel: '동기화',
       dataValue: '오프라인 우선',
       builtWithLabel: '기술',
@@ -36,7 +36,7 @@ export const koMessages: PulseMessages = {
       title: '필요할 때는 있고, 필요하지 않을 때는 사라지는 타이머.',
       description: `Mac에서는 메뉴 바에서 ${PULSE_APP_NAME}를 열고 세션을 선택한 뒤 팝오버를 닫으세요. iPhone에서는 홈에서 포커스를 시작하고, 지원 기기에서는 Live Activities로 이어갈 수 있습니다. 작업하는 동안 타이머도 계속 작동합니다.`,
       caption:
-        '포커스 및 휴식 타이머, Daily Focus Goals, Focus History, 연속 기록, 7개 언어 현지화, 선택적 완료 알림.',
+        '포커스 및 휴식 타이머, Daily Focus Goals, Focus History, 연속 기록, 13개 언어 현지화, 선택적 완료 알림.',
     },
     rhythm: {
       eyebrow: '내가 조절하는 리듬',
@@ -64,7 +64,7 @@ export const koMessages: PulseMessages = {
         title: '맞춤 설정',
         badge: '나의 규칙',
         description:
-          '유연한 시간, Daily Focus Goals, 완료 사운드와 애니메이션, 7개 UI 언어, 모양 환경설정.',
+          '유연한 시간, Daily Focus Goals, 완료 사운드와 애니메이션, 13개 UI 언어, 모양 환경설정.',
         imageFile: 'settings.png',
         alt: `${PULSE_APP_NAME} 시간, 완료 알림, 언어, 목표 설정`,
       },
@@ -83,7 +83,7 @@ export const koMessages: PulseMessages = {
       description: `여섯 가지 차분한 완료 사운드와 여섯 가지 동물 축하 애니메이션 중에서 고르거나 둘 다 끌 수 있습니다. ${PULSE_APP_NAME}는 포커스, 짧은 휴식, 긴 휴식 세션이 끝날 때 알맞은 메시지를 표시합니다.`,
       items: [
         '세션별 완료 제목과 부제',
-        '시스템 언어 기본값의 7개 언어 UI',
+        '시스템 언어 기본값의 13개 언어 UI',
         '각 기기의 언어 및 모양 환경설정',
         'iPhone의 선택적 알림과 Live Activities',
       ],
@@ -114,7 +114,7 @@ export const koMessages: PulseMessages = {
         {
           title: '내 언어로 대화',
           description:
-            '영어, 터키어, 독일어, 일본어, 한국어, 중국어 간체, 중국어 번체 전체 UI. 시스템 언어 기본값과 설정에서의 수동 변경을 지원합니다.',
+            '영어, 터키어, 독일어, 일본어, 한국어, 중국어 간체, 중국어 번체, 스페인어, 포르투갈어(포르투갈), 이탈리아어, 폴란드어, 태국어, 베트남어 전체 UI. 시스템 언어 기본값과 설정에서의 수동 변경을 지원합니다.',
         },
       ],
     },
@@ -173,7 +173,7 @@ export const koMessages: PulseMessages = {
         {
           question: '언어와 모양을 변경하려면?',
           answer:
-            '설정에서 언어(시스템 또는 지원 언어)와 모양(시스템, 라이트, 다크)을 선택하세요. 이러한 환경설정은 각 기기에 남으며 동기화되지 않습니다. 지원 언어는 영어, 터키어, 독일어, 일본어, 한국어, 간체 중국어, 번체 중국어입니다.',
+            '설정에서 언어(시스템 또는 지원 언어)와 모양(시스템, 라이트, 다크)을 선택하세요. 이러한 환경설정은 각 기기에 남으며 동기화되지 않습니다. 지원 언어는 영어, 터키어, 독일어, 일본어, 한국어, 간체 중국어, 번체 중국어, 스페인어, 포르투갈어(포르투갈), 이탈리아어, 폴란드어, 태국어, 베트남어입니다.',
         },
       ],
     },
@@ -393,7 +393,7 @@ export const koMessages: PulseMessages = {
         {
           question: '계정 삭제가 미치는 영향은?',
           answer:
-            '해당 계정의 동기화된 클라우드 데이터가 제거되고, 저장된 경우 Sign in with Apple 승인이 철회되며, 계정에 연결된 구매 기록 삭제가 구매 제공자에게 요청되고, 삭제한 기기에서 해당 계정 데이터가 제거됩니다. 다른 기기의 로컬 복사본은 더 이상 동기화할 수 없으며, 필요하면 거기에서 앱을 제거하거나 지우세요. 제공자 백업은 제한된 복구 기간 동안 삭제된 데이터를 보관할 수 있습니다. Apple은 자체 App Store 거래 기록을 유지합니다. Pomodoro 계정 삭제는 App Store 구독을 취소하지 않습니다.',
+            '해당 계정의 동기화된 클라우드 데이터가 제거되고, 저장된 경우 Sign in with Apple 승인이 철회되며, 계정에 연결된 구매 기록(함께 저장된 Apple Ads 어트리뷰션 포함) 삭제가 구매 제공자에게 요청되고, 삭제한 기기에서 해당 계정 데이터가 제거됩니다. 다른 기기의 로컬 복사본은 더 이상 동기화할 수 없으며, 필요하면 거기에서 앱을 제거하거나 지우세요. 제공자 백업은 제한된 복구 기간 동안 삭제된 데이터를 보관할 수 있습니다. Apple은 자체 App Store 거래 기록을 유지합니다. Pomodoro 계정 삭제는 App Store 구독을 취소하지 않습니다.',
         },
         {
           question: '데이터를 내보내려면?',
@@ -419,13 +419,13 @@ export const koMessages: PulseMessages = {
   },
   privacy: {
     metaTitle: `${PULSE_APP_NAME} 개인정보 처리방침`,
-    metaDescription: `${PULSE_APP_NAME} 개인정보 처리방침. Apple 및 Google 로그인, 클라우드 동기화, RevenueCat을 통한 iOS 1.17 Pomodoro Pro 구독, Focus Protection, TelemetryDeck 분석, iPhone 광고 측정, 계정 삭제, 개인정보 권리를 다룹니다.`,
+    metaDescription: `${PULSE_APP_NAME} 개인정보 처리방침. Apple 및 Google 로그인, 클라우드 동기화, RevenueCat을 통한 iOS 1.17 Pomodoro Pro 구독, Focus Protection, TelemetryDeck 분석, iPhone 광고 측정, RevenueCat을 통한 Apple Ads 어트리뷰션, 계정 삭제, 개인정보 권리를 다룹니다.`,
     title: '개인정보 처리방침',
     subtitle: `${PULSE_APP_NAME} — Mac, iPhone 및 iPad용 Pomodoro 타이머`,
-    lastUpdated: '최종 업데이트: 2026년 12월 11일',
+    lastUpdated: '최종 업데이트: 2026년 12월 27일',
     summary: {
       title: '요약',
-      body: `Apple 또는 Google로 로그인하면 계정이 포커스 기록, 일일 목표, 타이머 설정을 Mac과 iPhone 간에 동기화합니다. 이를 위해 필요한 것만 저장합니다. 이메일 주소, 계정 식별자, 생성한 포커스 데이터입니다. 계정이나 포커스 데이터를 판매하지 않습니다. iOS 1.17부터 메인 앱을 사용하려면 iPhone에서 Pomodoro Pro가 필요합니다. Apple이 App Store 결제를 처리하고, RevenueCat이 구매 및 권한 상태를 계정에 연결하여 어디서 로그인하든 Pro가 작동하게 합니다. Focus Protection의 앱 선택은 iPhone을 떠나지 않습니다. 설정 또는 iPhone 페이월 계정 메뉴에서 언제든지 데이터를 내보내거나 계정을 삭제할 수 있습니다. 별도로 앱은 TelemetryDeck을 통해 프라이버시를 보호하는 제품 분석을 보낼 수 있습니다. iOS 1.17부터 iPhone 앱은 아래 광고 측정에 설명된 대로 자체 광고가 설치와 구독으로 이어지는지도 측정할 수 있습니다. Mac 앱에는 이러한 광고 측정 키트가 포함되지 않습니다. iOS 1.21부터는 실행 중인 타이머를 Apple이 전달하는 푸시 메시지를 사용해 로그인한 iPhone과 iPad 간에 실시간으로 공유할 수도 있으며, 자세한 내용은 아래 공유 타이머에 설명되어 있습니다.`,
+      body: `Apple 또는 Google로 로그인하면 계정이 포커스 기록, 일일 목표, 타이머 설정을 Mac과 iPhone 간에 동기화합니다. 이를 위해 필요한 것만 저장합니다. 이메일 주소, 계정 식별자, 생성한 포커스 데이터입니다. 계정이나 포커스 데이터를 판매하지 않습니다. iOS 1.17부터 메인 앱을 사용하려면 iPhone에서 Pomodoro Pro가 필요합니다. Apple이 App Store 결제를 처리하고, RevenueCat이 구매 및 권한 상태를 계정에 연결하여 어디서 로그인하든 Pro가 작동하게 합니다. Focus Protection의 앱 선택은 iPhone을 떠나지 않습니다. 설정 또는 iPhone 페이월 계정 메뉴에서 언제든지 데이터를 내보내거나 계정을 삭제할 수 있습니다. 별도로 앱은 TelemetryDeck을 통해 프라이버시를 보호하는 제품 분석을 보낼 수 있습니다. iOS 1.17부터 iPhone 앱은 아래 광고 측정에 설명된 대로 자체 광고가 설치와 구독으로 이어지는지도 측정할 수 있습니다. Mac 앱에는 이러한 광고 측정 키트가 포함되지 않습니다. iOS 1.25부터는 iPhone에서 로그인한 후 앱이 Apple이 생성한 Apple Ads 어트리뷰션 토큰을 계정 ID와 함께 RevenueCat에 전송하기도 하며, 이를 통해 아래 Apple Ads 어트리뷰션에 설명된 대로 설치가 저희 Apple Ads 캠페인 중 하나에서 비롯되었는지 확인할 수 있습니다. iOS 1.21부터는 실행 중인 타이머를 Apple이 전달하는 푸시 메시지를 사용해 로그인한 iPhone과 iPad 간에 실시간으로 공유할 수도 있으며, 자세한 내용은 아래 공유 타이머에 설명되어 있습니다.`,
     },
     localData: {
       title: '기기에 저장되는 데이터',
@@ -456,16 +456,16 @@ export const koMessages: PulseMessages = {
         '(데이터베이스 및 인증)에 유럽 연합에 저장됩니다. 로그인은 선택한 옵션에 따라',
       orWord: '또는',
       bodyAfterProviders:
-        '가 처리합니다. iPhone의 Pomodoro Pro 구매와 권한은',
+        '가 처리합니다. iPhone의 Pomodoro Pro 구매와 권한, 그리고 iOS 1.25부터 Apple Ads 어트리뷰션은',
       bodyAfterRevenueCat:
-        '로 관리됩니다(아래 구매 참조). iPhone 및 iPad용 공유 타이머 업데이트는 저희 Supabase 서버에서 Apple Push Notification service를 통해 전송됩니다. iPhone에서 사용하는 광고 측정 처리자는 광고 측정에서 설명합니다. 데이터는 전송 중 암호화되며, 각 계정이 자신의 데이터만 읽을 수 있도록 접근이 제한됩니다.',
+        '로 관리됩니다(아래 구매 및 Apple Ads 어트리뷰션 참조). iPhone 및 iPad용 공유 타이머 업데이트는 저희 Supabase 서버에서 Apple Push Notification service를 통해 전송됩니다. iPhone에서 사용하는 광고 측정 처리자는 광고 측정에서 설명합니다. 데이터는 전송 중 암호화되며, 각 계정이 자신의 데이터만 읽을 수 있도록 접근이 제한됩니다.',
     },
     purchases: {
       title: '구매 및 구독(iPhone)',
       bodyBeforeRevenueCat:
         'iOS 1.17부터 iPhone의 Pomodoro Pro는 App Store를 통해 월간 및 연간 자동 갱신 구독으로 판매됩니다. 대상 Apple Account는 연간에만 짧은 도입 무료 체험을 받을 수 있으며, 월간에는 체험이 없습니다. Lifetime과 Limited Annual은 신규 구매에 더 이상 제공되지 않지만, 기존 Lifetime 및 Limited Annual 권한은 계속 Pro를 해제합니다. Apple의 StoreKit이 App Store 결제와 체험 자격을 처리하며, 결제 카드 세부정보는 절대 받지 않습니다. 구독 상태 확인, 권한 관리, 이전 구매 복원, 로그인 계정에 대해 지원 기기 간 대상 구매권 동기화를 위해 앱은 계정 ID를',
       bodyAfterRevenueCat:
-        '와 공유하며, 구매 및 권한 기록(제품, 구매·갱신 날짜, 체험 또는 구독 상태, lifetime 잠금 해제)을 해당 ID에 연결해 유지합니다. 이 구매 기록은 Pro 접근 부여와 복원에 사용됩니다. 별도로 iPhone에서 광고 측정이 활성일 때 구매 관련 전환 이벤트가 광고 측정에 설명된 대로 전송될 수 있습니다. 로그인 전에 RevenueCat으로 아무 것도 전송되지 않습니다.',
+        '와 공유하며, 구매 및 권한 기록(제품, 구매·갱신 날짜, 체험 또는 구독 상태, lifetime 잠금 해제)을 해당 ID에 연결해 유지합니다. 이 구매 기록은 Pro 접근 부여와 복원에 사용됩니다. 별도로 iPhone에서 광고 측정이 활성일 때 구매 관련 전환 이벤트가 광고 측정에 설명된 대로 전송될 수 있습니다. iOS 1.25부터 RevenueCat은 Apple Ads 어트리뷰션 토큰도 받아, 그 결과로 얻은 캠페인 어트리뷰션을 동일한 구매 기록과 함께 보관하며, 자세한 내용은 Apple Ads 어트리뷰션에 설명되어 있습니다. 로그인 전에 RevenueCat으로 아무 것도 전송되지 않습니다.',
     },
     focusProtection: {
       title: 'Focus Protection(iPhone)',
@@ -476,11 +476,12 @@ export const koMessages: PulseMessages = {
       items: [
         '동기화 데이터는 계정이 존재하는 동안 보관됩니다.',
         '공유 타이머 푸시 토큰은 해당 기기에서 로그아웃할 때, Apple이 더 이상 유효하지 않다고 알릴 때, 또는 60일 동안 갱신되지 않으면 삭제됩니다. 공유 타이머 레코드는 계정이 존재하는 동안 보관되며 최신 세션만 담습니다.',
-        '계정 삭제는 계정과 모든 동기화 데이터를 라이브 데이터베이스에서 영구 삭제하고, 저장된 경우 앱의 Sign in with Apple 승인을 철회하며, 계정에 연결된 구매 기록 삭제를 RevenueCat에 요청하고, 삭제한 기기에서 해당 계정 데이터를 제거합니다. iOS 1.17에서는 설정 → 계정, 또는 활성 구독이 없어도 페이월 계정 메뉴에서 계정 삭제에 도달할 수 있습니다. 다른 기기의 로컬 복사본은 더 이상 동기화할 수 없으며, 해당 기기에서 앱을 삭제하거나 로그인 화면이 제안할 때 제거할 때까지 남습니다.',
+        '계정 삭제는 계정과 모든 동기화 데이터를 라이브 데이터베이스에서 영구 삭제하고, 저장된 경우 앱의 Sign in with Apple 승인을 철회하며, 계정에 연결된 구매 기록(함께 저장된 Apple Ads 어트리뷰션 포함) 삭제를 RevenueCat에 요청하고, 삭제한 기기에서 해당 계정 데이터를 제거합니다. iOS 1.17에서는 설정 → 계정, 또는 활성 구독이 없어도 페이월 계정 메뉴에서 계정 삭제에 도달할 수 있습니다. 다른 기기의 로컬 복사본은 더 이상 동기화할 수 없으며, 해당 기기에서 앱을 삭제하거나 로그인 화면이 제안할 때 제거할 때까지 남습니다.',
         '데이터베이스 제공자는 7일간 일일 백업을 유지합니다. 삭제된 데이터는 만료될 때까지 해당 백업에 남을 수 있으며, 백업은 재해 복구에만 사용됩니다. 같은 목적으로 최대 90일간 암호화된 주간 백업을 유지할 수도 있습니다.',
         '계정 삭제는 App Store 구독을 취소하지 않습니다. Apple Account 설정에서 관리하거나 취소하세요. Apple은 자체 App Store 거래 기록을 유지합니다.',
         '로그아웃은 동기화 데이터를 삭제하지 않으며, 해당 기기의 공유 타이머 푸시 토큰만 삭제합니다. 아직 동기화되지 않은 변경은 같은 계정이 다시 로그인할 때까지 기기에 남습니다.',
         '제품 분석 기록은 TelemetryDeck의 보관 관행에 따라 처리되며 포커스 기록 복원에 사용되지 않습니다. 광고 측정 파트너는 자체 정책에 따라 이벤트 데이터를 보관합니다.',
+        'Apple Ads 어트리뷰션(iPhone, iOS 1.25부터)은 계정에 연결된 구매 기록과 함께 해당 기록이 존재하는 동안 RevenueCat이 보관합니다. 로그아웃해도 삭제되지 않습니다. 계정을 삭제하면 어트리뷰션을 포함한 해당 기록을 영구 삭제하도록 RevenueCat에 요청하며, RevenueCat은 삭제 요청을 비동기적으로 처리합니다. 어트리뷰션 토큰 자체는 Apple이 생성한 후 24시간이 지나면 만료됩니다.',
       ],
     },
     export: {
@@ -500,7 +501,7 @@ export const koMessages: PulseMessages = {
     advertising: {
       title: '광고 측정(iPhone, iOS 1.17부터)',
       intro:
-        'Google, Instagram, TikTok 같은 플랫폼에서 Pomodoro를 광고합니다. 앱은 광고를 표시하지 않습니다. iOS 1.17부터 iPhone 앱에는 Google Analytics for Firebase, Meta SDK, TikTok Events SDK가 포함되어 자체 광고가 설치, 온보딩 완료, 페이월 조회, 체험, 구독으로 이어지는지 측정할 수 있습니다. 이러한 키트는 iPhone 앱에만 연결되며 Mac에는 없습니다.',
+        'Google, Instagram, TikTok 같은 플랫폼에서 Pomodoro를 광고합니다. 앱은 광고를 표시하지 않습니다. iOS 1.17부터 iPhone 앱에는 Google Analytics for Firebase, Meta SDK, TikTok Events SDK가 포함되어 자체 광고가 설치, 온보딩 완료, 페이월 조회, 체험, 구독으로 이어지는지 측정할 수 있습니다. 이러한 키트는 iPhone 앱에만 연결되며 Mac에는 없습니다. iOS 1.25에서 추가된 RevenueCat을 통한 Apple Ads 어트리뷰션은 다르게 작동하며, 아래 별도 섹션에서 설명합니다.',
       items: [
         {
           label: '모든 사용자(추적 없음):',
@@ -508,7 +509,7 @@ export const koMessages: PulseMessages = {
         },
         {
           label: '추적을 허용한 경우에만:',
-          body: '첫 완료된 포커스 또는 Stopwatch 세션 이후, 앱은 App Tracking Transparency를 요청합니다. iOS 17부터 iOS 25까지는 ATT 프롬프트가 바로 표시됩니다. iOS 26 이상에서는 먼저 Apple의 Declared Age Range 시트가 표시되며, 18세 이상임을 공유한 경우에만 ATT 프롬프트가 이어집니다. 추적을 허용하면 아래 인앱 순간이 Meta, TikTok, Google에도 전송될 수 있습니다. 허용 시 추적에 사용되는 데이터에는 Device ID(IDFA), Product Interaction, Coarse Location, Purchase History와 함께 앱 범위 기기 식별자(identifier for vendor 등) 및 기본 기기 정보(모델, OS 버전, 언어, 시간대, IP 주소 등)가 포함되어 파트너가 자사 광고와의 상호작용에 매칭할 수 있습니다. 이 버전에서 새로운 데이터 유형은 추가되지 않았습니다. 나중에 iOS 설정 → 개인정보 보호 및 보안 → 추적에서 선택을 변경할 수 있습니다. 어떤 선택을 하든 앱의 모든 기능은 동일하게 작동합니다. Firebase 구성에서 광고 개인화는 항상 꺼져 있습니다.',
+          body: '첫 완료된 포커스 또는 Stopwatch 세션 이후, 앱은 App Tracking Transparency를 요청합니다. iOS 17부터 iOS 25까지는 ATT 프롬프트가 바로 표시됩니다. iOS 26 이상에서는 먼저 Apple의 Declared Age Range 시트가 표시되며, 18세 이상임을 공유한 경우에만 ATT 프롬프트가 이어집니다. 추적을 허용하면 아래 인앱 순간이 Meta, TikTok, Google에도 전송될 수 있습니다. 허용 시 추적에 사용되는 데이터에는 Device ID(IDFA), Product Interaction, Coarse Location, Purchase History와 함께 앱 범위 기기 식별자(identifier for vendor 등) 및 기본 기기 정보(모델, OS 버전, 언어, 시간대, IP 주소 등)가 포함되어 파트너가 자사 광고와의 상호작용에 매칭할 수 있습니다. 이 버전에서 새로운 데이터 유형은 추가되지 않았습니다. 나중에 iOS 설정 → 개인정보 보호 및 보안 → 추적에서 선택을 변경할 수 있습니다. 어떤 선택을 하든 앱의 모든 기능은 동일하게 작동합니다. Firebase 구성에서 광고 개인화는 항상 꺼져 있습니다. iOS 1.25부터 추적을 허용하면 Apple Ads 어트리뷰션이 상세 어트리뷰션이 될 수도 있으며, 자세한 내용은 Apple Ads 어트리뷰션에 설명되어 있습니다.',
         },
         {
           label: '앱 내 이벤트:',
@@ -516,17 +517,51 @@ export const koMessages: PulseMessages = {
         },
         {
           label: '절대 전송되지 않는 정보:',
-          body: '광고 측정 파트너에게 절대 전송되지 않는 것: 이메일 주소, 이름, Pomodoro 계정 ID, 포커스 기록 내용, 태그 이름, 세션 메모, Focus Protection 선택.',
+          body: '광고 측정 파트너에게 절대 전송되지 않는 것: 이메일 주소, 이름, Pomodoro 계정 ID, 포커스 기록 내용, 태그 이름, 세션 메모, Focus Protection 선택. Pomodoro Pro 구매를 관리하는 RevenueCat은 Apple Ads 어트리뷰션에 설명된 대로 계정 ID를 Apple Ads 어트리뷰션 토큰과 함께 받습니다.',
         },
         {
           label: '측정이 꺼지는 경우:',
-          body: 'Meta와 TikTok은 18세 미만 나이를 공유한 사람, 나이 또는 ATT 프롬프트를 거부한 사람, TestFlight 또는 App Review 설치, 유럽경제지역·영국·스위스의 App Store 계정으로부터 데이터를 받지 않습니다. 이러한 사용자의 경우 Google Analytics for Firebase는 모든 광고 동의를 거부한 상태로 실행됩니다. 모든 사용자에 대한 설치 어트리뷰션은 여전히 Apple의 개인정보 보호형 SKAdNetwork를 통해 이루어질 수 있습니다. Apple은 집계·익명화된 설치 포스트백을 광고 네트워크(TikTok과 Meta 포함)에 보냅니다. Google Analytics for Firebase가 SKAdNetwork 전환 값을 설정합니다.',
+          body: 'Meta와 TikTok은 18세 미만 나이를 공유한 사람, 나이 또는 ATT 프롬프트를 거부한 사람, TestFlight 또는 App Review 설치, 유럽경제지역·영국·스위스의 App Store 계정으로부터 데이터를 받지 않습니다. 이러한 사용자의 경우 Google Analytics for Firebase는 모든 광고 동의를 거부한 상태로 실행됩니다. 모든 사용자에 대한 설치 어트리뷰션은 여전히 Apple의 개인정보 보호형 SKAdNetwork를 통해 이루어질 수 있습니다. Apple은 집계·익명화된 설치 포스트백을 광고 네트워크(TikTok과 Meta 포함)에 보냅니다. Google Analytics for Firebase가 SKAdNetwork 전환 값을 설정합니다. RevenueCat을 통한 표준 Apple Ads 어트리뷰션은 이러한 제외 대상의 제한을 받지 않습니다. 아래 Apple Ads 어트리뷰션을 참조하세요.',
         },
       ],
       learnMore: '자세히 알아보기:',
       googleLinkLabel: 'Google이 자사 서비스를 사용하는 앱의 정보를 어떻게 사용하는지',
       metaLinkLabel: 'Meta Privacy Policy',
       tiktokLinkLabel: 'TikTok Privacy Policy',
+    },
+    appleAdsAttribution: {
+      title: 'Apple Ads 어트리뷰션(iPhone, iOS 1.25부터)',
+      intro:
+        'App Store에서 Apple Ads로도 Pomodoro를 광고합니다. iOS 1.25부터 iPhone 앱은 이미 Pomodoro Pro 구매를 관리하는 RevenueCat을 사용해 설치가 저희 Apple Ads 캠페인 중 하나에서 비롯되었는지 파악하며, 이를 통해 어떤 캠페인이 체험과 구독으로 이어지는지 확인할 수 있습니다. 이를 위해 RevenueCat SDK(버전 5.98.0)를 통해 Apple의 AdServices 프레임워크를 사용합니다. Mac 앱은 Apple Ads 어트리뷰션을 사용하지 않습니다.',
+      items: [
+        {
+          label: '전송되는 정보와 시점:',
+          body: 'iPhone에서 로그인한 후 Apple의 AdServices 프레임워크가 기기에서 24시간 동안 유효한 어트리뷰션 토큰을 생성합니다. 앱은 이 토큰을 Pomodoro 계정 ID(RevenueCat이 이미 구매에 사용하는 것과 동일한 식별자)와 함께 RevenueCat에 전송합니다. RevenueCat SDK의 모든 요청과 마찬가지로 이 요청에도 앱의 identifier for vendor(IDFV)와 기본 기기 정보(모델, OS 버전 등)가 포함됩니다. 로그인 전에는 아무것도 전송되지 않습니다. iOS 1.25로 업데이트할 때 이미 로그인되어 있다면, 토큰은 업데이트된 앱을 처음 열 때 전송됩니다. 토큰은 앱의 각 설치에서 계정당 최대 한 번만 전송됩니다.',
+        },
+        {
+          label: 'RevenueCat이 Apple로부터 받는 정보:',
+          body: 'RevenueCat은 토큰을 사용해 Apple에 어트리뷰션 기록을 요청합니다. 설치가 저희 Apple Ads 캠페인 중 하나에서 비롯된 경우, RevenueCat은 캠페인, 광고 그룹, 키워드, 광고, 캠페인의 국가 또는 지역 등 Apple이 반환하는 값을 계정에 연결된 고객 기록과 함께 저장하여 체험, 구독, 갱신을 해당 캠페인에 귀속할 수 있게 합니다. 설치가 Apple Ads에서 비롯되지 않았거나 Apple이 이를 매칭할 수 없으면 캠페인이 기록되지 않습니다.',
+        },
+        {
+          label: '표준 어트리뷰션(추적 권한 불필요):',
+          body: '표준 어트리뷰션에는 App Tracking Transparency(ATT) 권한이 필요하지 않습니다. 추적을 거부했거나 요청을 받은 적이 없는 경우를 포함해 추적 선택과 관계없이 사용되며, 광고 측정에 설명된 나이, 지역 또는 TestFlight 제외 대상의 제한을 받지 않습니다. 새로 로그인하는 경우 토큰은 로그인 직후, 첫 세션을 완료한 후에 이어지는 추적 여부 질문보다 먼저 전송되므로, 어트리뷰션은 보통 표준 어트리뷰션입니다.',
+        },
+        {
+          label: '상세 어트리뷰션(추적을 허용한 경우에만):',
+          body: '상세 어트리뷰션에는 Apple이 제공하는 경우 광고를 탭하거나 본 날짜와 시간도 포함될 수 있습니다. 이는 토큰이 생성될 때 앱에 대한 추적이 이미 허용되어 있는 경우에만 가능합니다. 예를 들어 토큰이 전송되기 전에 광고 측정에 설명된 기존 ATT 프롬프트에서 추적을 허용했거나(이전 버전의 앱에서 허용한 경우 포함), 이전 시도가 완료되지 않아 아직 계정에 대한 토큰이 전송되지 않은 상태에서 나중에 추적을 허용한 경우입니다. 추적을 허용해도 추가 프롬프트는 표시되지 않습니다. 앱은 18세 미만 나이를 공유한 사람에게 추적을 요청하지 않으므로, 이들에게 상세 어트리뷰션은 나이를 공유하기 전에 앱에 대한 추적이 이미 허용되어 있었던 경우에만 적용될 수 있습니다.',
+        },
+        {
+          label: '사용되지 않는 정보:',
+          body: 'Apple Ads 어트리뷰션은 Identifier for Advertisers(IDFA)를 사용하지 않으며 새로운 권한을 추가하지 않습니다. 이메일 주소, 이름, 포커스 기록, 태그 이름, 세션 메모, Focus Protection 선택은 전송하지 않습니다.',
+        },
+        {
+          label: '보관 및 삭제:',
+          body: 'RevenueCat은 어트리뷰션을 계정에 연결된 구매 기록과 함께 해당 기록이 존재하는 동안 보관합니다. 계정을 삭제하면 어트리뷰션을 포함한 해당 기록을 영구 삭제하도록 RevenueCat에 요청합니다. Apple은 자체 Apple Ads 데이터를 Apple의 개인정보 처리방침에 따라 처리합니다.',
+        },
+      ],
+      learnMore: '자세히 알아보기:',
+      revenueCatLinkLabel: 'RevenueCat 개인정보 처리방침',
+      appleLinkLabel: 'Apple 광고 및 개인정보 보호',
     },
     appStoreUpdates: {
       title: 'App Store 업데이트',
@@ -552,7 +587,7 @@ export const koMessages: PulseMessages = {
     },
     children: {
       title: '아동',
-      body: `${PULSE_APP_NAME}는 위에 설명한 대로 계정이 동기화에 필요한 범위를 넘어 아동으로부터 고의로 개인정보를 수집하지 않습니다. 제품 분석 신호는 익명이며 개인 내용을 포함하지 않습니다. iOS 1.17부터 Apple의 Declared Age Range 시트를 통해 18세 미만 나이를 공유한 사람은 광고 측정 대상이 아니며, App Tracking Transparency 프롬프트는 18세 이상임을 공유한 사람에게만 표시됩니다.`,
+      body: `${PULSE_APP_NAME}는 위에 설명한 대로 계정이 동기화에 필요한 범위를 넘어 아동으로부터 고의로 개인정보를 수집하지 않습니다. 제품 분석 신호는 익명이며 개인 내용을 포함하지 않습니다. iOS 1.17부터 Apple의 Declared Age Range 시트를 통해 18세 미만 나이를 공유한 사람은 Meta, TikTok 또는 Google의 광고 측정 대상이 되지 않으며, iOS 26 이상에서는 App Tracking Transparency 프롬프트가 18세 이상임을 공유한 사람에게만 표시됩니다. iOS 1.25부터 추적 권한이 필요하지 않은 표준 Apple Ads 어트리뷰션은 18세 미만을 포함해 로그인한 모든 iPhone 사용자에게 적용됩니다. 앱은 18세 미만 나이를 공유한 사람에게 추적을 요청하지 않으므로, 이들에게 상세 어트리뷰션은 나이를 공유하기 전에 앱에 대한 추적이 이미 허용되어 있었던 경우에만 적용됩니다.`,
     },
     privacyRights: {
       title: '개인정보 권리(GDPR 및 KVKK 포함)',

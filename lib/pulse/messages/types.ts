@@ -196,6 +196,14 @@ export interface PulsePrivacyMessages {
     metaLinkLabel: string
     tiktokLinkLabel: string
   }
+  appleAdsAttribution: {
+    title: string
+    intro: string
+    items: PulseLabeledItem[]
+    learnMore: string
+    revenueCatLinkLabel: string
+    appleLinkLabel: string
+  }
   appStoreUpdates: {
     title: string
     body: string
