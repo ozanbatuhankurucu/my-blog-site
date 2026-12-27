@@ -536,7 +536,7 @@ export const zhHansMessages: PulseMessages = {
       items: [
         {
           label: '发送的内容与时机：',
-          body: '在你于 iPhone 上登录后，Apple 的 AdServices 框架会在你的设备上生成一个有效期为 24 小时的归因令牌。应用会将此令牌连同你的 Pomodoro 账户 ID（即 RevenueCat 已用于你的购买的同一标识符）发送给 RevenueCat。登录前不会发送任何内容，且在一台设备上每个账户最多只发送一次该令牌。',
+          body: '在你于 iPhone 上登录后，Apple 的 AdServices 框架会在你的设备上生成一个有效期为 24 小时的归因令牌。应用会将此令牌连同你的 Pomodoro 账户 ID（即 RevenueCat 已用于你的购买的同一标识符）发送给 RevenueCat。与 RevenueCat SDK 发出的每个请求一样，此请求也包含应用的 identifier for vendor（IDFV）和基本设备信息（例如型号与操作系统版本）。登录前不会发送任何内容。若你在更新到 iOS 1.25 时已经登录，则会在你首次打开更新后的应用时发送该令牌。在应用的每次安装中，每个账户最多只发送一次该令牌。',
         },
         {
           label: 'RevenueCat 从 Apple 接收的内容：',
@@ -544,11 +544,11 @@ export const zhHansMessages: PulseMessages = {
         },
         {
           label: '标准归因（无需跟踪权限）：',
-          body: '标准归因不需要 App Tracking Transparency（ATT）权限。无论你的跟踪选择如何都会使用，包括你拒绝跟踪或从未被询问的情况，并且不受广告衡量中所述的年龄、地区或 TestFlight 排除情况限制。由于令牌在登录后立即发送，而跟踪询问仅在你完成首个时段后才会出现，因此归因通常为标准归因。',
+          body: '标准归因不需要 App Tracking Transparency（ATT）权限。无论你的跟踪选择如何都会使用，包括你拒绝跟踪或从未被询问的情况，并且不受广告衡量中所述的年龄、地区或 TestFlight 排除情况限制。对于新的登录，令牌会在登录后立即发送，早于你完成首个时段后出现的跟踪询问，因此归因通常为标准归因。',
         },
         {
           label: '详细归因（仅当你允许跟踪时）：',
-          body: '在 Apple 提供时，详细归因还可能包括你点按或查看广告的日期与时间。仅当你在广告衡量中所述的现有 ATT 提示中允许跟踪，且你的账户尚未发送过令牌（例如因为之前的尝试未完成）时，才可能使用详细归因。允许跟踪不会显示任何额外提示。分享未满 18 岁的人不会被询问是否允许跟踪，因此只有标准归因可适用于他们。',
+          body: '在 Apple 提供时，详细归因还可能包括你点按或查看广告的日期与时间。仅当生成令牌时已允许该应用进行跟踪，才可能使用详细归因：例如，你在令牌发送之前已在广告衡量中所述的现有 ATT 提示中允许跟踪（包括在应用的早期版本中允许），或者你在因之前的尝试未完成而尚未为你的账户发送令牌期间稍后允许跟踪。允许跟踪不会显示任何额外提示。应用不会询问分享未满 18 岁的人是否允许跟踪，因此只有在他们分享年龄之前已允许该应用进行跟踪时，详细归因才可适用于他们。',
         },
         {
           label: '不会使用的内容：',
@@ -587,7 +587,7 @@ export const zhHansMessages: PulseMessages = {
     },
     children: {
       title: '儿童',
-      body: `${PULSE_APP_NAME} 不会在账户同步所需范围之外故意收集儿童的个人信息，如上所述。产品分析信号是匿名的，不包含个人内容。自 iOS 1.17 起，通过 Apple 的 Declared Age Range 表单分享未满 18 岁的人不会被 Meta、TikTok 或 Google 用于广告衡量，且 App Tracking Transparency 提示仅向分享已满 18 岁的人显示。自 iOS 1.25 起，无需跟踪权限的标准 Apple Ads 归因适用于每位已登录的 iPhone 用户，包括未满 18 岁的人；由于分享未满 18 岁的人不会被询问是否允许跟踪，因此不会对他们使用详细归因。`,
+      body: `${PULSE_APP_NAME} 不会在账户同步所需范围之外故意收集儿童的个人信息，如上所述。产品分析信号是匿名的，不包含个人内容。自 iOS 1.17 起，通过 Apple 的 Declared Age Range 表单分享未满 18 岁的人不会被 Meta、TikTok 或 Google 用于广告衡量，且在 iOS 26 或更高版本上，App Tracking Transparency 提示仅向分享已满 18 岁的人显示。自 iOS 1.25 起，无需跟踪权限的标准 Apple Ads 归因适用于每位已登录的 iPhone 用户，包括未满 18 岁的人。由于应用不会询问分享未满 18 岁的人是否允许跟踪，因此只有在他们分享年龄之前已允许该应用进行跟踪时，详细归因才适用于他们。`,
     },
     privacyRights: {
       title: '你的隐私权利（包括 GDPR 与 KVKK）',

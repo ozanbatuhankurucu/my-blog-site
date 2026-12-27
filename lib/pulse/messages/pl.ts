@@ -542,7 +542,7 @@ export const plMessages: PulseMessages = {
       items: [
         {
           label: 'Co jest wysyłane i kiedy:',
-          body: 'Po zalogowaniu się na iPhonie framework AdServices firmy Apple generuje na Twoim urządzeniu token atrybucji ważny przez 24 godziny. Aplikacja wysyła ten token do RevenueCat wraz z identyfikatorem Twojego konta Pomodoro — tym samym identyfikatorem, którego RevenueCat już używa do Twoich zakupów. Przed zalogowaniem się nic nie jest wysyłane, a token jest wysyłany najwyżej raz dla każdego konta na danym urządzeniu.',
+          body: 'Po zalogowaniu się na iPhonie framework AdServices firmy Apple generuje na Twoim urządzeniu token atrybucji ważny przez 24 godziny. Aplikacja wysyła ten token do RevenueCat wraz z identyfikatorem Twojego konta Pomodoro — tym samym identyfikatorem, którego RevenueCat już używa do Twoich zakupów. Jak każde żądanie z RevenueCat SDK, to żądanie zawiera również identyfikator dostawcy (IDFV) aplikacji oraz podstawowe informacje o urządzeniu (takie jak model i wersja systemu). Przed zalogowaniem się nic nie jest wysyłane. Jeśli w chwili aktualizacji do wersji iOS 1.25 Twoje konto jest już zalogowane, token jest wysyłany przy pierwszym otwarciu zaktualizowanej aplikacji. Token jest wysyłany najwyżej raz dla każdego konta w każdej instalacji aplikacji.',
         },
         {
           label: 'Co RevenueCat otrzymuje od Apple:',
@@ -550,11 +550,11 @@ export const plMessages: PulseMessages = {
         },
         {
           label: 'Atrybucja standardowa (bez potrzeby zgody na śledzenie):',
-          body: 'Atrybucja standardowa nie wymaga zgody w ramach App Tracking Transparency (ATT). Jest stosowana niezależnie od Twojego wyboru dotyczącego śledzenia, także wtedy, gdy odmówisz śledzenia lub pytanie o śledzenie nigdy się nie pojawi, i nie podlega wyłączeniom dotyczącym wieku, regionu ani TestFlight opisanym w sekcji Pomiar skuteczności reklam. Ponieważ token jest wysyłany zaraz po zalogowaniu, a pytanie o śledzenie pojawia się dopiero po pierwszej ukończonej sesji, atrybucja jest zazwyczaj standardowa.',
+          body: 'Atrybucja standardowa nie wymaga zgody w ramach App Tracking Transparency (ATT). Jest stosowana niezależnie od Twojego wyboru dotyczącego śledzenia, także wtedy, gdy odmówisz śledzenia lub pytanie o śledzenie nigdy się nie pojawi, i nie podlega wyłączeniom dotyczącym wieku, regionu ani TestFlight opisanym w sekcji Pomiar skuteczności reklam. Przy nowym logowaniu token jest wysyłany zaraz po zalogowaniu, przed pytaniem o śledzenie, które pojawia się po pierwszej ukończonej sesji, więc atrybucja jest zazwyczaj standardowa.',
         },
         {
           label: 'Atrybucja szczegółowa (tylko jeśli zezwolisz na śledzenie):',
-          body: 'Atrybucja szczegółowa może dodatkowo obejmować datę i godzinę stuknięcia lub wyświetlenia reklamy, jeśli Apple je udostępni. Jest możliwa tylko wtedy, gdy zezwolisz na śledzenie w istniejącym monicie ATT opisanym w sekcji Pomiar skuteczności reklam, a dla Twojego konta nie wysłano jeszcze tokenu, na przykład dlatego, że wcześniejsza próba nie została ukończona. Zezwolenie na śledzenie nie powoduje wyświetlenia żadnego dodatkowego monitu. Osoby, które podały wiek poniżej 18 lat, nie są pytane o zgodę na śledzenie, więc może ich dotyczyć wyłącznie atrybucja standardowa.',
+          body: 'Atrybucja szczegółowa może dodatkowo obejmować datę i godzinę stuknięcia lub wyświetlenia reklamy, jeśli Apple je udostępni. Jest możliwa tylko wtedy, gdy w chwili generowania tokenu aplikacja ma już zgodę na śledzenie: na przykład jeśli przed wysłaniem tokenu zezwolisz na śledzenie w istniejącym monicie ATT opisanym w sekcji Pomiar skuteczności reklam (również we wcześniejszej wersji aplikacji) albo jeśli zezwolisz na nie później, gdy dla Twojego konta nie wysłano jeszcze tokenu, ponieważ wcześniejsza próba nie została ukończona. Zezwolenie na śledzenie nie powoduje wyświetlenia żadnego dodatkowego monitu. Aplikacja nie pyta o zgodę na śledzenie osób, które podały wiek poniżej 18 lat, więc atrybucja szczegółowa może ich dotyczyć tylko wtedy, gdy aplikacja miała już zgodę na śledzenie, zanim podały swój wiek.',
         },
         {
           label: 'Czego nie wykorzystujemy:',
@@ -593,7 +593,7 @@ export const plMessages: PulseMessages = {
     },
     children: {
       title: 'Dzieci',
-      body: `${PULSE_APP_NAME} nie zbiera świadomie danych osobowych dzieci w zakresie wykraczającym poza to, czego konto potrzebuje do synchronizacji, jak opisano powyżej. Sygnały analityki produktu są anonimowe i nie zawierają treści osobistych. Od wersji iOS 1.17 osoby, które za pośrednictwem arkusza deklarowanego przedziału wiekowego Apple podały wiek poniżej 18 lat, nigdy nie są objęte pomiarem skuteczności reklam przez Meta, TikTok ani Google, a monit App Tracking Transparency jest wyświetlany wyłącznie osobom, które podały, że mają co najmniej 18 lat. Od wersji iOS 1.25 standardowa atrybucja Apple Ads, która nie wymaga zgody na śledzenie, dotyczy każdego zalogowanego użytkownika iPhone’a, w tym osób, które nie ukończyły 18 lat; ponieważ osoby, które podały wiek poniżej 18 lat, nie są pytane o zgodę na śledzenie, atrybucja szczegółowa nie jest wobec nich stosowana.`,
+      body: `${PULSE_APP_NAME} nie zbiera świadomie danych osobowych dzieci w zakresie wykraczającym poza to, czego konto potrzebuje do synchronizacji, jak opisano powyżej. Sygnały analityki produktu są anonimowe i nie zawierają treści osobistych. Od wersji iOS 1.17 osoby, które za pośrednictwem arkusza deklarowanego przedziału wiekowego Apple podały wiek poniżej 18 lat, nigdy nie są objęte pomiarem skuteczności reklam przez Meta, TikTok ani Google, a w iOS 26 lub nowszym monit App Tracking Transparency jest wyświetlany wyłącznie osobom, które podały, że mają co najmniej 18 lat. Od wersji iOS 1.25 standardowa atrybucja Apple Ads, która nie wymaga zgody na śledzenie, dotyczy każdego zalogowanego użytkownika iPhone’a, w tym osób, które nie ukończyły 18 lat. Ponieważ aplikacja nie pyta o zgodę na śledzenie osób, które podały wiek poniżej 18 lat, atrybucja szczegółowa jest wobec nich stosowana tylko wtedy, gdy aplikacja miała już zgodę na śledzenie, zanim podały swój wiek.`,
     },
     privacyRights: {
       title: 'Twoje prawa dotyczące prywatności, w tym wynikające z RODO (GDPR) i KVKK',

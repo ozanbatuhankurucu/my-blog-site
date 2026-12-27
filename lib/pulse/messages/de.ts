@@ -536,7 +536,7 @@ export const deMessages: PulseMessages = {
       items: [
         {
           label: 'Was wann gesendet wird:',
-          body: 'Nachdem Sie sich auf dem iPhone angemeldet haben, erzeugt Apples AdServices-Framework auf Ihrem Gerät ein Attributionstoken, das 24 Stunden gültig ist. Die App sendet dieses Token zusammen mit Ihrer Pomodoro-Konto-ID, derselben Kennung, die RevenueCat bereits für Ihre Käufe verwendet, an RevenueCat. Vor der Anmeldung wird nichts gesendet, und das Token wird pro Konto auf einem Gerät höchstens einmal gesendet.',
+          body: 'Nachdem Sie sich auf dem iPhone angemeldet haben, erzeugt Apples AdServices-Framework auf Ihrem Gerät ein Attributionstoken, das 24 Stunden gültig ist. Die App sendet dieses Token zusammen mit Ihrer Pomodoro-Konto-ID, derselben Kennung, die RevenueCat bereits für Ihre Käufe verwendet, an RevenueCat. Wie jede Anfrage des RevenueCat SDK enthält auch diese Anfrage die Identifier for Vendor (IDFV) der App und grundlegende Geräteinformationen (z. B. Modell und OS-Version). Vor der Anmeldung wird nichts gesendet. Wenn Sie beim Update auf iOS 1.25 bereits angemeldet sind, wird das Token beim ersten Öffnen der aktualisierten App gesendet. Das Token wird pro Konto und App-Installation höchstens einmal gesendet.',
         },
         {
           label: 'Was RevenueCat von Apple erhält:',
@@ -544,11 +544,11 @@ export const deMessages: PulseMessages = {
         },
         {
           label: 'Standard-Attribution (keine Tracking-Berechtigung nötig):',
-          body: 'Die Standard-Attribution erfordert keine Berechtigung über App Tracking Transparency (ATT). Sie wird unabhängig von Ihrer Tracking-Wahl verwendet, auch wenn Sie Tracking ablehnen oder nie gefragt werden, und ist nicht durch die unter Werbemessung beschriebenen Alters-, Regions- oder TestFlight-Ausschlüsse eingeschränkt. Da das Token direkt nach der Anmeldung gesendet wird und die Tracking-Frage erst nach Ihrer ersten abgeschlossenen Sitzung gestellt wird, handelt es sich in der Regel um die Standard-Attribution.',
+          body: 'Die Standard-Attribution erfordert keine Berechtigung über App Tracking Transparency (ATT). Sie wird unabhängig von Ihrer Tracking-Wahl verwendet, auch wenn Sie Tracking ablehnen oder nie gefragt werden, und ist nicht durch die unter Werbemessung beschriebenen Alters-, Regions- oder TestFlight-Ausschlüsse eingeschränkt. Bei einer neuen Anmeldung wird das Token direkt nach der Anmeldung gesendet, vor der Tracking-Frage, die auf Ihre erste abgeschlossene Sitzung folgt, sodass es sich in der Regel um die Standard-Attribution handelt.',
         },
         {
           label: 'Detaillierte Attribution (nur wenn Sie Tracking erlauben):',
-          body: 'Die detaillierte Attribution kann zusätzlich Datum und Uhrzeit enthalten, zu denen Sie auf die Anzeige getippt oder sie angesehen haben, sofern Apple diese bereitstellt. Sie ist nur möglich, wenn Sie Tracking in der bestehenden, unter Werbemessung beschriebenen ATT-Abfrage erlauben und für Ihr Konto noch kein Token gesendet wurde, etwa weil ein früherer Versuch nicht abgeschlossen wurde. Das Erlauben von Tracking zeigt keine zusätzliche Abfrage an. Personen, die ein Alter unter 18 teilen, werden nicht nach Tracking gefragt, sodass für sie nur die Standard-Attribution gelten kann.',
+          body: 'Die detaillierte Attribution kann zusätzlich Datum und Uhrzeit enthalten, zu denen Sie auf die Anzeige getippt oder sie angesehen haben, sofern Apple diese bereitstellt. Sie ist nur möglich, wenn Tracking für die App zum Zeitpunkt der Erzeugung des Tokens bereits erlaubt ist: zum Beispiel, wenn Sie Tracking in der bestehenden, unter Werbemessung beschriebenen ATT-Abfrage erlaubt haben, bevor das Token gesendet wird (auch in einer früheren Version der App), oder wenn Sie es später erlauben, während für Ihr Konto noch kein Token gesendet wurde, weil ein früherer Versuch nicht abgeschlossen wurde. Das Erlauben von Tracking zeigt keine zusätzliche Abfrage an. Die App fragt Personen, die ein Alter unter 18 teilen, nicht nach Tracking, sodass die detaillierte Attribution für sie nur gelten kann, wenn Tracking für die App bereits erlaubt war, bevor sie ihr Alter geteilt haben.',
         },
         {
           label: 'Was nicht verwendet wird:',
@@ -587,7 +587,7 @@ export const deMessages: PulseMessages = {
     },
     children: {
       title: 'Kinder',
-      body: `${PULSE_APP_NAME} erhebt wissentlich keine personenbezogenen Daten von Kindern über das hinaus, was ein Konto zur Synchronisierung braucht, wie oben beschrieben. Produktanalysesignale sind anonym und enthalten keine persönlichen Inhalte. Ab iOS 1.17 werden Personen, die über Apples Declared-Age-Range-Blatt ein Alter unter 18 teilen, nie von Meta, TikTok oder Google für Werbung gemessen, und die App-Tracking-Transparency-Abfrage wird nur Personen gezeigt, die teilen, dass sie 18 oder älter sind. Ab iOS 1.25 gilt die Standard-Attribution für Apple Ads, die keine Tracking-Berechtigung erfordert, für alle angemeldeten iPhone-Nutzer, einschließlich Personen unter 18; da Personen, die ein Alter unter 18 teilen, nicht nach Tracking gefragt werden, wird für sie keine detaillierte Attribution verwendet.`,
+      body: `${PULSE_APP_NAME} erhebt wissentlich keine personenbezogenen Daten von Kindern über das hinaus, was ein Konto zur Synchronisierung braucht, wie oben beschrieben. Produktanalysesignale sind anonym und enthalten keine persönlichen Inhalte. Ab iOS 1.17 werden Personen, die über Apples Declared-Age-Range-Blatt ein Alter unter 18 teilen, nie von Meta, TikTok oder Google für Werbung gemessen, und unter iOS 26 oder neuer wird die App-Tracking-Transparency-Abfrage nur Personen gezeigt, die teilen, dass sie 18 oder älter sind. Ab iOS 1.25 gilt die Standard-Attribution für Apple Ads, die keine Tracking-Berechtigung erfordert, für alle angemeldeten iPhone-Nutzer, einschließlich Personen unter 18. Da die App Personen, die ein Alter unter 18 teilen, nicht nach Tracking fragt, gilt die detaillierte Attribution für sie nur, wenn Tracking für die App bereits erlaubt war, bevor sie ihr Alter geteilt haben.`,
     },
     privacyRights: {
       title: 'Ihre Datenschutzrechte (einschließlich GDPR und KVKK)',

@@ -537,7 +537,7 @@ export const ptPTMessages: PulseMessages = {
       items: [
         {
           label: 'O que é enviado e quando:',
-          body: 'Depois de iniciar sessão no iPhone, a framework AdServices da Apple gera no seu dispositivo um token de atribuição válido durante 24 horas. A app envia este token ao RevenueCat juntamente com o ID da sua conta Pomodoro, o mesmo identificador que o RevenueCat já utiliza para as suas compras. Nada é enviado antes de iniciar sessão, e o token é enviado no máximo uma vez por cada conta num dispositivo.',
+          body: 'Depois de iniciar sessão no iPhone, a framework AdServices da Apple gera no seu dispositivo um token de atribuição válido durante 24 horas. A app envia este token ao RevenueCat juntamente com o ID da sua conta Pomodoro, o mesmo identificador que o RevenueCat já utiliza para as suas compras. Tal como todos os pedidos do SDK do RevenueCat, este pedido também inclui o identificador para o fornecedor (IDFV) da app e informações básicas do dispositivo (como o modelo e a versão do sistema operativo). Nada é enviado antes de iniciar sessão. Se já tiver sessão iniciada quando atualizar para o iOS 1.25, o token é enviado na primeira vez que abrir a app atualizada. O token é enviado no máximo uma vez por cada conta em cada instalação da app.',
         },
         {
           label: 'O que o RevenueCat recebe da Apple:',
@@ -545,11 +545,11 @@ export const ptPTMessages: PulseMessages = {
         },
         {
           label: 'Atribuição padrão (não é necessária permissão de rastreio):',
-          body: 'A atribuição padrão não requer a permissão da App Tracking Transparency (ATT). É utilizada seja qual for a sua escolha de rastreio, também quando recusa o rastreio ou nunca lhe é pedido, e não está limitada pelas exclusões de idade, região ou TestFlight descritas em Medição de publicidade. Como o token é enviado logo após o início de sessão e a pergunta sobre rastreio só é feita após a sua primeira sessão concluída, a atribuição é normalmente Padrão.',
+          body: 'A atribuição padrão não requer a permissão da App Tracking Transparency (ATT). É utilizada seja qual for a sua escolha de rastreio, também quando recusa o rastreio ou nunca lhe é pedido, e não está limitada pelas exclusões de idade, região ou TestFlight descritas em Medição de publicidade. Num novo início de sessão, o token é enviado logo após o início de sessão, antes da pergunta sobre rastreio que se segue à sua primeira sessão concluída, pelo que a atribuição é normalmente Padrão.',
         },
         {
           label: 'Atribuição detalhada (apenas se permitir o rastreio):',
-          body: 'A atribuição detalhada também pode incluir a data e a hora em que tocou no anúncio ou o viu, quando a Apple as fornece. Só é possível se permitir o rastreio no pedido ATT existente descrito em Medição de publicidade e se ainda não tiver sido enviado nenhum token para a sua conta, por exemplo porque uma tentativa anterior não foi concluída. Permitir o rastreio não apresenta nenhum pedido adicional. Às pessoas que indicam ter menos de 18 anos não é pedido o rastreio, pelo que só a atribuição padrão se lhes pode aplicar.',
+          body: 'A atribuição detalhada também pode incluir a data e a hora em que tocou no anúncio ou o viu, quando a Apple as fornece. Só é possível se o rastreio já estiver permitido para a app quando o token é gerado: por exemplo, se tiver permitido o rastreio no pedido ATT existente descrito em Medição de publicidade antes do envio do token (incluindo numa versão anterior da app), ou se o permitir mais tarde enquanto ainda não tiver sido enviado nenhum token para a sua conta porque uma tentativa anterior não foi concluída. Permitir o rastreio não apresenta nenhum pedido adicional. A app não pede o rastreio às pessoas que indicam ter menos de 18 anos, pelo que a atribuição detalhada só se lhes pode aplicar se o rastreio já tiver sido permitido para a app antes de indicarem a idade.',
         },
         {
           label: 'O que não é utilizado:',
@@ -588,7 +588,7 @@ export const ptPTMessages: PulseMessages = {
     },
     children: {
       title: 'Crianças',
-      body: `O ${PULSE_APP_NAME} não recolhe intencionalmente informações pessoais de crianças além do que uma conta necessita para sincronizar, conforme descrito acima. Os sinais de análise do produto são anónimos e não incluem conteúdo pessoal. A partir do iOS 1.17, as pessoas que indicam ter menos de 18 anos através da folha de intervalo etário declarado da Apple nunca são medidas para fins publicitários pela Meta, pelo TikTok ou pelo Google, e o pedido da App Tracking Transparency só é apresentado a quem indica ter 18 anos ou mais. A partir do iOS 1.25, a atribuição padrão do Apple Ads, que não requer permissão de rastreio, aplica-se a todos os utilizadores de iPhone com sessão iniciada, também às pessoas com menos de 18 anos; como às pessoas que indicam ter menos de 18 anos não é pedido o rastreio, a atribuição detalhada não é utilizada para elas.`,
+      body: `O ${PULSE_APP_NAME} não recolhe intencionalmente informações pessoais de crianças além do que uma conta necessita para sincronizar, conforme descrito acima. Os sinais de análise do produto são anónimos e não incluem conteúdo pessoal. A partir do iOS 1.17, as pessoas que indicam ter menos de 18 anos através da folha de intervalo etário declarado da Apple nunca são medidas para fins publicitários pela Meta, pelo TikTok ou pelo Google, e, no iOS 26 ou posterior, o pedido da App Tracking Transparency só é apresentado a quem indica ter 18 anos ou mais. A partir do iOS 1.25, a atribuição padrão do Apple Ads, que não requer permissão de rastreio, aplica-se a todos os utilizadores de iPhone com sessão iniciada, também às pessoas com menos de 18 anos. Como a app não pede o rastreio às pessoas que indicam ter menos de 18 anos, a atribuição detalhada só se lhes aplica se o rastreio já tiver sido permitido para a app antes de indicarem a idade.`,
     },
     privacyRights: {
       title: 'Os seus direitos de privacidade (RGPD, KVKK e outros)',

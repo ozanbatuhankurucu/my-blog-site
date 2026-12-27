@@ -537,7 +537,7 @@ export const viMessages: PulseMessages = {
       items: [
         {
           label: 'Những gì được gửi và khi nào:',
-          body: 'Sau khi bạn đăng nhập trên iPhone, framework AdServices của Apple tạo một mã thông báo ghi nhận nguồn trên thiết bị của bạn, có hiệu lực trong 24 giờ. Ứng dụng gửi mã thông báo này đến RevenueCat cùng với ID tài khoản Pomodoro của bạn, cũng chính là mã định danh mà RevenueCat đã dùng cho các giao dịch mua của bạn. Không có dữ liệu nào được gửi trước khi bạn đăng nhập, và mã thông báo được gửi tối đa một lần cho mỗi tài khoản trên một thiết bị.',
+          body: 'Sau khi bạn đăng nhập trên iPhone, framework AdServices của Apple tạo một mã thông báo ghi nhận nguồn trên thiết bị của bạn, có hiệu lực trong 24 giờ. Ứng dụng gửi mã thông báo này đến RevenueCat cùng với ID tài khoản Pomodoro của bạn, cũng chính là mã định danh mà RevenueCat đã dùng cho các giao dịch mua của bạn. Giống như mọi yêu cầu từ RevenueCat SDK, yêu cầu này cũng bao gồm mã định danh cho nhà cung cấp (IDFV) của ứng dụng và thông tin cơ bản về thiết bị (chẳng hạn như kiểu máy và phiên bản hệ điều hành). Không có dữ liệu nào được gửi trước khi bạn đăng nhập. Nếu bạn đã đăng nhập sẵn khi cập nhật lên iOS 1.25, mã thông báo sẽ được gửi vào lần đầu tiên bạn mở ứng dụng đã cập nhật. Mã thông báo được gửi tối đa một lần cho mỗi tài khoản trên mỗi lượt cài đặt ứng dụng.',
         },
         {
           label: 'Những gì RevenueCat nhận từ Apple:',
@@ -545,11 +545,11 @@ export const viMessages: PulseMessages = {
         },
         {
           label: 'Ghi nhận nguồn Tiêu chuẩn (không cần quyền theo dõi):',
-          body: 'Ghi nhận nguồn Tiêu chuẩn không yêu cầu quyền App Tracking Transparency (ATT). Hình thức này được sử dụng bất kể lựa chọn theo dõi của bạn, kể cả khi bạn từ chối theo dõi hoặc chưa bao giờ được hỏi, và không bị giới hạn bởi các trường hợp loại trừ theo độ tuổi, khu vực hoặc TestFlight được mô tả trong phần Đo lường quảng cáo. Vì mã thông báo được gửi ngay sau khi đăng nhập, còn câu hỏi về theo dõi chỉ được đưa ra sau phiên đầu tiên bạn hoàn thành, nên dữ liệu ghi nhận nguồn thường ở mức Tiêu chuẩn.',
+          body: 'Ghi nhận nguồn Tiêu chuẩn không yêu cầu quyền App Tracking Transparency (ATT). Hình thức này được sử dụng bất kể lựa chọn theo dõi của bạn, kể cả khi bạn từ chối theo dõi hoặc chưa bao giờ được hỏi, và không bị giới hạn bởi các trường hợp loại trừ theo độ tuổi, khu vực hoặc TestFlight được mô tả trong phần Đo lường quảng cáo. Với một lần đăng nhập mới, mã thông báo được gửi ngay sau khi đăng nhập, trước câu hỏi về theo dõi được đưa ra sau phiên đầu tiên bạn hoàn thành, nên dữ liệu ghi nhận nguồn thường ở mức Tiêu chuẩn.',
         },
         {
           label: 'Ghi nhận nguồn Chi tiết (chỉ khi bạn cho phép theo dõi):',
-          body: 'Ghi nhận nguồn Chi tiết cũng có thể bao gồm ngày và giờ bạn nhấn vào hoặc xem quảng cáo, khi Apple cung cấp thông tin này. Điều này chỉ có thể xảy ra nếu bạn cho phép theo dõi trong lời nhắc ATT hiện có được mô tả trong phần Đo lường quảng cáo và chưa có mã thông báo nào được gửi cho tài khoản của bạn, ví dụ vì một lần thử trước đó chưa hoàn tất. Việc cho phép theo dõi không hiển thị thêm lời nhắc nào. Những người chia sẻ độ tuổi dưới 18 sẽ không được hỏi về việc theo dõi, vì vậy chỉ ghi nhận nguồn Tiêu chuẩn có thể áp dụng cho họ.',
+          body: 'Ghi nhận nguồn Chi tiết cũng có thể bao gồm ngày và giờ bạn nhấn vào hoặc xem quảng cáo, khi Apple cung cấp thông tin này. Điều này chỉ có thể xảy ra nếu ứng dụng đã được cho phép theo dõi vào thời điểm mã thông báo được tạo: ví dụ, nếu bạn đã cho phép theo dõi trong lời nhắc ATT hiện có được mô tả trong phần Đo lường quảng cáo trước khi mã thông báo được gửi (kể cả trong một phiên bản trước của ứng dụng), hoặc nếu bạn cho phép sau đó trong khi chưa có mã thông báo nào được gửi cho tài khoản của bạn vì một lần thử trước đó chưa hoàn tất. Việc cho phép theo dõi không hiển thị thêm lời nhắc nào. Ứng dụng không hỏi những người chia sẻ độ tuổi dưới 18 về việc theo dõi, vì vậy ghi nhận nguồn Chi tiết chỉ có thể áp dụng cho họ nếu ứng dụng đã được cho phép theo dõi trước khi họ chia sẻ độ tuổi.',
         },
         {
           label: 'Những gì không được sử dụng:',
@@ -588,7 +588,7 @@ export const viMessages: PulseMessages = {
     },
     children: {
       title: 'Trẻ em',
-      body: `${PULSE_APP_NAME} không cố ý thu thập thông tin cá nhân từ trẻ em ngoài những gì tài khoản cần để đồng bộ, như mô tả ở trên. Các tín hiệu phân tích sản phẩm là ẩn danh và không bao gồm nội dung cá nhân. Kể từ iOS 1.17, những người chia sẻ độ tuổi dưới 18 qua bảng độ tuổi đã khai báo của Apple sẽ không bao giờ bị Meta, TikTok hoặc Google đo lường cho mục đích quảng cáo, và lời nhắc App Tracking Transparency chỉ được hiển thị cho những người chia sẻ rằng họ từ 18 tuổi trở lên. Kể từ iOS 1.25, ghi nhận nguồn Apple Ads Tiêu chuẩn, vốn không yêu cầu quyền theo dõi, áp dụng cho mọi người dùng iPhone đã đăng nhập, bao gồm cả những người dưới 18 tuổi; vì những người chia sẻ độ tuổi dưới 18 không được hỏi về việc theo dõi, ghi nhận nguồn Chi tiết không được sử dụng cho họ.`,
+      body: `${PULSE_APP_NAME} không cố ý thu thập thông tin cá nhân từ trẻ em ngoài những gì tài khoản cần để đồng bộ, như mô tả ở trên. Các tín hiệu phân tích sản phẩm là ẩn danh và không bao gồm nội dung cá nhân. Kể từ iOS 1.17, những người chia sẻ độ tuổi dưới 18 qua bảng độ tuổi đã khai báo của Apple sẽ không bao giờ bị Meta, TikTok hoặc Google đo lường cho mục đích quảng cáo, và trên iOS 26 trở lên, lời nhắc App Tracking Transparency chỉ được hiển thị cho những người chia sẻ rằng họ từ 18 tuổi trở lên. Kể từ iOS 1.25, ghi nhận nguồn Apple Ads Tiêu chuẩn, vốn không yêu cầu quyền theo dõi, áp dụng cho mọi người dùng iPhone đã đăng nhập, bao gồm cả những người dưới 18 tuổi. Vì ứng dụng không hỏi những người chia sẻ độ tuổi dưới 18 về việc theo dõi, ghi nhận nguồn Chi tiết chỉ áp dụng cho họ nếu ứng dụng đã được cho phép theo dõi trước khi họ chia sẻ độ tuổi.`,
     },
     privacyRights: {
       title: 'Quyền riêng tư của bạn (bao gồm GDPR và KVKK)',

@@ -536,7 +536,7 @@ export const enMessages: PulseMessages = {
       items: [
         {
           label: 'What is sent, and when:',
-          body: 'After you sign in on iPhone, Apple’s AdServices framework generates an attribution token on your device that is valid for 24 hours. The app sends this token to RevenueCat together with your Pomodoro account ID, the same identifier RevenueCat already uses for your purchases. Nothing is sent before you sign in, and the token is sent at most once for each account on a device.',
+          body: 'After you sign in on iPhone, Apple’s AdServices framework generates an attribution token on your device that is valid for 24 hours. The app sends this token to RevenueCat together with your Pomodoro account ID, the same identifier RevenueCat already uses for your purchases. Like every request from the RevenueCat SDK, this request also includes the app’s identifier for vendor (IDFV) and basic device information (such as model and OS version). Nothing is sent before you sign in. If you are already signed in when you update to iOS 1.25, the token is sent the first time you open the updated app. The token is sent at most once for each account on each installation of the app.',
         },
         {
           label: 'What RevenueCat receives from Apple:',
@@ -544,11 +544,11 @@ export const enMessages: PulseMessages = {
         },
         {
           label: 'Standard attribution (no tracking permission needed):',
-          body: 'Standard attribution does not require App Tracking Transparency (ATT) permission. It is used whatever your tracking choice, including when you decline tracking or are never asked, and it is not limited by the age, region, or TestFlight exclusions described under Advertising measurement. Because the token is sent right after sign-in and the tracking question is asked only after your first completed session, the attribution is usually Standard.',
+          body: 'Standard attribution does not require App Tracking Transparency (ATT) permission. It is used whatever your tracking choice, including when you decline tracking or are never asked, and it is not limited by the age, region, or TestFlight exclusions described under Advertising measurement. For a new sign-in, the token is sent right after sign-in, before the tracking question that follows your first completed session, so the attribution is usually Standard.',
         },
         {
           label: 'Detailed attribution (only if you allow tracking):',
-          body: 'Detailed attribution can also include the date and time you tapped or viewed the ad, when Apple provides it. It is possible only if you allow tracking in the existing ATT prompt described under Advertising measurement and no token has been sent for your account yet, for example because an earlier attempt did not complete. Allowing tracking does not show any additional prompt. People who share an age under 18 are not asked for tracking, so only Standard attribution can apply to them.',
+          body: 'Detailed attribution can also include the date and time you tapped or viewed the ad, when Apple provides it. It is possible only if tracking is already allowed for the app when the token is generated: for example, if you allowed tracking in the existing ATT prompt described under Advertising measurement before the token is sent (including in an earlier version of the app), or if you allow it later while no token has been sent for your account yet because an earlier attempt did not complete. Allowing tracking does not show any additional prompt. The app does not ask people who share an age under 18 for tracking, so Detailed attribution can apply to them only if tracking was already allowed for the app before they shared their age.',
         },
         {
           label: 'What is not used:',
@@ -587,7 +587,7 @@ export const enMessages: PulseMessages = {
     },
     children: {
       title: 'Children',
-      body: `${PULSE_APP_NAME} does not knowingly collect personal information from children beyond what an account needs to sync, as described above. Product analytics signals are anonymous and do not include personal content. Starting with iOS 1.17, people who share an age under 18 through Apple’s Declared Age Range sheet are never measured for advertising by Meta, TikTok, or Google, and the App Tracking Transparency prompt is only shown to people who share that they are 18 or older. Starting with iOS 1.25, Standard Apple Ads attribution, which does not require tracking permission, applies to every signed-in iPhone user, including people under 18; because people who share an age under 18 are not asked for tracking, Detailed attribution is not used for them.`,
+      body: `${PULSE_APP_NAME} does not knowingly collect personal information from children beyond what an account needs to sync, as described above. Product analytics signals are anonymous and do not include personal content. Starting with iOS 1.17, people who share an age under 18 through Apple’s Declared Age Range sheet are never measured for advertising by Meta, TikTok, or Google, and on iOS 26 or later the App Tracking Transparency prompt is only shown to people who share that they are 18 or older. Starting with iOS 1.25, Standard Apple Ads attribution, which does not require tracking permission, applies to every signed-in iPhone user, including people under 18. Because the app does not ask people who share an age under 18 for tracking, Detailed attribution applies to them only if tracking was already allowed for the app before they shared their age.`,
     },
     privacyRights: {
       title: 'Your privacy rights (including GDPR and KVKK)',

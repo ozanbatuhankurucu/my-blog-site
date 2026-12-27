@@ -550,7 +550,7 @@ export const esMessages: PulseMessages = {
       items: [
         {
           label: 'Qué se envía y cuándo:',
-          body: 'Después de que inicias sesión en el iPhone, el framework AdServices de Apple genera en tu dispositivo un token de atribución válido durante 24 horas. La app envía este token a RevenueCat junto con tu ID de cuenta de Pomodoro, el mismo identificador que RevenueCat ya usa para tus compras. No se envía nada antes de que inicies sesión, y el token se envía como máximo una vez por cada cuenta en un dispositivo.',
+          body: 'Después de que inicias sesión en el iPhone, el framework AdServices de Apple genera en tu dispositivo un token de atribución válido durante 24 horas. La app envía este token a RevenueCat junto con tu ID de cuenta de Pomodoro, el mismo identificador que RevenueCat ya usa para tus compras. Al igual que todas las solicitudes del SDK de RevenueCat, esta solicitud también incluye el identificador para el proveedor (IDFV) de la app e información básica del dispositivo (como el modelo y la versión del sistema operativo). No se envía nada antes de que inicies sesión. Si ya tienes la sesión iniciada cuando actualizas a iOS 1.25, el token se envía la primera vez que abres la app actualizada. El token se envía como máximo una vez por cada cuenta en cada instalación de la app.',
         },
         {
           label: 'Qué recibe RevenueCat de Apple:',
@@ -558,11 +558,11 @@ export const esMessages: PulseMessages = {
         },
         {
           label: 'Atribución Estándar (no requiere permiso de rastreo):',
-          body: 'La atribución Estándar no requiere el permiso de App Tracking Transparency (ATT). Se usa sea cual sea tu elección de rastreo, incluso si rechazas el rastreo o nunca se te pregunta, y no está limitada por las exclusiones de edad, región o TestFlight descritas en Medición publicitaria. Como el token se envía justo después de iniciar sesión y la pregunta de rastreo solo se hace después de tu primera sesión completada, la atribución suele ser Estándar.',
+          body: 'La atribución Estándar no requiere el permiso de App Tracking Transparency (ATT). Se usa sea cual sea tu elección de rastreo, incluso si rechazas el rastreo o nunca se te pregunta, y no está limitada por las exclusiones de edad, región o TestFlight descritas en Medición publicitaria. En un nuevo inicio de sesión, el token se envía justo después de iniciar sesión, antes de la pregunta de rastreo que sigue a tu primera sesión completada, por lo que la atribución suele ser Estándar.',
         },
         {
           label: 'Atribución Detallada (solo si permites el rastreo):',
-          body: 'La atribución Detallada también puede incluir la fecha y la hora en que tocaste o viste el anuncio, cuando Apple las proporciona. Solo es posible si permites el rastreo en la solicitud de ATT existente descrita en Medición publicitaria y todavía no se ha enviado ningún token para tu cuenta, por ejemplo, porque un intento anterior no se completó. Permitir el rastreo no muestra ninguna solicitud adicional. A las personas que indican una edad inferior a 18 años no se les pide el rastreo, por lo que solo se les puede aplicar la atribución Estándar.',
+          body: 'La atribución Detallada también puede incluir la fecha y la hora en que tocaste o viste el anuncio, cuando Apple las proporciona. Solo es posible si el rastreo ya está permitido para la app cuando se genera el token: por ejemplo, si permitiste el rastreo en la solicitud de ATT existente descrita en Medición publicitaria antes del envío del token (incluso en una versión anterior de la app), o si lo permites más tarde mientras todavía no se ha enviado ningún token para tu cuenta porque un intento anterior no se completó. Permitir el rastreo no muestra ninguna solicitud adicional. La app no pide el rastreo a las personas que indican una edad inferior a 18 años, por lo que la atribución Detallada solo se les puede aplicar si el rastreo ya estaba permitido para la app antes de que indicaran su edad.',
         },
         {
           label: 'Lo que no se usa:',
@@ -601,7 +601,7 @@ export const esMessages: PulseMessages = {
     },
     children: {
       title: 'Niños',
-      body: `${PULSE_APP_NAME} no recopila a sabiendas información personal de niños más allá de lo que una cuenta necesita para sincronizarse, como se describe arriba. Las señales de analítica del producto son anónimas y no incluyen contenido personal. A partir de iOS 1.17, Meta, TikTok y Google nunca miden con fines publicitarios a las personas que indican una edad inferior a 18 años a través de la hoja de rango de edad declarado de Apple, y la solicitud de App Tracking Transparency solo se muestra a quienes indican que tienen 18 años o más. A partir de iOS 1.25, la atribución Estándar de Apple Ads, que no requiere permiso de rastreo, se aplica a todos los usuarios de iPhone con sesión iniciada, incluidas las personas menores de 18 años; como a las personas que indican una edad inferior a 18 años no se les pide el rastreo, la atribución Detallada no se usa con ellas.`,
+      body: `${PULSE_APP_NAME} no recopila a sabiendas información personal de niños más allá de lo que una cuenta necesita para sincronizarse, como se describe arriba. Las señales de analítica del producto son anónimas y no incluyen contenido personal. A partir de iOS 1.17, Meta, TikTok y Google nunca miden con fines publicitarios a las personas que indican una edad inferior a 18 años a través de la hoja de rango de edad declarado de Apple, y en iOS 26 o posterior la solicitud de App Tracking Transparency solo se muestra a quienes indican que tienen 18 años o más. A partir de iOS 1.25, la atribución Estándar de Apple Ads, que no requiere permiso de rastreo, se aplica a todos los usuarios de iPhone con sesión iniciada, incluidas las personas menores de 18 años. Como la app no pide el rastreo a las personas que indican una edad inferior a 18 años, la atribución Detallada solo se les aplica si el rastreo ya estaba permitido para la app antes de que indicaran su edad.`,
     },
     privacyRights: {
       title: 'Tus derechos de privacidad (incluidos el RGPD y la KVKK)',

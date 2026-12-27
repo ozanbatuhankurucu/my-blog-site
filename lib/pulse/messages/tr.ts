@@ -536,7 +536,7 @@ export const trMessages: PulseMessages = {
       items: [
         {
           label: 'Ne gönderilir ve ne zaman:',
-          body: 'iPhone’da giriş yaptıktan sonra Apple’ın AdServices çerçevesi cihazınızda 24 saat geçerli bir atıf belirteci oluşturur. Uygulama bu belirteci, RevenueCat’in satın alımlarınız için zaten kullandığı tanımlayıcıyla aynı olan Pomodoro hesap kimliğinizle birlikte RevenueCat’e gönderir. Giriş yapmadan önce hiçbir şey gönderilmez ve belirteç bir cihazda her hesap için en fazla bir kez gönderilir.',
+          body: 'iPhone’da giriş yaptıktan sonra Apple’ın AdServices çerçevesi cihazınızda 24 saat geçerli bir atıf belirteci oluşturur. Uygulama bu belirteci, RevenueCat’in satın alımlarınız için zaten kullandığı tanımlayıcıyla aynı olan Pomodoro hesap kimliğinizle birlikte RevenueCat’e gönderir. RevenueCat SDK’sından gelen her istek gibi bu istek de uygulamanın identifier for vendor (IDFV) tanımlayıcısını ve temel cihaz bilgilerini (model ve işletim sistemi sürümü gibi) içerir. Giriş yapmadan önce hiçbir şey gönderilmez. iOS 1.25’e güncellediğinizde zaten giriş yapmışsanız belirteç, güncellenen uygulamayı ilk açtığınızda gönderilir. Belirteç, uygulamanın her kurulumunda her hesap için en fazla bir kez gönderilir.',
         },
         {
           label: 'RevenueCat’in Apple’dan aldıkları:',
@@ -544,11 +544,11 @@ export const trMessages: PulseMessages = {
         },
         {
           label: 'Standart atıf (izleme izni gerekmez):',
-          body: 'Standart atıf, App Tracking Transparency (ATT) izni gerektirmez. Takibi reddettiğiniz veya size hiç sorulmadığı durumlar dahil takip seçiminiz ne olursa olsun kullanılır ve Reklam ölçümü altında açıklanan yaş, bölge veya TestFlight hariç tutmalarıyla sınırlı değildir. Belirteç girişten hemen sonra gönderildiği ve takip sorusu yalnızca ilk tamamlanan seansınızdan sonra sorulduğu için atıf genellikle Standart olur.',
+          body: 'Standart atıf, App Tracking Transparency (ATT) izni gerektirmez. Takibi reddettiğiniz veya size hiç sorulmadığı durumlar dahil takip seçiminiz ne olursa olsun kullanılır ve Reklam ölçümü altında açıklanan yaş, bölge veya TestFlight hariç tutmalarıyla sınırlı değildir. Yeni bir girişte belirteç, girişten hemen sonra, ilk tamamlanan seansınızdan sonra gelen takip sorusundan önce gönderilir; bu nedenle atıf genellikle Standart olur.',
         },
         {
           label: 'Ayrıntılı atıf (yalnızca izlemeye izin verirseniz):',
-          body: 'Ayrıntılı atıf, Apple sağladığında reklama dokunduğunuz veya reklamı görüntülediğiniz tarih ve saati de içerebilir. Bu yalnızca Reklam ölçümü altında açıklanan mevcut ATT isteminde takibe izin verirseniz ve hesabınız için henüz bir belirteç gönderilmemişse (örneğin önceki bir girişim tamamlanmadığı için) mümkündür. Takibe izin vermek ek bir istem göstermez. 18 yaşın altında bir yaş paylaşan kişilere takip sorulmaz; bu nedenle onlar için yalnızca Standart atıf geçerli olabilir.',
+          body: 'Ayrıntılı atıf, Apple sağladığında reklama dokunduğunuz veya reklamı görüntülediğiniz tarih ve saati de içerebilir. Bu yalnızca belirteç oluşturulduğunda uygulama için takibe zaten izin verilmişse mümkündür: örneğin belirteç gönderilmeden önce Reklam ölçümü altında açıklanan mevcut ATT isteminde takibe izin verdiyseniz (uygulamanın önceki bir sürümünde verdiğiniz izin dahil) veya önceki bir girişim tamamlanmadığı için hesabınız için henüz bir belirteç gönderilmemişken takibe daha sonra izin verirseniz. Takibe izin vermek ek bir istem göstermez. Uygulama, 18 yaşın altında bir yaş paylaşan kişilere takip sormaz; bu nedenle Ayrıntılı atıf onlar için yalnızca yaşlarını paylaşmadan önce uygulama için takibe zaten izin verilmişse geçerli olabilir.',
         },
         {
           label: 'Kullanılmayanlar:',
@@ -587,7 +587,7 @@ export const trMessages: PulseMessages = {
     },
     children: {
       title: 'Çocuklar',
-      body: `${PULSE_APP_NAME}, yukarıda açıklandığı gibi bir hesabın senkronize olmak için ihtiyaç duyduğunun ötesinde çocuklardan bilerek kişisel bilgi toplamaz. Ürün analitiği sinyalleri anonimdir ve kişisel içerik içermez. iOS 1.17’den itibaren Apple’ın Declared Age Range sayfası üzerinden 18 yaşın altında bir yaş paylaşan kişiler Meta, TikTok veya Google tarafından reklam için asla ölçülmez ve App Tracking Transparency istemi yalnızca 18 yaşında veya daha büyük olduklarını paylaşan kişilere gösterilir. iOS 1.25’ten itibaren takip izni gerektirmeyen Standart Apple Ads atfı, 18 yaşın altındaki kişiler dahil giriş yapmış her iPhone kullanıcısı için geçerlidir; 18 yaşın altında bir yaş paylaşan kişilere takip sorulmadığından onlar için Ayrıntılı atıf kullanılmaz.`,
+      body: `${PULSE_APP_NAME}, yukarıda açıklandığı gibi bir hesabın senkronize olmak için ihtiyaç duyduğunun ötesinde çocuklardan bilerek kişisel bilgi toplamaz. Ürün analitiği sinyalleri anonimdir ve kişisel içerik içermez. iOS 1.17’den itibaren Apple’ın Declared Age Range sayfası üzerinden 18 yaşın altında bir yaş paylaşan kişiler Meta, TikTok veya Google tarafından reklam için asla ölçülmez ve iOS 26 veya sonrasında App Tracking Transparency istemi yalnızca 18 yaşında veya daha büyük olduklarını paylaşan kişilere gösterilir. iOS 1.25’ten itibaren takip izni gerektirmeyen Standart Apple Ads atfı, 18 yaşın altındaki kişiler dahil giriş yapmış her iPhone kullanıcısı için geçerlidir. Uygulama 18 yaşın altında bir yaş paylaşan kişilere takip sormadığından, Ayrıntılı atıf onlar için yalnızca yaşlarını paylaşmadan önce uygulama için takibe zaten izin verilmişse geçerlidir.`,
     },
     privacyRights: {
       title: 'Gizlilik haklarınız (GDPR ve KVKK dahil)',

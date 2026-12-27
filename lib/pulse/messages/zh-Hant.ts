@@ -536,7 +536,7 @@ export const zhHantMessages: PulseMessages = {
       items: [
         {
           label: '傳送的內容與時機：',
-          body: '在你於 iPhone 上登入後，Apple 的 AdServices 框架會在你的裝置上產生一個有效期為 24 小時的歸因權杖。應用會將此權杖連同你的 Pomodoro 帳號 ID（即 RevenueCat 已用於你的購買的同一識別碼）傳送給 RevenueCat。登入前不會傳送任何內容，且在一臺裝置上每個帳號最多只傳送一次該權杖。',
+          body: '在你於 iPhone 上登入後，Apple 的 AdServices 框架會在你的裝置上產生一個有效期為 24 小時的歸因權杖。應用會將此權杖連同你的 Pomodoro 帳號 ID（即 RevenueCat 已用於你的購買的同一識別碼）傳送給 RevenueCat。與 RevenueCat SDK 發出的每個請求一樣，此請求也包含應用的 identifier for vendor（IDFV）和基本裝置資訊（例如型號與作業系統版本）。登入前不會傳送任何內容。若你在更新至 iOS 1.25 時已經登入，則會在你首次開啟更新後的應用時傳送該權杖。在應用的每次安裝中，每個帳號最多只傳送一次該權杖。',
         },
         {
           label: 'RevenueCat 從 Apple 接收的內容：',
@@ -544,11 +544,11 @@ export const zhHantMessages: PulseMessages = {
         },
         {
           label: '標準歸因（無需追蹤權限）：',
-          body: '標準歸因不需要 App Tracking Transparency（ATT）權限。無論你的追蹤選擇為何都會使用，包括你拒絕追蹤或從未被詢問的情況，並且不受廣告衡量中所述的年齡、地區或 TestFlight 排除情況限制。由於權杖在登入後立即傳送，而追蹤詢問僅在你完成首個時段後才會出現，因此歸因通常為標準歸因。',
+          body: '標準歸因不需要 App Tracking Transparency（ATT）權限。無論你的追蹤選擇為何都會使用，包括你拒絕追蹤或從未被詢問的情況，並且不受廣告衡量中所述的年齡、地區或 TestFlight 排除情況限制。對於新的登入，權杖會在登入後立即傳送，早於你完成首個時段後出現的追蹤詢問，因此歸因通常為標準歸因。',
         },
         {
           label: '詳細歸因（僅在你允許追蹤時）：',
-          body: '在 Apple 提供時，詳細歸因還可能包括你點按或查看廣告的日期與時間。僅當你在廣告衡量中所述的現有 ATT 提示中允許追蹤，且你的帳號尚未傳送過權杖（例如因為先前的嘗試未完成）時，才可能使用詳細歸因。允許追蹤不會顯示任何額外提示。分享未滿 18 歲的人不會被詢問是否允許追蹤，因此只有標準歸因可適用於他們。',
+          body: '在 Apple 提供時，詳細歸因還可能包括你點按或查看廣告的日期與時間。僅當產生權杖時已允許該應用進行追蹤，才可能使用詳細歸因：例如，你在權杖傳送之前已在廣告衡量中所述的現有 ATT 提示中允許追蹤（包括在應用的早期版本中允許），或者你在因先前的嘗試未完成而尚未為你的帳號傳送權杖期間稍後允許追蹤。允許追蹤不會顯示任何額外提示。應用不會詢問分享未滿 18 歲的人是否允許追蹤，因此只有在他們分享年齡之前已允許該應用進行追蹤時，詳細歸因才可適用於他們。',
         },
         {
           label: '不會使用的內容：',
@@ -587,7 +587,7 @@ export const zhHantMessages: PulseMessages = {
     },
     children: {
       title: '兒童',
-      body: `${PULSE_APP_NAME} 不會在帳號同步所需範圍之外故意收集兒童的個人資訊，如上所述。產品分析信號是匿名的，不包含個人內容。自 iOS 1.17 起，通過 Apple 的 Declared Age Range 表單分享未滿 18 歲的人不會被 Meta、TikTok 或 Google 用於廣告衡量，且 App Tracking Transparency 提示僅向分享已滿 18 歲的人顯示。自 iOS 1.25 起，無需追蹤權限的標準 Apple Ads 歸因適用於每位已登入的 iPhone 使用者，包括未滿 18 歲的人；由於分享未滿 18 歲的人不會被詢問是否允許追蹤，因此不會對他們使用詳細歸因。`,
+      body: `${PULSE_APP_NAME} 不會在帳號同步所需範圍之外故意收集兒童的個人資訊，如上所述。產品分析信號是匿名的，不包含個人內容。自 iOS 1.17 起，通過 Apple 的 Declared Age Range 表單分享未滿 18 歲的人不會被 Meta、TikTok 或 Google 用於廣告衡量，且在 iOS 26 或更高版本上，App Tracking Transparency 提示僅向分享已滿 18 歲的人顯示。自 iOS 1.25 起，無需追蹤權限的標準 Apple Ads 歸因適用於每位已登入的 iPhone 使用者，包括未滿 18 歲的人。由於應用不會詢問分享未滿 18 歲的人是否允許追蹤，因此只有在他們分享年齡之前已允許該應用進行追蹤時，詳細歸因才適用於他們。`,
     },
     privacyRights: {
       title: '你的隱私權利（包括 GDPR 與 KVKK）',
